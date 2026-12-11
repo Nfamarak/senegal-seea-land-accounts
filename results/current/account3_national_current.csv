@@ -1,0 +1,6 @@
+period,opening_usd_bn,additions_usd_bn,reductions_usd_bn,revaluations_usd_bn,neutral_holding_gain_usd_bn,real_holding_gain_usd_bn,closing_usd_bn
+2000-2005,84.8,10.39,6.21,11.01,11.01,0.0,99.99
+2005-2010,99.99,10.02,8.22,18.54,18.54,0.0,120.33
+2010-2015,120.33,13.0,8.21,9.65,9.65,0.0,134.77
+2015-2020,134.77,10.45,8.99,6.01,6.01,-0.0,142.25
+2020-2022 (partial),142.25,6.9,6.87,15.55,15.55,0.0,157.82

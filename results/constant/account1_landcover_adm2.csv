@@ -1,0 +1,2189 @@
+pcode,name,adm1,category,opening_ha,additions_ha,reductions_ha,closing_ha,net_change_ha,period
+SN0101,Dakar,Dakar,Artificial surfaces,6590.82,272.47,223.92,6639.36,48.54,2000-2005
+SN0101,Dakar,Dakar,Herbaceous crops,0.0,0.09,0.0,0.09,0.09,2000-2005
+SN0101,Dakar,Dakar,Grassland,752.26,156.77,231.68,677.34,-74.92,2000-2005
+SN0101,Dakar,Dakar,Tree cover,119.9,45.53,24.64,140.8,20.9,2000-2005
+SN0101,Dakar,Dakar,Shrub cover,224.56,74.73,50.64,248.65,24.09,2000-2005
+SN0101,Dakar,Dakar,Wet shrub/herb,33.4,10.4,17.7,26.1,-7.3,2000-2005
+SN0101,Dakar,Dakar,Sparse natural veg,31.48,9.12,26.92,13.69,-17.79,2000-2005
+SN0101,Dakar,Dakar,Barren land,65.79,22.36,16.61,71.54,5.75,2000-2005
+SN0101,Dakar,Dakar,Inland water,31.75,5.2,6.11,30.84,-0.91,2000-2005
+SN0101,Dakar,Dakar,Coastal water & intertidal,4.56,4.65,3.1,6.11,1.55,2000-2005
+SN0102,Guédiawaye,Dakar,Artificial surfaces,1033.21,79.11,39.33,1073.0,39.78,2000-2005
+SN0102,Guédiawaye,Dakar,Herbaceous crops,1.92,1.73,1.92,1.73,-0.18,2000-2005
+SN0102,Guédiawaye,Dakar,Grassland,185.69,29.93,83.04,132.58,-53.11,2000-2005
+SN0102,Guédiawaye,Dakar,Tree cover,53.84,19.89,7.76,65.97,12.14,2000-2005
+SN0102,Guédiawaye,Dakar,Shrub cover,38.05,15.24,21.17,32.12,-5.93,2000-2005
+SN0102,Guédiawaye,Dakar,Wet shrub/herb,1.28,2.28,0.64,2.92,1.64,2000-2005
+SN0102,Guédiawaye,Dakar,Sparse natural veg,26.37,22.26,17.88,30.75,4.38,2000-2005
+SN0102,Guédiawaye,Dakar,Barren land,65.24,12.23,10.86,66.61,1.37,2000-2005
+SN0102,Guédiawaye,Dakar,Inland water,0.82,0.27,0.36,0.73,-0.09,2000-2005
+SN0103,Pikine,Dakar,Artificial surfaces,2509.53,490.37,136.14,2863.76,354.23,2000-2005
+SN0103,Pikine,Dakar,Herbaceous crops,185.33,132.13,116.07,201.39,16.06,2000-2005
+SN0103,Pikine,Dakar,Grassland,843.6,204.4,398.3,649.69,-193.9,2000-2005
+SN0103,Pikine,Dakar,Tree cover,465.37,43.53,155.67,353.22,-112.14,2000-2005
+SN0103,Pikine,Dakar,Shrub cover,449.95,132.77,207.59,375.12,-74.82,2000-2005
+SN0103,Pikine,Dakar,Wet shrub/herb,49.46,17.34,33.85,32.94,-16.52,2000-2005
+SN0103,Pikine,Dakar,Sparse natural veg,20.44,9.76,17.7,12.5,-7.94,2000-2005
+SN0103,Pikine,Dakar,Barren land,33.67,30.02,10.13,53.56,19.89,2000-2005
+SN0103,Pikine,Dakar,Inland water,7.57,18.25,3.19,22.63,15.06,2000-2005
+SN0103,Pikine,Dakar,Coastal water & intertidal,0.73,0.64,0.55,0.82,0.09,2000-2005
+SN0104,Rufisque,Dakar,Artificial surfaces,3103.29,1486.99,454.78,4135.49,1032.21,2000-2005
+SN0104,Rufisque,Dakar,Herbaceous crops,10388.69,3565.74,1578.88,12375.55,1986.85,2000-2005
+SN0104,Rufisque,Dakar,Grassland,10610.97,1323.84,2379.68,9555.13,-1055.84,2000-2005
+SN0104,Rufisque,Dakar,Tree cover,2813.11,919.97,882.1,2850.98,37.87,2000-2005
+SN0104,Rufisque,Dakar,Shrub cover,7569.01,1303.58,3309.14,5563.45,-2005.56,2000-2005
+SN0104,Rufisque,Dakar,Wet shrub/herb,330.69,50.37,220.18,160.87,-169.81,2000-2005
+SN0104,Rufisque,Dakar,Sparse natural veg,163.97,36.86,35.22,165.62,1.64,2000-2005
+SN0104,Rufisque,Dakar,Barren land,664.29,81.49,68.44,677.34,13.05,2000-2005
+SN0104,Rufisque,Dakar,Inland water,126.56,211.33,61.32,276.58,150.01,2000-2005
+SN0104,Rufisque,Dakar,Coastal water & intertidal,23.45,24.45,14.87,33.03,9.58,2000-2005
+SN0105,Keur Massar,Dakar,Artificial surfaces,1680.71,625.79,187.52,2118.98,438.27,2000-2005
+SN0105,Keur Massar,Dakar,Herbaceous crops,453.96,325.76,271.1,508.62,54.66,2000-2005
+SN0105,Keur Massar,Dakar,Grassland,1361.43,414.0,569.67,1205.76,-155.67,2000-2005
+SN0105,Keur Massar,Dakar,Tree cover,327.77,36.5,204.49,159.78,-167.99,2000-2005
+SN0105,Keur Massar,Dakar,Shrub cover,582.62,79.2,350.3,311.52,-271.1,2000-2005
+SN0105,Keur Massar,Dakar,Wet shrub/herb,54.29,17.7,33.94,38.05,-16.24,2000-2005
+SN0105,Keur Massar,Dakar,Sparse natural veg,51.1,92.34,32.85,110.59,59.49,2000-2005
+SN0105,Keur Massar,Dakar,Barren land,46.08,60.59,8.76,97.91,51.83,2000-2005
+SN0105,Keur Massar,Dakar,Inland water,23.27,22.81,15.97,30.11,6.84,2000-2005
+SN0105,Keur Massar,Dakar,Coastal water & intertidal,0.18,0.09,0.18,0.09,-0.09,2000-2005
+SN0201,Bambey,Diourbel,Artificial surfaces,2693.12,405.78,337.35,2761.56,68.44,2000-2005
+SN0201,Bambey,Diourbel,Herbaceous crops,121195.39,4585.81,2569.84,123211.35,2015.96,2000-2005
+SN0201,Bambey,Diourbel,Grassland,9068.69,2228.12,4345.46,6951.34,-2117.34,2000-2005
+SN0201,Bambey,Diourbel,Tree cover,70.26,67.25,15.88,121.63,51.37,2000-2005
+SN0201,Bambey,Diourbel,Shrub cover,257.05,104.02,123.64,237.43,-19.62,2000-2005
+SN0201,Bambey,Diourbel,Sparse natural veg,0.82,1.19,0.18,1.82,1.0,2000-2005
+SN0201,Bambey,Diourbel,Barren land,0.0,0.18,0.0,0.18,0.18,2000-2005
+SN0201,Bambey,Diourbel,Inland water,44.07,0.0,0.0,44.07,0.0,2000-2005
+SN0202,Diourbel,Diourbel,Artificial surfaces,2006.47,453.05,155.31,2304.22,297.75,2000-2005
+SN0202,Diourbel,Diourbel,Herbaceous crops,118343.31,4277.11,1628.43,120991.99,2648.68,2000-2005
+SN0202,Diourbel,Diourbel,Grassland,8066.86,1357.97,4410.79,5014.04,-3052.82,2000-2005
+SN0202,Diourbel,Diourbel,Tree cover,4.11,14.69,1.55,17.25,13.14,2000-2005
+SN0202,Diourbel,Diourbel,Shrub cover,178.48,147.55,54.11,271.92,93.44,2000-2005
+SN0202,Diourbel,Diourbel,Sparse natural veg,0.46,0.18,0.27,0.36,-0.09,2000-2005
+SN0202,Diourbel,Diourbel,Barren land,0.55,0.27,0.36,0.46,-0.09,2000-2005
+SN0202,Diourbel,Diourbel,Inland water,15.79,0.0,0.0,15.79,0.0,2000-2005
+SN0203,Mbacké,Diourbel,Artificial surfaces,3848.24,4325.38,89.42,8084.2,4235.96,2000-2005
+SN0203,Mbacké,Diourbel,Herbaceous crops,169658.34,20280.26,16541.79,173396.81,3738.47,2000-2005
+SN0203,Mbacké,Diourbel,Grassland,50205.63,16015.01,24138.9,42081.73,-8123.89,2000-2005
+SN0203,Mbacké,Diourbel,Tree cover,1.37,6.66,0.55,7.48,6.11,2000-2005
+SN0203,Mbacké,Diourbel,Shrub cover,272.93,292.91,156.4,409.43,136.51,2000-2005
+SN0203,Mbacké,Diourbel,Sparse natural veg,5.38,8.3,1.46,12.23,6.84,2000-2005
+SN0203,Mbacké,Diourbel,Barren land,2.1,1.73,1.73,2.1,0.0,2000-2005
+SN0203,Mbacké,Diourbel,Inland water,27.56,0.0,0.0,27.56,0.0,2000-2005
+SN0301,Fatick,Fatick,Artificial surfaces,2614.65,760.38,323.66,3051.36,436.72,2000-2005
+SN0301,Fatick,Fatick,Herbaceous crops,154905.58,8107.65,2905.55,160107.68,5202.1,2000-2005
+SN0301,Fatick,Fatick,Grassland,61688.12,5254.39,11317.15,55625.36,-6062.76,2000-2005
+SN0301,Fatick,Fatick,Tree cover,222.37,575.69,143.26,654.8,432.43,2000-2005
+SN0301,Fatick,Fatick,Mangroves,4176.56,407.06,133.86,4449.75,273.2,2000-2005
+SN0301,Fatick,Fatick,Shrub cover,5657.07,1545.03,2654.52,4547.57,-1109.5,2000-2005
+SN0301,Fatick,Fatick,Wet shrub/herb,10417.25,2715.84,6811.09,6322.0,-4095.25,2000-2005
+SN0301,Fatick,Fatick,Sparse natural veg,621.5,122.55,269.82,474.22,-147.28,2000-2005
+SN0301,Fatick,Fatick,Barren land,11459.32,1782.09,1212.42,12028.98,569.67,2000-2005
+SN0301,Fatick,Fatick,Inland water,10156.37,5680.79,1171.09,14666.08,4509.71,2000-2005
+SN0301,Fatick,Fatick,Coastal water & intertidal,377.77,125.56,134.59,368.74,-9.03,2000-2005
+SN0302,Foundiougne,Fatick,Artificial surfaces,2120.81,813.67,313.81,2620.67,499.86,2000-2005
+SN0302,Foundiougne,Fatick,Herbaceous crops,85601.09,9870.95,6285.14,89186.9,3585.81,2000-2005
+SN0302,Foundiougne,Fatick,Grassland,30108.5,3672.77,4892.4,28888.87,-1219.63,2000-2005
+SN0302,Foundiougne,Fatick,Tree cover,52708.04,6619.47,6173.63,53153.88,445.84,2000-2005
+SN0302,Foundiougne,Fatick,Mangroves,63933.03,1339.53,1214.25,64058.31,125.28,2000-2005
+SN0302,Foundiougne,Fatick,Shrub cover,25372.32,7174.54,10813.36,21733.49,-3638.83,2000-2005
+SN0302,Foundiougne,Fatick,Wet shrub/herb,5766.84,2477.04,3649.68,4594.2,-1172.64,2000-2005
+SN0302,Foundiougne,Fatick,Sparse natural veg,121.45,25.18,49.37,97.27,-24.18,2000-2005
+SN0302,Foundiougne,Fatick,Barren land,2086.13,266.9,298.02,2055.02,-31.12,2000-2005
+SN0302,Foundiougne,Fatick,Inland water,23868.53,2751.79,2195.18,24425.15,556.62,2000-2005
+SN0302,Foundiougne,Fatick,Coastal water & intertidal,1758.73,1225.38,352.4,2631.71,872.98,2000-2005
+SN0303,Gossas,Fatick,Artificial surfaces,565.56,296.74,40.06,822.24,256.68,2000-2005
+SN0303,Gossas,Fatick,Herbaceous crops,120974.2,7158.39,9222.9,118909.69,-2064.51,2000-2005
+SN0303,Gossas,Fatick,Grassland,22359.28,9062.57,6953.08,24468.77,2109.49,2000-2005
+SN0303,Gossas,Fatick,Tree cover,31.57,44.8,17.79,58.58,27.01,2000-2005
+SN0303,Gossas,Fatick,Shrub cover,1280.95,485.26,815.13,951.09,-329.86,2000-2005
+SN0303,Gossas,Fatick,Sparse natural veg,2.01,1.55,0.55,3.01,1.0,2000-2005
+SN0303,Gossas,Fatick,Barren land,0.36,0.27,0.09,0.55,0.18,2000-2005
+SN0401,Birkelane,Kaffrine,Artificial surfaces,687.38,256.59,73.36,870.61,183.23,2000-2005
+SN0401,Birkelane,Kaffrine,Herbaceous crops,79910.53,9041.77,6433.05,82519.25,2608.72,2000-2005
+SN0401,Birkelane,Kaffrine,Grassland,26806.48,4165.97,8776.14,22196.31,-4610.17,2000-2005
+SN0401,Birkelane,Kaffrine,Tree cover,45.26,479.97,9.31,515.92,470.66,2000-2005
+SN0401,Birkelane,Kaffrine,Shrub cover,7349.65,3362.89,2169.9,8542.63,1192.99,2000-2005
+SN0401,Birkelane,Kaffrine,Wet shrub/herb,282.69,229.31,84.13,427.87,145.18,2000-2005
+SN0401,Birkelane,Kaffrine,Sparse natural veg,0.55,0.0,0.0,0.55,0.0,2000-2005
+SN0401,Birkelane,Kaffrine,Barren land,2.55,0.55,1.46,1.64,-0.91,2000-2005
+SN0401,Birkelane,Kaffrine,Inland water,69.71,60.77,50.46,80.03,10.31,2000-2005
+SN0402,Kaffrine,Kaffrine,Artificial surfaces,1371.65,537.91,147.91,1761.65,390.0,2000-2005
+SN0402,Kaffrine,Kaffrine,Herbaceous crops,94522.59,29144.64,13016.94,110650.3,16127.7,2000-2005
+SN0402,Kaffrine,Kaffrine,Grassland,110260.21,10146.24,34747.69,85658.76,-24601.45,2000-2005
+SN0402,Kaffrine,Kaffrine,Tree cover,262.89,2626.05,85.59,2803.35,2540.46,2000-2005
+SN0402,Kaffrine,Kaffrine,Shrub cover,60539.48,16309.56,10763.82,66085.22,5545.75,2000-2005
+SN0402,Kaffrine,Kaffrine,Wet shrub/herb,10.22,4.74,8.58,6.39,-3.83,2000-2005
+SN0402,Kaffrine,Kaffrine,Sparse natural veg,10.49,1.82,0.55,11.77,1.28,2000-2005
+SN0402,Kaffrine,Kaffrine,Barren land,1.73,0.46,0.36,1.82,0.09,2000-2005
+SN0403,Koungheul,Kaffrine,Artificial surfaces,1114.7,462.54,174.29,1402.95,288.26,2000-2005
+SN0403,Koungheul,Kaffrine,Herbaceous crops,18132.35,13597.28,5545.75,26183.88,8051.53,2000-2005
+SN0403,Koungheul,Kaffrine,Grassland,146840.17,21030.6,36449.76,131421.02,-15419.16,2000-2005
+SN0403,Koungheul,Kaffrine,Tree cover,369.1,816.5,101.74,1083.85,714.75,2000-2005
+SN0403,Koungheul,Kaffrine,Shrub cover,287942.07,29607.18,23242.66,294306.59,6364.52,2000-2005
+SN0403,Koungheul,Kaffrine,Wet shrub/herb,2.01,0.18,0.09,2.1,0.09,2000-2005
+SN0403,Koungheul,Kaffrine,Sparse natural veg,2.65,0.0,0.0,2.65,0.0,2000-2005
+SN0403,Koungheul,Kaffrine,Inland water,55.02,0.0,0.0,55.02,0.0,2000-2005
+SN0404,Malem-Hodar,Kaffrine,Artificial surfaces,487.63,179.3,68.98,597.95,110.32,2000-2005
+SN0404,Malem-Hodar,Kaffrine,Herbaceous crops,64311.16,36250.47,15985.36,84576.27,20265.11,2000-2005
+SN0404,Malem-Hodar,Kaffrine,Grassland,113336.03,7102.18,55747.72,64690.48,-48645.54,2000-2005
+SN0404,Malem-Hodar,Kaffrine,Tree cover,39.69,302.03,30.93,310.79,271.1,2000-2005
+SN0404,Malem-Hodar,Kaffrine,Shrub cover,90932.4,36041.33,8042.32,118931.41,27999.01,2000-2005
+SN0404,Malem-Hodar,Kaffrine,Sparse natural veg,0.64,0.0,0.0,0.64,0.0,2000-2005
+SN0404,Malem-Hodar,Kaffrine,Barren land,0.09,0.0,0.0,0.09,0.0,2000-2005
+SN0501,Guinguinéo,Kaolack,Artificial surfaces,777.81,305.87,70.35,1013.32,235.51,2000-2005
+SN0501,Guinguinéo,Kaolack,Herbaceous crops,88806.58,7371.55,5942.86,90235.26,1428.68,2000-2005
+SN0501,Guinguinéo,Kaolack,Grassland,15932.16,5341.9,6720.03,14554.02,-1378.13,2000-2005
+SN0501,Guinguinéo,Kaolack,Tree cover,118.62,147.91,61.59,204.95,86.32,2000-2005
+SN0501,Guinguinéo,Kaolack,Shrub cover,1756.63,733.46,1098.18,1391.91,-364.72,2000-2005
+SN0501,Guinguinéo,Kaolack,Wet shrub/herb,277.76,84.31,121.45,240.62,-37.14,2000-2005
+SN0501,Guinguinéo,Kaolack,Sparse natural veg,12.23,6.75,6.84,12.14,-0.09,2000-2005
+SN0501,Guinguinéo,Kaolack,Barren land,316.82,52.01,66.7,302.13,-14.69,2000-2005
+SN0501,Guinguinéo,Kaolack,Inland water,10.77,53.84,9.58,55.02,44.26,2000-2005
+SN0502,Kaolack,Kaolack,Artificial surfaces,3486.9,852.81,253.22,4086.49,599.6,2000-2005
+SN0502,Kaolack,Kaolack,Herbaceous crops,128251.94,10495.27,5385.42,133361.79,5109.85,2000-2005
+SN0502,Kaolack,Kaolack,Grassland,25282.71,4641.01,5440.54,24483.19,-799.52,2000-2005
+SN0502,Kaolack,Kaolack,Tree cover,5210.77,1883.47,1742.58,5351.66,140.89,2000-2005
+SN0502,Kaolack,Kaolack,Mangroves,0.09,0.0,0.0,0.09,0.0,2000-2005
+SN0502,Kaolack,Kaolack,Shrub cover,15826.76,3698.96,7926.89,11598.84,-4227.93,2000-2005
+SN0502,Kaolack,Kaolack,Wet shrub/herb,4222.45,1296.74,2491.73,3027.46,-1195.0,2000-2005
+SN0502,Kaolack,Kaolack,Sparse natural veg,185.78,49.09,97.82,137.06,-48.73,2000-2005
+SN0502,Kaolack,Kaolack,Barren land,5223.91,765.85,680.44,5309.32,85.41,2000-2005
+SN0502,Kaolack,Kaolack,Inland water,2725.79,1279.68,941.78,3063.68,337.89,2000-2005
+SN0502,Kaolack,Kaolack,Coastal water & intertidal,3.28,0.0,2.46,0.82,-2.46,2000-2005
+SN0503,Nioro du Rip,Kaolack,Artificial surfaces,2433.15,738.02,240.17,2931.01,497.85,2000-2005
+SN0503,Nioro du Rip,Kaolack,Herbaceous crops,172590.54,15765.45,5148.45,183207.53,10617.0,2000-2005
+SN0503,Nioro du Rip,Kaolack,Grassland,19734.23,1728.99,7979.9,13483.31,-6250.92,2000-2005
+SN0503,Nioro du Rip,Kaolack,Tree cover,6579.96,5851.34,1523.22,10908.08,4328.12,2000-2005
+SN0503,Nioro du Rip,Kaolack,Mangroves,1717.21,186.24,38.42,1865.04,147.82,2000-2005
+SN0503,Nioro du Rip,Kaolack,Shrub cover,27475.51,3233.32,13387.86,17320.97,-10154.55,2000-2005
+SN0503,Nioro du Rip,Kaolack,Wet shrub/herb,1115.97,1164.25,488.18,1792.04,676.06,2000-2005
+SN0503,Nioro du Rip,Kaolack,Sparse natural veg,1.73,0.09,0.55,1.28,-0.46,2000-2005
+SN0503,Nioro du Rip,Kaolack,Barren land,7.76,1.09,2.19,6.66,-1.09,2000-2005
+SN0503,Nioro du Rip,Kaolack,Inland water,413.08,388.08,181.22,619.95,206.86,2000-2005
+SN0503,Nioro du Rip,Kaolack,Coastal water & intertidal,468.29,34.22,100.92,401.59,-66.7,2000-2005
+SN0601,Kédougou,Kédougou,Artificial surfaces,461.9,448.21,122.82,787.3,325.39,2000-2005
+SN0601,Kédougou,Kédougou,Herbaceous crops,86.32,6.3,23.09,69.53,-16.79,2000-2005
+SN0601,Kédougou,Kédougou,Grassland,168.08,100.37,42.43,226.02,57.94,2000-2005
+SN0601,Kédougou,Kédougou,Tree cover,462725.04,3581.06,15542.25,450763.86,-11961.19,2000-2005
+SN0601,Kédougou,Kédougou,Shrub cover,237308.67,15503.1,3704.62,249107.16,11798.49,2000-2005
+SN0601,Kédougou,Kédougou,Wet shrub/herb,1010.95,119.44,329.32,801.07,-209.87,2000-2005
+SN0601,Kédougou,Kédougou,Sparse natural veg,5.38,6.11,5.38,6.11,0.73,2000-2005
+SN0601,Kédougou,Kédougou,Barren land,0.82,0.09,0.18,0.73,-0.09,2000-2005
+SN0601,Kédougou,Kédougou,Inland water,441.19,90.98,85.59,446.57,5.38,2000-2005
+SN0602,Salémata,Kédougou,Artificial surfaces,62.23,63.05,25.64,99.64,37.41,2000-2005
+SN0602,Salémata,Kédougou,Herbaceous crops,19.44,4.11,4.11,19.44,0.0,2000-2005
+SN0602,Salémata,Kédougou,Grassland,51.28,34.49,16.42,69.35,18.07,2000-2005
+SN0602,Salémata,Kédougou,Tree cover,137556.69,699.33,3453.96,134802.07,-2754.62,2000-2005
+SN0602,Salémata,Kédougou,Shrub cover,60027.02,3427.4,723.7,62730.73,2703.71,2000-2005
+SN0602,Salémata,Kédougou,Wet shrub/herb,505.52,53.47,121.0,437.99,-67.52,2000-2005
+SN0602,Salémata,Kédougou,Sparse natural veg,0.64,0.55,0.64,0.55,-0.09,2000-2005
+SN0602,Salémata,Kédougou,Barren land,2.01,0.09,0.0,2.1,0.09,2000-2005
+SN0602,Salémata,Kédougou,Inland water,491.74,94.72,31.75,554.7,62.96,2000-2005
+SN0603,Saraya,Kédougou,Artificial surfaces,368.83,203.39,78.66,493.57,124.74,2000-2005
+SN0603,Saraya,Kédougou,Herbaceous crops,46.99,13.41,15.33,45.08,-1.92,2000-2005
+SN0603,Saraya,Kédougou,Grassland,196.46,169.08,35.4,330.14,133.68,2000-2005
+SN0603,Saraya,Kédougou,Tree cover,409072.4,4667.93,19157.72,394582.61,-14489.78,2000-2005
+SN0603,Saraya,Kédougou,Shrub cover,378222.95,19161.27,4773.41,392610.81,14387.86,2000-2005
+SN0603,Saraya,Kédougou,Wet shrub/herb,812.57,299.94,333.24,779.27,-33.31,2000-2005
+SN0603,Saraya,Kédougou,Sparse natural veg,1.73,2.83,0.36,4.2,2.46,2000-2005
+SN0603,Saraya,Kédougou,Barren land,7.76,38.32,0.91,45.17,37.41,2000-2005
+SN0603,Saraya,Kédougou,Inland water,705.54,109.68,270.83,544.39,-161.15,2000-2005
+SN0701,Kolda,Kolda,Artificial surfaces,2598.13,652.16,437.72,2812.57,214.44,2000-2005
+SN0701,Kolda,Kolda,Herbaceous crops,3772.96,1033.12,1251.21,3554.88,-218.08,2000-2005
+SN0701,Kolda,Kolda,Grassland,1876.81,2491.28,423.58,3944.51,2067.7,2000-2005
+SN0701,Kolda,Kolda,Tree cover,281797.27,18562.68,14682.59,285677.36,3880.09,2000-2005
+SN0701,Kolda,Kolda,Mangroves,1.92,1.92,0.55,3.28,1.37,2000-2005
+SN0701,Kolda,Kolda,Shrub cover,68097.08,14744.46,20808.41,62033.13,-6063.95,2000-2005
+SN0701,Kolda,Kolda,Wet shrub/herb,704.81,217.72,101.47,821.06,116.25,2000-2005
+SN0701,Kolda,Kolda,Sparse natural veg,0.91,0.0,0.91,0.0,-0.91,2000-2005
+SN0701,Kolda,Kolda,Barren land,1.0,0.36,1.0,0.36,-0.64,2000-2005
+SN0701,Kolda,Kolda,Inland water,25.0,12.32,8.58,28.74,3.74,2000-2005
+SN0702,Médina-Yorofoula,Kolda,Artificial surfaces,1056.75,257.78,195.46,1119.08,62.32,2000-2005
+SN0702,Médina-Yorofoula,Kolda,Herbaceous crops,6188.59,6959.56,1125.37,12022.78,5834.18,2000-2005
+SN0702,Médina-Yorofoula,Kolda,Grassland,12718.1,6227.56,2657.9,16287.75,3569.66,2000-2005
+SN0702,Médina-Yorofoula,Kolda,Tree cover,263102.74,47225.07,14233.28,296094.52,32991.79,2000-2005
+SN0702,Médina-Yorofoula,Kolda,Mangroves,15.15,4.65,3.28,16.52,1.37,2000-2005
+SN0702,Médina-Yorofoula,Kolda,Shrub cover,184702.65,15364.86,57845.72,142221.79,-42480.85,2000-2005
+SN0702,Médina-Yorofoula,Kolda,Wet shrub/herb,162.24,54.29,37.78,178.76,16.52,2000-2005
+SN0702,Médina-Yorofoula,Kolda,Inland water,21.63,5.02,0.0,26.64,5.02,2000-2005
+SN0703,Vélingara,Kolda,Artificial surfaces,2762.74,766.31,350.49,3178.57,415.82,2000-2005
+SN0703,Vélingara,Kolda,Herbaceous crops,11360.4,2430.42,3782.82,10008.0,-1352.4,2000-2005
+SN0703,Vélingara,Kolda,Grassland,4435.7,11690.63,1183.96,14942.38,10506.68,2000-2005
+SN0703,Vélingara,Kolda,Tree cover,382423.87,22905.95,41669.47,363660.35,-18763.52,2000-2005
+SN0703,Vélingara,Kolda,Shrub cover,143324.9,42350.73,33356.05,152319.58,8994.68,2000-2005
+SN0703,Vélingara,Kolda,Wet shrub/herb,3376.03,547.95,1356.14,2567.84,-808.19,2000-2005
+SN0703,Vélingara,Kolda,Sparse natural veg,7.3,5.66,7.12,5.84,-1.46,2000-2005
+SN0703,Vélingara,Kolda,Barren land,6.75,0.91,6.02,1.64,-5.11,2000-2005
+SN0703,Vélingara,Kolda,Inland water,641.39,1107.21,93.71,1654.89,1013.5,2000-2005
+SN0801,Kébémer,Louga,Artificial surfaces,3022.26,442.83,210.79,3254.3,232.05,2000-2005
+SN0801,Kébémer,Louga,Herbaceous crops,227895.43,31161.42,13126.98,245929.87,18034.44,2000-2005
+SN0801,Kébémer,Louga,Grassland,155215.46,13309.21,32105.94,136418.72,-18796.74,2000-2005
+SN0801,Kébémer,Louga,Tree cover,1281.41,96.82,267.36,1110.86,-170.54,2000-2005
+SN0801,Kébémer,Louga,Shrub cover,1065.61,750.8,217.63,1598.77,533.17,2000-2005
+SN0801,Kébémer,Louga,Wet shrub/herb,181.68,40.15,48.64,173.19,-8.49,2000-2005
+SN0801,Kébémer,Louga,Sparse natural veg,1905.1,570.31,400.86,2074.54,169.45,2000-2005
+SN0801,Kébémer,Louga,Barren land,3869.41,125.19,108.95,3885.65,16.24,2000-2005
+SN0801,Kébémer,Louga,Inland water,251.3,19.98,16.97,254.31,3.01,2000-2005
+SN0801,Kébémer,Louga,Coastal water & intertidal,13.78,1.09,13.69,1.19,-12.59,2000-2005
+SN0802,Linguère,Louga,Artificial surfaces,1515.64,682.36,218.81,1979.19,463.54,2000-2005
+SN0802,Linguère,Louga,Herbaceous crops,346888.06,71349.83,133692.21,284545.69,-62342.37,2000-2005
+SN0802,Linguère,Louga,Grassland,1174518.27,136226.92,84330.63,1226414.56,51896.29,2000-2005
+SN0802,Linguère,Louga,Tree cover,300.21,368.01,159.32,508.9,208.69,2000-2005
+SN0802,Linguère,Louga,Shrub cover,74043.13,25584.93,16185.92,83442.14,9399.01,2000-2005
+SN0802,Linguère,Louga,Wet shrub/herb,199.84,43.8,13.23,230.4,30.57,2000-2005
+SN0802,Linguère,Louga,Sparse natural veg,1878.18,433.34,196.92,2114.6,236.43,2000-2005
+SN0802,Linguère,Louga,Barren land,42.89,112.24,6.48,148.64,105.76,2000-2005
+SN0802,Linguère,Louga,Inland water,343.0,2.28,0.18,345.1,2.1,2000-2005
+SN0803,Louga,Louga,Artificial surfaces,4281.13,469.02,418.83,4331.31,50.19,2000-2005
+SN0803,Louga,Louga,Herbaceous crops,166424.57,47065.11,22346.5,191143.18,24718.61,2000-2005
+SN0803,Louga,Louga,Grassland,376180.44,22970.28,49518.79,349631.92,-26548.52,2000-2005
+SN0803,Louga,Louga,Tree cover,1059.67,367.37,252.85,1174.19,114.52,2000-2005
+SN0803,Louga,Louga,Mangroves,0.0,0.09,0.0,0.09,0.09,2000-2005
+SN0803,Louga,Louga,Shrub cover,2551.32,2264.25,539.19,4276.38,1725.06,2000-2005
+SN0803,Louga,Louga,Wet shrub/herb,12865.28,1398.48,1786.38,12477.38,-387.9,2000-2005
+SN0803,Louga,Louga,Sparse natural veg,1123.27,704.81,350.49,1477.59,354.32,2000-2005
+SN0803,Louga,Louga,Barren land,729.63,76.83,66.06,740.39,10.77,2000-2005
+SN0803,Louga,Louga,Inland water,2300.2,1174.37,1214.07,2260.51,-39.69,2000-2005
+SN0803,Louga,Louga,Coastal water & intertidal,0.64,3.01,0.46,3.19,2.55,2000-2005
+SN0901,Kanel,Matam,Artificial surfaces,2401.03,337.53,233.6,2504.97,103.93,2000-2005
+SN0901,Kanel,Matam,Herbaceous crops,2837.48,746.87,809.01,2775.34,-62.14,2000-2005
+SN0901,Kanel,Matam,Grassland,290625.06,29653.53,17037.64,303240.96,12615.9,2000-2005
+SN0901,Kanel,Matam,Tree cover,588.65,127.47,157.5,558.63,-30.02,2000-2005
+SN0901,Kanel,Matam,Shrub cover,556712.73,15057.35,28279.69,543490.39,-13222.34,2000-2005
+SN0901,Kanel,Matam,Wet shrub/herb,8746.85,1985.49,1498.49,9233.85,487.0,2000-2005
+SN0901,Kanel,Matam,Sparse natural veg,2883.1,111.6,107.31,2887.39,4.29,2000-2005
+SN0901,Kanel,Matam,Barren land,546.49,164.07,92.25,618.3,71.81,2000-2005
+SN0901,Kanel,Matam,Inland water,58.4,70.54,38.96,89.97,31.57,2000-2005
+SN0902,Matam,Matam,Artificial surfaces,2606.34,410.53,283.78,2733.09,126.74,2000-2005
+SN0902,Matam,Matam,Herbaceous crops,423.03,237.52,252.67,407.88,-15.15,2000-2005
+SN0902,Matam,Matam,Grassland,516609.92,9765.46,13311.12,513064.26,-3545.66,2000-2005
+SN0902,Matam,Matam,Tree cover,98.55,108.95,31.66,175.84,77.29,2000-2005
+SN0902,Matam,Matam,Shrub cover,11095.14,7133.57,3132.39,15096.32,4001.17,2000-2005
+SN0902,Matam,Matam,Wet shrub/herb,17849.75,4085.22,6339.06,15595.9,-2253.85,2000-2005
+SN0902,Matam,Matam,Sparse natural veg,24286.82,2186.14,803.45,25669.51,1382.7,2000-2005
+SN0902,Matam,Matam,Barren land,1409.25,485.44,153.94,1740.76,331.51,2000-2005
+SN0902,Matam,Matam,Inland water,177.48,42.52,147.28,72.73,-104.75,2000-2005
+SN0903,Ranérou,Matam,Artificial surfaces,238.52,141.07,107.04,272.56,34.04,2000-2005
+SN0903,Ranérou,Matam,Herbaceous crops,6582.79,4940.31,4426.94,7096.16,513.37,2000-2005
+SN0903,Ranérou,Matam,Grassland,672827.38,90282.8,36707.99,726402.19,53574.81,2000-2005
+SN0903,Ranérou,Matam,Tree cover,421.21,1156.31,126.2,1451.31,1030.11,2000-2005
+SN0903,Ranérou,Matam,Shrub cover,760344.97,33194.36,88222.67,705316.66,-55028.31,2000-2005
+SN0903,Ranérou,Matam,Sparse natural veg,2575.23,194.45,335.25,2434.43,-140.8,2000-2005
+SN0903,Ranérou,Matam,Barren land,28.29,17.61,0.82,45.08,16.79,2000-2005
+SN0903,Ranérou,Matam,Inland water,7.57,0.0,0.0,7.57,0.0,2000-2005
+SN1001,Dagana,Saint-Louis,Artificial surfaces,2161.78,321.56,292.36,2190.98,29.2,2000-2005
+SN1001,Dagana,Saint-Louis,Herbaceous crops,22707.94,14338.13,9582.6,27463.47,4755.53,2000-2005
+SN1001,Dagana,Saint-Louis,Grassland,380876.38,13134.46,28713.85,365296.99,-15579.39,2000-2005
+SN1001,Dagana,Saint-Louis,Tree cover,15435.85,4177.92,5128.46,14485.31,-950.54,2000-2005
+SN1001,Dagana,Saint-Louis,Mangroves,364.54,8.12,58.76,313.9,-50.64,2000-2005
+SN1001,Dagana,Saint-Louis,Shrub cover,30043.62,23640.05,5977.35,47706.32,17662.69,2000-2005
+SN1001,Dagana,Saint-Louis,Wet shrub/herb,46367.97,6106.38,15196.6,37277.75,-9090.22,2000-2005
+SN1001,Dagana,Saint-Louis,Sparse natural veg,3274.92,477.23,679.71,3072.44,-202.48,2000-2005
+SN1001,Dagana,Saint-Louis,Barren land,10244.7,2747.96,1954.19,11038.48,793.77,2000-2005
+SN1001,Dagana,Saint-Louis,Inland water,16701.02,4407.51,1801.16,19307.36,2606.34,2000-2005
+SN1001,Dagana,Saint-Louis,Coastal water & intertidal,4.11,28.65,2.92,29.84,25.73,2000-2005
+SN1002,Podor,Saint-Louis,Artificial surfaces,2022.99,370.2,514.64,1878.54,-144.45,2000-2005
+SN1002,Podor,Saint-Louis,Herbaceous crops,905.65,586.91,386.44,1106.12,200.47,2000-2005
+SN1002,Podor,Saint-Louis,Grassland,1218010.53,20666.97,17939.18,1220738.33,2727.8,2000-2005
+SN1002,Podor,Saint-Louis,Tree cover,379.14,200.47,144.54,435.07,55.94,2000-2005
+SN1002,Podor,Saint-Louis,Shrub cover,5908.37,8850.42,1211.88,13546.91,7638.54,2000-2005
+SN1002,Podor,Saint-Louis,Wet shrub/herb,42915.29,8037.94,17240.48,33712.74,-9202.55,2000-2005
+SN1002,Podor,Saint-Louis,Sparse natural veg,19948.02,1958.02,3919.6,17986.44,-1961.58,2000-2005
+SN1002,Podor,Saint-Louis,Barren land,2452.22,768.04,682.27,2538.0,85.77,2000-2005
+SN1002,Podor,Saint-Louis,Inland water,251.03,721.96,121.91,851.08,600.05,2000-2005
+SN1003,Saint Louis,Saint-Louis,Artificial surfaces,2186.14,482.52,144.26,2524.4,338.26,2000-2005
+SN1003,Saint Louis,Saint-Louis,Herbaceous crops,14343.42,3271.91,7545.1,10070.23,-4273.19,2000-2005
+SN1003,Saint Louis,Saint-Louis,Grassland,47714.44,8799.59,4937.3,51576.73,3862.29,2000-2005
+SN1003,Saint Louis,Saint-Louis,Tree cover,789.94,129.48,485.99,433.43,-356.51,2000-2005
+SN1003,Saint Louis,Saint-Louis,Mangroves,1001.09,38.51,57.94,981.66,-19.44,2000-2005
+SN1003,Saint Louis,Saint-Louis,Shrub cover,3298.74,1975.72,877.08,4397.38,1098.64,2000-2005
+SN1003,Saint Louis,Saint-Louis,Wet shrub/herb,6316.8,915.41,1936.3,5295.91,-1020.89,2000-2005
+SN1003,Saint Louis,Saint-Louis,Sparse natural veg,282.87,156.22,32.67,406.42,123.55,2000-2005
+SN1003,Saint Louis,Saint-Louis,Barren land,895.7,498.31,196.73,1197.28,301.58,2000-2005
+SN1003,Saint Louis,Saint-Louis,Inland water,3198.46,450.95,507.98,3141.43,-57.03,2000-2005
+SN1003,Saint Louis,Saint-Louis,Coastal water & intertidal,7.94,6.39,3.65,10.68,2.74,2000-2005
+SN1101,Bounkiling,Sédhiou,Artificial surfaces,1065.42,404.32,199.47,1270.28,204.85,2000-2005
+SN1101,Bounkiling,Sédhiou,Herbaceous crops,5934.83,3686.82,747.6,8874.05,2939.22,2000-2005
+SN1101,Bounkiling,Sédhiou,Grassland,5622.21,351.95,683.55,5290.61,-331.6,2000-2005
+SN1101,Bounkiling,Sédhiou,Tree cover,243622.46,7000.44,2798.61,247824.29,4201.83,2000-2005
+SN1101,Bounkiling,Sédhiou,Mangroves,75.92,36.96,37.5,75.37,-0.55,2000-2005
+SN1101,Bounkiling,Sédhiou,Shrub cover,26162.17,1522.67,8760.9,18923.94,-7238.23,2000-2005
+SN1101,Bounkiling,Sédhiou,Wet shrub/herb,484.44,343.83,397.57,430.7,-53.75,2000-2005
+SN1101,Bounkiling,Sédhiou,Inland water,3383.05,345.29,66.16,3662.19,279.13,2000-2005
+SN1101,Bounkiling,Sédhiou,Coastal water & intertidal,5.66,4.56,5.47,4.74,-0.91,2000-2005
+SN1102,Goudomp,Sédhiou,Artificial surfaces,1244.82,361.71,260.42,1346.1,101.29,2000-2005
+SN1102,Goudomp,Sédhiou,Herbaceous crops,668.76,178.3,216.9,630.17,-38.6,2000-2005
+SN1102,Goudomp,Sédhiou,Grassland,4470.1,267.54,1001.55,3736.1,-734.01,2000-2005
+SN1102,Goudomp,Sédhiou,Tree cover,151981.87,1727.16,618.03,153091.0,1109.13,2000-2005
+SN1102,Goudomp,Sédhiou,Mangroves,181.4,61.5,95.17,147.73,-33.67,2000-2005
+SN1102,Goudomp,Sédhiou,Shrub cover,3095.71,357.88,1097.54,2356.05,-739.66,2000-2005
+SN1102,Goudomp,Sédhiou,Wet shrub/herb,620.04,495.12,478.51,636.64,16.61,2000-2005
+SN1102,Goudomp,Sédhiou,Barren land,0.82,0.36,0.0,1.19,0.36,2000-2005
+SN1102,Goudomp,Sédhiou,Inland water,13062.29,472.3,128.3,13406.29,344.01,2000-2005
+SN1102,Goudomp,Sédhiou,Coastal water & intertidal,41.06,15.06,40.51,15.6,-25.46,2000-2005
+SN1103,Sédhiou,Sédhiou,Artificial surfaces,1380.51,354.68,259.24,1475.95,95.45,2000-2005
+SN1103,Sédhiou,Sédhiou,Herbaceous crops,1357.69,949.81,400.77,1906.74,549.04,2000-2005
+SN1103,Sédhiou,Sédhiou,Grassland,11070.14,749.7,1439.82,10380.02,-690.12,2000-2005
+SN1103,Sédhiou,Sédhiou,Tree cover,228604.52,4962.03,1095.53,232471.01,3866.49,2000-2005
+SN1103,Sédhiou,Sédhiou,Mangroves,207.77,113.06,159.96,160.87,-46.9,2000-2005
+SN1103,Sédhiou,Sédhiou,Shrub cover,12499.65,916.6,4870.96,8545.28,-3954.36,2000-2005
+SN1103,Sédhiou,Sédhiou,Wet shrub/herb,1044.07,672.96,880.28,836.75,-207.32,2000-2005
+SN1103,Sédhiou,Sédhiou,Barren land,0.82,0.73,0.09,1.46,0.64,2000-2005
+SN1103,Sédhiou,Sédhiou,Inland water,17325.8,669.4,232.41,17762.79,436.99,2000-2005
+SN1103,Sédhiou,Sédhiou,Coastal water & intertidal,82.03,23.72,73.64,32.12,-49.91,2000-2005
+SN1201,Bakel,Tambacounda,Artificial surfaces,1297.19,251.3,280.32,1268.18,-29.02,2000-2005
+SN1201,Bakel,Tambacounda,Herbaceous crops,3021.53,658.36,1279.68,2400.21,-621.31,2000-2005
+SN1201,Bakel,Tambacounda,Grassland,137361.42,8562.89,11192.78,134731.53,-2629.89,2000-2005
+SN1201,Bakel,Tambacounda,Tree cover,14491.88,1457.7,1472.12,14477.47,-14.42,2000-2005
+SN1201,Bakel,Tambacounda,Shrub cover,510475.52,11752.41,8643.83,513584.1,3108.58,2000-2005
+SN1201,Bakel,Tambacounda,Wet shrub/herb,2065.78,755.54,612.74,2208.59,142.8,2000-2005
+SN1201,Bakel,Tambacounda,Sparse natural veg,318.55,24.27,13.78,329.04,10.49,2000-2005
+SN1201,Bakel,Tambacounda,Barren land,65.61,37.41,21.99,81.03,15.42,2000-2005
+SN1201,Bakel,Tambacounda,Inland water,974.99,421.66,404.32,992.33,17.34,2000-2005
+SN1202,Goudiry,Tambacounda,Artificial surfaces,943.61,311.8,230.59,1024.82,81.21,2000-2005
+SN1202,Goudiry,Tambacounda,Herbaceous crops,5320.54,1845.69,2230.67,4935.56,-384.98,2000-2005
+SN1202,Goudiry,Tambacounda,Grassland,35145.08,8288.42,7240.97,36192.53,1047.45,2000-2005
+SN1202,Goudiry,Tambacounda,Tree cover,74880.98,19567.97,11894.12,82554.84,7673.85,2000-2005
+SN1202,Goudiry,Tambacounda,Shrub cover,1450795.72,18855.59,27262.54,1442388.77,-8406.95,2000-2005
+SN1202,Goudiry,Tambacounda,Wet shrub/herb,1.0,0.46,0.36,1.09,0.09,2000-2005
+SN1202,Goudiry,Tambacounda,Sparse natural veg,148.28,1.46,11.77,137.97,-10.31,2000-2005
+SN1202,Goudiry,Tambacounda,Barren land,5.29,0.73,1.37,4.65,-0.64,2000-2005
+SN1202,Goudiry,Tambacounda,Inland water,0.0,0.27,0.0,0.27,0.27,2000-2005
+SN1203,Koumpentoum,Tambacounda,Artificial surfaces,1068.43,319.28,193.81,1193.9,125.47,2000-2005
+SN1203,Koumpentoum,Tambacounda,Herbaceous crops,9626.49,7256.12,4516.91,12365.69,2739.2,2000-2005
+SN1203,Koumpentoum,Tambacounda,Grassland,85921.83,27219.01,23062.35,90078.49,4156.66,2000-2005
+SN1203,Koumpentoum,Tambacounda,Tree cover,814.76,975.54,390.82,1399.49,584.72,2000-2005
+SN1203,Koumpentoum,Tambacounda,Shrub cover,590102.64,20052.41,27657.65,582497.4,-7605.23,2000-2005
+SN1203,Koumpentoum,Tambacounda,Wet shrub/herb,2.28,0.09,0.18,2.19,-0.09,2000-2005
+SN1203,Koumpentoum,Tambacounda,Sparse natural veg,1.19,0.0,0.18,1.0,-0.18,2000-2005
+SN1203,Koumpentoum,Tambacounda,Inland water,0.55,0.0,0.55,0.0,-0.55,2000-2005
+SN1204,Tambacounda,Tambacounda,Artificial surfaces,2670.31,835.02,392.46,3112.87,442.56,2000-2005
+SN1204,Tambacounda,Tambacounda,Herbaceous crops,16412.49,2640.11,7197.72,11854.88,-4557.61,2000-2005
+SN1204,Tambacounda,Tambacounda,Grassland,21454.54,15272.34,6876.16,29850.72,8396.18,2000-2005
+SN1204,Tambacounda,Tambacounda,Tree cover,368752.32,36450.49,44013.38,361189.42,-7562.9,2000-2005
+SN1204,Tambacounda,Tambacounda,Shrub cover,924352.63,53000.03,49752.48,927600.18,3247.55,2000-2005
+SN1204,Tambacounda,Tambacounda,Wet shrub/herb,2403.59,386.9,172.73,2617.75,214.16,2000-2005
+SN1204,Tambacounda,Tambacounda,Sparse natural veg,4.93,2.46,3.65,3.74,-1.19,2000-2005
+SN1204,Tambacounda,Tambacounda,Barren land,2.46,0.82,0.91,2.37,-0.09,2000-2005
+SN1204,Tambacounda,Tambacounda,Inland water,422.94,66.89,245.55,244.27,-178.67,2000-2005
+SN1301,Mbour,Thiès,Artificial surfaces,4716.84,1763.02,585.09,5894.77,1177.93,2000-2005
+SN1301,Mbour,Thiès,Herbaceous crops,130064.51,13953.33,4802.25,139215.6,9151.08,2000-2005
+SN1301,Mbour,Thiès,Grassland,30325.22,3173.18,11401.1,22097.3,-8227.92,2000-2005
+SN1301,Mbour,Thiès,Tree cover,5827.61,2583.81,1797.88,6613.54,785.93,2000-2005
+SN1301,Mbour,Thiès,Mangroves,990.05,77.56,26.46,1041.15,51.1,2000-2005
+SN1301,Mbour,Thiès,Shrub cover,15562.23,4200.37,7088.13,12674.48,-2887.76,2000-2005
+SN1301,Mbour,Thiès,Wet shrub/herb,462.36,261.88,282.32,441.92,-20.44,2000-2005
+SN1301,Mbour,Thiès,Sparse natural veg,53.38,17.52,20.07,50.83,-2.55,2000-2005
+SN1301,Mbour,Thiès,Barren land,568.75,91.52,115.52,544.76,-24.0,2000-2005
+SN1301,Mbour,Thiès,Inland water,230.4,135.41,94.63,271.19,40.79,2000-2005
+SN1301,Mbour,Thiès,Coastal water & intertidal,276.39,46.81,90.98,232.23,-44.16,2000-2005
+SN1302,Thiès,Thiès,Artificial surfaces,6349.19,1472.3,786.02,7035.48,686.28,2000-2005
+SN1302,Thiès,Thiès,Herbaceous crops,92511.28,12819.11,4486.16,100844.23,8332.94,2000-2005
+SN1302,Thiès,Thiès,Grassland,37798.87,3404.77,11988.65,29214.99,-8583.88,2000-2005
+SN1302,Thiès,Thiès,Tree cover,5401.3,1320.37,1212.79,5508.88,107.58,2000-2005
+SN1302,Thiès,Thiès,Shrub cover,17823.38,4287.24,4825.24,17285.38,-538.0,2000-2005
+SN1302,Thiès,Thiès,Wet shrub/herb,9.31,3.01,7.48,4.84,-4.47,2000-2005
+SN1302,Thiès,Thiès,Sparse natural veg,148.74,22.99,20.44,151.29,2.55,2000-2005
+SN1302,Thiès,Thiès,Barren land,185.51,41.34,12.5,214.34,28.83,2000-2005
+SN1302,Thiès,Thiès,Inland water,92.44,7.21,49.73,49.91,-42.52,2000-2005
+SN1302,Thiès,Thiès,Coastal water & intertidal,2.28,12.23,1.55,12.96,10.68,2000-2005
+SN1303,Tivaouane,Thiès,Artificial surfaces,5488.44,969.52,489.64,5968.32,479.88,2000-2005
+SN1303,Tivaouane,Thiès,Herbaceous crops,154564.76,36030.28,11925.69,178669.36,24104.59,2000-2005
+SN1303,Tivaouane,Thiès,Grassland,129003.65,12200.81,38771.4,102433.05,-26570.6,2000-2005
+SN1303,Tivaouane,Thiès,Tree cover,2629.16,645.31,534.9,2739.57,110.41,2000-2005
+SN1303,Tivaouane,Thiès,Shrub cover,10522.74,3912.39,1825.71,12609.42,2086.68,2000-2005
+SN1303,Tivaouane,Thiès,Wet shrub/herb,428.05,90.06,144.45,373.66,-54.38,2000-2005
+SN1303,Tivaouane,Thiès,Sparse natural veg,1748.42,345.65,332.51,1761.56,13.14,2000-2005
+SN1303,Tivaouane,Thiès,Barren land,3352.85,523.68,557.07,3319.45,-33.4,2000-2005
+SN1303,Tivaouane,Thiès,Inland water,678.44,47.08,183.5,542.02,-136.42,2000-2005
+SN1303,Tivaouane,Thiès,Coastal water & intertidal,21.63,20.17,20.07,21.72,0.09,2000-2005
+SN1401,Bignona,Ziguinchor,Artificial surfaces,2591.01,1003.01,407.34,3186.69,595.67,2000-2005
+SN1401,Bignona,Ziguinchor,Herbaceous crops,2751.89,1320.19,689.75,3382.32,630.44,2000-2005
+SN1401,Bignona,Ziguinchor,Grassland,59068.18,5249.37,8966.3,55351.24,-3716.93,2000-2005
+SN1401,Bignona,Ziguinchor,Tree cover,339297.06,2745.95,3452.77,338590.25,-706.81,2000-2005
+SN1401,Bignona,Ziguinchor,Mangroves,64814.22,2063.23,1830.27,65047.18,232.96,2000-2005
+SN1401,Bignona,Ziguinchor,Shrub cover,10731.24,2168.99,2309.15,10591.08,-140.16,2000-2005
+SN1401,Bignona,Ziguinchor,Wet shrub/herb,6296.54,4064.87,3326.3,7035.11,738.57,2000-2005
+SN1401,Bignona,Ziguinchor,Sparse natural veg,56.3,13.96,25.37,44.89,-11.41,2000-2005
+SN1401,Bignona,Ziguinchor,Barren land,1348.48,118.71,265.35,1201.84,-146.64,2000-2005
+SN1401,Bignona,Ziguinchor,Inland water,44872.4,6140.42,4008.57,47004.25,2131.85,2000-2005
+SN1401,Bignona,Ziguinchor,Coastal water & intertidal,778.99,700.61,308.15,1171.45,392.46,2000-2005
+SN1402,Oussouye,Ziguinchor,Artificial surfaces,516.1,245.46,103.2,658.36,142.26,2000-2005
+SN1402,Oussouye,Ziguinchor,Herbaceous crops,337.53,210.06,37.5,510.08,172.55,2000-2005
+SN1402,Oussouye,Ziguinchor,Grassland,18428.91,1283.96,2244.18,17468.7,-960.21,2000-2005
+SN1402,Oussouye,Ziguinchor,Tree cover,30105.22,600.87,884.84,29821.25,-283.97,2000-2005
+SN1402,Oussouye,Ziguinchor,Mangroves,20582.11,659.18,536.18,20705.12,123.0,2000-2005
+SN1402,Oussouye,Ziguinchor,Shrub cover,1370.56,356.14,237.34,1489.37,118.81,2000-2005
+SN1402,Oussouye,Ziguinchor,Wet shrub/herb,2052.01,926.91,1030.29,1948.62,-103.39,2000-2005
+SN1402,Oussouye,Ziguinchor,Sparse natural veg,7.57,0.27,1.92,5.93,-1.64,2000-2005
+SN1402,Oussouye,Ziguinchor,Barren land,194.73,16.79,27.01,184.51,-10.22,2000-2005
+SN1402,Oussouye,Ziguinchor,Inland water,13206.73,1945.88,1206.22,13946.4,739.66,2000-2005
+SN1402,Oussouye,Ziguinchor,Coastal water & intertidal,976.73,490.74,427.59,1039.87,63.14,2000-2005
+SN1403,Ziguinchor,Ziguinchor,Artificial surfaces,2109.68,299.11,246.37,2162.42,52.74,2000-2005
+SN1403,Ziguinchor,Ziguinchor,Herbaceous crops,82.95,67.52,38.05,112.42,29.47,2000-2005
+SN1403,Ziguinchor,Ziguinchor,Grassland,12171.06,923.62,1576.69,11517.99,-653.07,2000-2005
+SN1403,Ziguinchor,Ziguinchor,Tree cover,75601.76,725.34,680.53,75646.56,44.8,2000-2005
+SN1403,Ziguinchor,Ziguinchor,Mangroves,9396.27,561.36,624.05,9333.58,-62.69,2000-2005
+SN1403,Ziguinchor,Ziguinchor,Shrub cover,2445.38,374.49,457.7,2362.16,-83.22,2000-2005
+SN1403,Ziguinchor,Ziguinchor,Wet shrub/herb,1470.2,640.48,794.96,1315.72,-154.48,2000-2005
+SN1403,Ziguinchor,Ziguinchor,Sparse natural veg,13.78,0.64,2.28,12.14,-1.64,2000-2005
+SN1403,Ziguinchor,Ziguinchor,Barren land,199.74,7.39,19.62,187.52,-12.23,2000-2005
+SN1403,Ziguinchor,Ziguinchor,Inland water,8538.16,1178.57,421.57,9295.17,757.0,2000-2005
+SN1403,Ziguinchor,Ziguinchor,Coastal water & intertidal,514.83,209.23,125.92,598.14,83.31,2000-2005
+SN0101,Dakar,Dakar,Artificial surfaces,6639.36,185.78,310.34,6514.81,-124.55,2005-2010
+SN0101,Dakar,Dakar,Herbaceous crops,0.09,1.09,0.09,1.09,1.0,2005-2010
+SN0101,Dakar,Dakar,Grassland,677.34,298.75,125.83,850.26,172.92,2005-2010
+SN0101,Dakar,Dakar,Tree cover,140.8,21.17,40.61,121.36,-19.44,2005-2010
+SN0101,Dakar,Dakar,Shrub cover,248.65,53.93,61.32,241.26,-7.39,2005-2010
+SN0101,Dakar,Dakar,Wet shrub/herb,26.1,17.25,12.41,30.93,4.84,2005-2010
+SN0101,Dakar,Dakar,Sparse natural veg,13.69,3.1,9.31,7.48,-6.2,2005-2010
+SN0101,Dakar,Dakar,Barren land,71.54,13.78,24.82,60.5,-11.04,2005-2010
+SN0101,Dakar,Dakar,Inland water,30.84,1.46,12.77,19.53,-11.31,2005-2010
+SN0101,Dakar,Dakar,Coastal water & intertidal,6.11,5.02,3.83,7.3,1.19,2005-2010
+SN0102,Guédiawaye,Dakar,Artificial surfaces,1073.0,73.82,35.59,1111.23,38.23,2005-2010
+SN0102,Guédiawaye,Dakar,Herbaceous crops,1.73,2.19,1.73,2.19,0.46,2005-2010
+SN0102,Guédiawaye,Dakar,Grassland,132.58,40.06,42.8,129.85,-2.74,2005-2010
+SN0102,Guédiawaye,Dakar,Tree cover,65.97,7.57,14.23,59.31,-6.66,2005-2010
+SN0102,Guédiawaye,Dakar,Shrub cover,32.12,8.67,20.8,19.98,-12.14,2005-2010
+SN0102,Guédiawaye,Dakar,Wet shrub/herb,2.92,3.38,1.28,5.02,2.1,2005-2010
+SN0102,Guédiawaye,Dakar,Sparse natural veg,30.75,9.4,20.17,19.98,-10.77,2005-2010
+SN0102,Guédiawaye,Dakar,Barren land,66.61,6.02,14.23,58.4,-8.21,2005-2010
+SN0102,Guédiawaye,Dakar,Inland water,0.73,0.18,0.55,0.36,-0.36,2005-2010
+SN0102,Guédiawaye,Dakar,Coastal water & intertidal,0.0,0.09,0.0,0.09,0.09,2005-2010
+SN0103,Pikine,Dakar,Artificial surfaces,2863.76,264.9,143.08,2985.57,121.82,2005-2010
+SN0103,Pikine,Dakar,Herbaceous crops,201.39,81.3,132.13,150.56,-50.83,2005-2010
+SN0103,Pikine,Dakar,Grassland,649.69,190.98,273.93,566.75,-82.95,2005-2010
+SN0103,Pikine,Dakar,Tree cover,353.22,51.92,152.39,252.76,-100.47,2005-2010
+SN0103,Pikine,Dakar,Shrub cover,375.12,255.22,137.51,492.84,117.71,2005-2010
+SN0103,Pikine,Dakar,Wet shrub/herb,32.94,21.35,13.5,40.79,7.85,2005-2010
+SN0103,Pikine,Dakar,Sparse natural veg,12.5,4.84,10.86,6.48,-6.02,2005-2010
+SN0103,Pikine,Dakar,Barren land,53.56,14.33,32.03,35.86,-17.7,2005-2010
+SN0103,Pikine,Dakar,Inland water,22.63,23.09,12.77,32.94,10.31,2005-2010
+SN0103,Pikine,Dakar,Coastal water & intertidal,0.82,0.55,0.27,1.09,0.27,2005-2010
+SN0104,Rufisque,Dakar,Artificial surfaces,4135.49,1089.6,671.68,4553.41,417.92,2005-2010
+SN0104,Rufisque,Dakar,Herbaceous crops,12375.55,3692.21,2931.37,13136.38,760.83,2005-2010
+SN0104,Rufisque,Dakar,Grassland,9555.13,1598.59,2768.04,8385.69,-1169.45,2005-2010
+SN0104,Rufisque,Dakar,Tree cover,2850.98,1506.06,1136.96,3220.08,369.1,2005-2010
+SN0104,Rufisque,Dakar,Shrub cover,5563.45,2098.27,2466.0,5195.71,-367.73,2005-2010
+SN0104,Rufisque,Dakar,Wet shrub/herb,160.87,229.13,52.29,337.71,176.84,2005-2010
+SN0104,Rufisque,Dakar,Sparse natural veg,165.62,95.99,69.26,192.35,26.74,2005-2010
+SN0104,Rufisque,Dakar,Barren land,677.34,91.71,189.52,579.52,-97.82,2005-2010
+SN0104,Rufisque,Dakar,Inland water,276.58,66.61,208.6,134.59,-141.98,2005-2010
+SN0104,Rufisque,Dakar,Coastal water & intertidal,33.03,40.97,15.42,58.58,25.55,2005-2010
+SN0105,Keur Massar,Dakar,Artificial surfaces,2118.98,572.68,217.08,2474.58,355.6,2005-2010
+SN0105,Keur Massar,Dakar,Herbaceous crops,508.62,100.56,295.92,313.26,-195.36,2005-2010
+SN0105,Keur Massar,Dakar,Grassland,1205.76,318.37,464.64,1059.49,-146.27,2005-2010
+SN0105,Keur Massar,Dakar,Tree cover,159.78,28.83,65.97,122.64,-37.14,2005-2010
+SN0105,Keur Massar,Dakar,Shrub cover,311.52,146.27,141.8,316.0,4.47,2005-2010
+SN0105,Keur Massar,Dakar,Wet shrub/herb,38.05,25.28,24.0,39.33,1.28,2005-2010
+SN0105,Keur Massar,Dakar,Sparse natural veg,110.59,98.55,76.38,132.77,22.17,2005-2010
+SN0105,Keur Massar,Dakar,Barren land,97.91,35.31,49.37,83.86,-14.05,2005-2010
+SN0105,Keur Massar,Dakar,Inland water,30.11,25.82,16.42,39.51,9.4,2005-2010
+SN0105,Keur Massar,Dakar,Coastal water & intertidal,0.09,0.0,0.09,0.0,-0.09,2005-2010
+SN0201,Bambey,Diourbel,Artificial surfaces,2761.56,542.75,232.14,3072.17,310.61,2005-2010
+SN0201,Bambey,Diourbel,Herbaceous crops,123211.35,3323.56,1891.13,124643.78,1432.43,2005-2010
+SN0201,Bambey,Diourbel,Grassland,6951.34,1400.76,3190.98,5161.13,-1790.21,2005-2010
+SN0201,Bambey,Diourbel,Tree cover,121.63,15.69,35.95,101.38,-20.26,2005-2010
+SN0201,Bambey,Diourbel,Shrub cover,237.43,117.35,49.91,304.86,67.43,2005-2010
+SN0201,Bambey,Diourbel,Sparse natural veg,1.82,0.27,0.09,2.01,0.18,2005-2010
+SN0201,Bambey,Diourbel,Barren land,0.18,0.0,0.18,0.0,-0.18,2005-2010
+SN0201,Bambey,Diourbel,Inland water,44.07,0.0,0.0,44.07,0.0,2005-2010
+SN0202,Diourbel,Diourbel,Artificial surfaces,2304.22,247.47,259.33,2292.36,-11.86,2005-2010
+SN0202,Diourbel,Diourbel,Herbaceous crops,120991.99,2345.1,1954.0,121383.09,391.09,2005-2010
+SN0202,Diourbel,Diourbel,Grassland,5014.04,1740.85,2212.15,4542.74,-471.3,2005-2010
+SN0202,Diourbel,Diourbel,Tree cover,17.25,24.45,6.02,35.68,18.43,2005-2010
+SN0202,Diourbel,Diourbel,Shrub cover,271.92,129.66,57.3,344.28,72.36,2005-2010
+SN0202,Diourbel,Diourbel,Sparse natural veg,0.36,1.0,0.0,1.37,1.0,2005-2010
+SN0202,Diourbel,Diourbel,Barren land,0.46,0.46,0.18,0.73,0.27,2005-2010
+SN0202,Diourbel,Diourbel,Inland water,15.79,0.0,0.0,15.79,0.0,2005-2010
+SN0203,Mbacké,Diourbel,Artificial surfaces,8084.2,1642.57,358.33,9368.44,1284.24,2005-2010
+SN0203,Mbacké,Diourbel,Herbaceous crops,173396.81,11297.71,29796.89,154897.64,-18499.17,2005-2010
+SN0203,Mbacké,Diourbel,Grassland,42081.73,29436.73,12617.45,58901.01,16819.28,2005-2010
+SN0203,Mbacké,Diourbel,Tree cover,7.48,1.46,4.56,4.38,-3.1,2005-2010
+SN0203,Mbacké,Diourbel,Shrub cover,409.43,597.95,201.39,806.0,396.57,2005-2010
+SN0203,Mbacké,Diourbel,Sparse natural veg,12.23,6.39,7.12,11.5,-0.73,2005-2010
+SN0203,Mbacké,Diourbel,Barren land,2.1,4.11,1.19,5.02,2.92,2005-2010
+SN0203,Mbacké,Diourbel,Inland water,27.56,0.0,0.0,27.56,0.0,2005-2010
+SN0301,Fatick,Fatick,Artificial surfaces,3051.36,461.35,524.04,2988.68,-62.69,2005-2010
+SN0301,Fatick,Fatick,Herbaceous crops,160107.68,3630.25,4970.42,158767.51,-1340.17,2005-2010
+SN0301,Fatick,Fatick,Grassland,55625.36,7452.85,6097.8,56980.4,1355.05,2005-2010
+SN0301,Fatick,Fatick,Tree cover,654.8,328.59,148.1,835.29,180.49,2005-2010
+SN0301,Fatick,Fatick,Mangroves,4449.75,515.92,62.69,4902.99,453.23,2005-2010
+SN0301,Fatick,Fatick,Shrub cover,4547.57,2107.03,878.09,5776.51,1228.94,2005-2010
+SN0301,Fatick,Fatick,Wet shrub/herb,6322.0,5808.91,2687.92,9442.99,3120.99,2005-2010
+SN0301,Fatick,Fatick,Sparse natural veg,474.22,14.96,123.64,365.54,-108.68,2005-2010
+SN0301,Fatick,Fatick,Barren land,12028.98,425.59,3992.32,8462.24,-3566.74,2005-2010
+SN0301,Fatick,Fatick,Inland water,14666.08,1706.26,2818.95,13553.39,-1112.69,2005-2010
+SN0301,Fatick,Fatick,Coastal water & intertidal,368.74,66.89,214.62,221.0,-147.73,2005-2010
+SN0302,Foundiougne,Fatick,Artificial surfaces,2620.67,601.15,423.58,2798.24,177.57,2005-2010
+SN0302,Foundiougne,Fatick,Herbaceous crops,89186.9,8120.33,5752.06,91555.18,2368.28,2005-2010
+SN0302,Foundiougne,Fatick,Grassland,28888.87,4490.0,3626.23,29752.63,863.76,2005-2010
+SN0302,Foundiougne,Fatick,Tree cover,53153.88,3599.77,7392.44,49361.21,-3792.67,2005-2010
+SN0302,Foundiougne,Fatick,Mangroves,64058.31,1268.73,875.81,64451.23,392.92,2005-2010
+SN0302,Foundiougne,Fatick,Shrub cover,21733.49,7136.67,6508.7,22361.47,627.98,2005-2010
+SN0302,Foundiougne,Fatick,Wet shrub/herb,4594.2,3030.56,2260.15,5364.62,770.41,2005-2010
+SN0302,Foundiougne,Fatick,Sparse natural veg,97.27,9.49,34.31,72.45,-24.82,2005-2010
+SN0302,Foundiougne,Fatick,Barren land,2055.02,135.05,522.49,1667.57,-387.44,2005-2010
+SN0302,Foundiougne,Fatick,Inland water,24425.15,2040.97,1906.28,24559.84,134.68,2005-2010
+SN0302,Foundiougne,Fatick,Coastal water & intertidal,2631.71,255.77,1386.44,1501.05,-1130.67,2005-2010
+SN0303,Gossas,Fatick,Artificial surfaces,822.24,117.25,130.67,808.83,-13.41,2005-2010
+SN0303,Gossas,Fatick,Herbaceous crops,118909.69,6959.92,15861.9,110007.72,-8901.97,2005-2010
+SN0303,Gossas,Fatick,Grassland,24468.77,15605.49,7031.46,33042.79,8574.02,2005-2010
+SN0303,Gossas,Fatick,Tree cover,58.58,10.68,21.26,48.0,-10.58,2005-2010
+SN0303,Gossas,Fatick,Shrub cover,951.09,816.95,464.18,1303.86,352.77,2005-2010
+SN0303,Gossas,Fatick,Sparse natural veg,3.01,0.0,0.91,2.1,-0.91,2005-2010
+SN0303,Gossas,Fatick,Barren land,0.55,0.09,0.0,0.64,0.09,2005-2010
+SN0401,Birkelane,Kaffrine,Artificial surfaces,870.61,172.73,102.29,941.05,70.44,2005-2010
+SN0401,Birkelane,Kaffrine,Herbaceous crops,82519.25,4972.79,11014.57,76477.47,-6041.78,2005-2010
+SN0401,Birkelane,Kaffrine,Grassland,22196.31,7605.14,4940.77,24860.68,2664.38,2005-2010
+SN0401,Birkelane,Kaffrine,Tree cover,515.92,216.62,288.35,444.2,-71.72,2005-2010
+SN0401,Birkelane,Kaffrine,Shrub cover,8542.63,5060.03,1618.48,11984.18,3441.55,2005-2010
+SN0401,Birkelane,Kaffrine,Wet shrub/herb,427.87,63.6,211.06,280.41,-147.46,2005-2010
+SN0401,Birkelane,Kaffrine,Sparse natural veg,0.55,0.18,0.09,0.64,0.09,2005-2010
+SN0401,Birkelane,Kaffrine,Barren land,1.64,1.55,0.91,2.28,0.64,2005-2010
+SN0401,Birkelane,Kaffrine,Inland water,80.03,125.01,41.15,163.88,83.86,2005-2010
+SN0402,Kaffrine,Kaffrine,Artificial surfaces,1761.65,328.95,215.07,1875.53,113.88,2005-2010
+SN0402,Kaffrine,Kaffrine,Herbaceous crops,110650.3,12985.36,26251.32,97384.34,-13265.95,2005-2010
+SN0402,Kaffrine,Kaffrine,Grassland,85658.76,26313.37,13711.43,98260.7,12601.94,2005-2010
+SN0402,Kaffrine,Kaffrine,Tree cover,2803.35,721.78,1690.3,1834.83,-968.52,2005-2010
+SN0402,Kaffrine,Kaffrine,Shrub cover,66085.22,12808.43,11285.49,67608.17,1522.94,2005-2010
+SN0402,Kaffrine,Kaffrine,Wet shrub/herb,6.39,1.92,5.11,3.19,-3.19,2005-2010
+SN0402,Kaffrine,Kaffrine,Sparse natural veg,11.77,0.64,3.1,9.31,-2.46,2005-2010
+SN0402,Kaffrine,Kaffrine,Barren land,1.82,1.73,0.46,3.1,1.28,2005-2010
+SN0402,Kaffrine,Kaffrine,Inland water,0.0,0.09,0.0,0.09,0.09,2005-2010
+SN0403,Koungheul,Kaffrine,Artificial surfaces,1402.95,152.02,343.28,1211.69,-191.26,2005-2010
+SN0403,Koungheul,Kaffrine,Herbaceous crops,26183.88,9988.84,11096.15,25076.58,-1107.31,2005-2010
+SN0403,Koungheul,Kaffrine,Grassland,131421.02,24620.52,30587.83,125453.7,-5967.32,2005-2010
+SN0403,Koungheul,Kaffrine,Tree cover,1083.85,555.25,622.5,1016.6,-67.25,2005-2010
+SN0403,Koungheul,Kaffrine,Shrub cover,294306.59,28795.16,21461.75,301639.99,7333.4,2005-2010
+SN0403,Koungheul,Kaffrine,Wet shrub/herb,2.1,0.09,0.64,1.55,-0.55,2005-2010
+SN0403,Koungheul,Kaffrine,Sparse natural veg,2.65,0.0,0.0,2.65,0.0,2005-2010
+SN0403,Koungheul,Kaffrine,Barren land,0.0,0.27,0.0,0.27,0.27,2005-2010
+SN0403,Koungheul,Kaffrine,Inland water,55.02,0.0,0.0,55.02,0.0,2005-2010
+SN0404,Malem-Hodar,Kaffrine,Artificial surfaces,597.95,152.84,94.17,656.63,58.67,2005-2010
+SN0404,Malem-Hodar,Kaffrine,Herbaceous crops,84576.27,11799.22,33222.1,63153.39,-21422.88,2005-2010
+SN0404,Malem-Hodar,Kaffrine,Grassland,64690.48,28781.74,15141.67,78330.56,13640.07,2005-2010
+SN0404,Malem-Hodar,Kaffrine,Tree cover,310.79,62.32,230.77,142.35,-168.45,2005-2010
+SN0404,Malem-Hodar,Kaffrine,Shrub cover,118931.41,21963.35,14071.04,126823.71,7892.3,2005-2010
+SN0404,Malem-Hodar,Kaffrine,Sparse natural veg,0.64,0.0,0.09,0.55,-0.09,2005-2010
+SN0404,Malem-Hodar,Kaffrine,Barren land,0.09,0.36,0.0,0.46,0.36,2005-2010
+SN0501,Guinguinéo,Kaolack,Artificial surfaces,1013.32,200.02,141.25,1072.08,58.76,2005-2010
+SN0501,Guinguinéo,Kaolack,Herbaceous crops,90235.26,5096.53,11335.04,83996.75,-6238.51,2005-2010
+SN0501,Guinguinéo,Kaolack,Grassland,14554.02,10324.91,4812.47,20066.46,5512.44,2005-2010
+SN0501,Guinguinéo,Kaolack,Tree cover,204.95,42.89,141.44,106.4,-98.55,2005-2010
+SN0501,Guinguinéo,Kaolack,Shrub cover,1391.91,1416.46,618.12,2190.25,798.34,2005-2010
+SN0501,Guinguinéo,Kaolack,Wet shrub/herb,240.62,177.48,78.93,339.17,98.55,2005-2010
+SN0501,Guinguinéo,Kaolack,Sparse natural veg,12.14,1.92,4.74,9.31,-2.83,2005-2010
+SN0501,Guinguinéo,Kaolack,Barren land,302.13,25.73,107.22,220.64,-81.49,2005-2010
+SN0501,Guinguinéo,Kaolack,Inland water,55.02,5.47,52.19,8.3,-46.72,2005-2010
+SN0502,Kaolack,Kaolack,Artificial surfaces,4086.49,553.42,354.41,4285.51,199.01,2005-2010
+SN0502,Kaolack,Kaolack,Herbaceous crops,133361.79,5429.86,11110.29,127681.36,-5680.43,2005-2010
+SN0502,Kaolack,Kaolack,Grassland,24483.19,7320.26,4223.55,27579.9,3096.72,2005-2010
+SN0502,Kaolack,Kaolack,Tree cover,5351.66,1308.87,2053.38,4607.16,-744.5,2005-2010
+SN0502,Kaolack,Kaolack,Mangroves,0.09,0.18,0.0,0.27,0.18,2005-2010
+SN0502,Kaolack,Kaolack,Shrub cover,11598.84,7022.7,3407.33,15214.21,3615.37,2005-2010
+SN0502,Kaolack,Kaolack,Wet shrub/herb,3027.46,2623.5,1101.01,4549.95,1522.49,2005-2010
+SN0502,Kaolack,Kaolack,Sparse natural veg,137.06,7.85,47.45,97.45,-39.6,2005-2010
+SN0502,Kaolack,Kaolack,Barren land,5309.32,357.7,1522.67,4144.34,-1164.98,2005-2010
+SN0502,Kaolack,Kaolack,Inland water,3063.68,463.73,1267.63,2259.78,-803.9,2005-2010
+SN0502,Kaolack,Kaolack,Coastal water & intertidal,0.82,0.36,0.73,0.46,-0.36,2005-2010
+SN0503,Nioro du Rip,Kaolack,Artificial surfaces,2931.01,415.55,401.31,2945.24,14.23,2005-2010
+SN0503,Nioro du Rip,Kaolack,Herbaceous crops,183207.53,6377.02,10037.2,179547.35,-3660.18,2005-2010
+SN0503,Nioro du Rip,Kaolack,Grassland,13483.31,3728.52,3665.56,13546.27,62.96,2005-2010
+SN0503,Nioro du Rip,Kaolack,Tree cover,10908.08,2759.09,2630.62,11036.56,128.48,2005-2010
+SN0503,Nioro du Rip,Kaolack,Mangroves,1865.04,64.79,18.52,1911.3,46.26,2005-2010
+SN0503,Nioro du Rip,Kaolack,Shrub cover,17320.97,7209.85,4289.98,20240.84,2919.87,2005-2010
+SN0503,Nioro du Rip,Kaolack,Wet shrub/herb,1792.04,972.62,763.66,2001.0,208.96,2005-2010
+SN0503,Nioro du Rip,Kaolack,Sparse natural veg,1.28,0.64,0.27,1.64,0.36,2005-2010
+SN0503,Nioro du Rip,Kaolack,Barren land,6.66,68.07,2.28,72.45,65.79,2005-2010
+SN0503,Nioro du Rip,Kaolack,Inland water,619.95,566.2,449.49,736.65,116.71,2005-2010
+SN0503,Nioro du Rip,Kaolack,Coastal water & intertidal,401.59,118.62,22.08,498.13,96.54,2005-2010
+SN0601,Kédougou,Kédougou,Artificial surfaces,787.3,216.81,258.96,745.14,-42.16,2005-2010
+SN0601,Kédougou,Kédougou,Herbaceous crops,69.53,7.3,19.62,57.21,-12.32,2005-2010
+SN0601,Kédougou,Kédougou,Grassland,226.02,74.46,86.23,214.25,-11.77,2005-2010
+SN0601,Kédougou,Kédougou,Tree cover,450763.86,8948.42,9478.76,450233.52,-530.34,2005-2010
+SN0601,Kédougou,Kédougou,Shrub cover,249107.16,9436.87,9038.57,249505.46,398.3,2005-2010
+SN0601,Kédougou,Kédougou,Wet shrub/herb,801.07,394.47,62.51,1133.04,331.96,2005-2010
+SN0601,Kédougou,Kédougou,Sparse natural veg,6.11,15.33,6.02,15.42,9.31,2005-2010
+SN0601,Kédougou,Kédougou,Barren land,0.73,0.0,0.0,0.73,0.0,2005-2010
+SN0601,Kédougou,Kédougou,Inland water,446.57,27.28,170.27,303.59,-142.99,2005-2010
+SN0602,Salémata,Kédougou,Artificial surfaces,99.64,44.07,47.54,96.18,-3.47,2005-2010
+SN0602,Salémata,Kédougou,Herbaceous crops,19.44,3.28,5.84,16.88,-2.55,2005-2010
+SN0602,Salémata,Kédougou,Grassland,69.35,26.46,25.18,70.63,1.28,2005-2010
+SN0602,Salémata,Kédougou,Tree cover,134802.07,2701.97,3116.24,134387.8,-414.27,2005-2010
+SN0602,Salémata,Kédougou,Shrub cover,62730.73,3111.59,2711.01,63131.31,400.58,2005-2010
+SN0602,Salémata,Kédougou,Wet shrub/herb,437.99,222.1,21.53,638.56,200.57,2005-2010
+SN0602,Salémata,Kédougou,Sparse natural veg,0.55,0.27,0.55,0.27,-0.27,2005-2010
+SN0602,Salémata,Kédougou,Barren land,2.1,0.18,0.27,2.01,-0.09,2005-2010
+SN0602,Salémata,Kédougou,Inland water,554.7,8.85,190.62,372.93,-181.77,2005-2010
+SN0603,Saraya,Kédougou,Artificial surfaces,493.57,173.74,133.04,534.26,40.7,2005-2010
+SN0603,Saraya,Kédougou,Herbaceous crops,45.08,19.53,12.41,52.19,7.12,2005-2010
+SN0603,Saraya,Kédougou,Grassland,330.14,348.48,125.65,552.97,222.83,2005-2010
+SN0603,Saraya,Kédougou,Tree cover,394582.61,10110.11,11565.99,393126.73,-1455.88,2005-2010
+SN0603,Saraya,Kédougou,Shrub cover,392610.81,11355.75,10494.81,393471.75,860.93,2005-2010
+SN0603,Saraya,Kédougou,Wet shrub/herb,779.27,581.44,146.64,1214.07,434.8,2005-2010
+SN0603,Saraya,Kédougou,Sparse natural veg,4.2,6.66,2.74,8.12,3.92,2005-2010
+SN0603,Saraya,Kédougou,Barren land,45.17,31.75,35.13,41.79,-3.38,2005-2010
+SN0603,Saraya,Kédougou,Inland water,544.39,155.67,266.72,433.34,-111.05,2005-2010
+SN0701,Kolda,Kolda,Artificial surfaces,2812.57,542.38,465.0,2889.95,77.38,2005-2010
+SN0701,Kolda,Kolda,Herbaceous crops,3554.88,1941.96,886.21,4610.63,1055.75,2005-2010
+SN0701,Kolda,Kolda,Grassland,3944.51,2412.26,1513.64,4843.13,898.62,2005-2010
+SN0701,Kolda,Kolda,Tree cover,285677.36,12208.47,14293.78,283592.05,-2085.31,2005-2010
+SN0701,Kolda,Kolda,Mangroves,3.28,3.01,0.91,5.38,2.1,2005-2010
+SN0701,Kolda,Kolda,Shrub cover,62033.13,14144.68,14202.9,61974.91,-58.22,2005-2010
+SN0701,Kolda,Kolda,Wet shrub/herb,821.06,120.45,401.86,539.65,-281.41,2005-2010
+SN0701,Kolda,Kolda,Sparse natural veg,0.0,1.46,0.0,1.46,1.46,2005-2010
+SN0701,Kolda,Kolda,Barren land,0.36,0.18,0.36,0.18,-0.18,2005-2010
+SN0701,Kolda,Kolda,Inland water,28.74,400.49,10.68,418.56,389.82,2005-2010
+SN0702,Médina-Yorofoula,Kolda,Artificial surfaces,1119.08,182.04,227.76,1073.36,-45.72,2005-2010
+SN0702,Médina-Yorofoula,Kolda,Herbaceous crops,12022.78,6011.85,2829.45,15205.18,3182.4,2005-2010
+SN0702,Médina-Yorofoula,Kolda,Grassland,16287.75,5119.61,4496.47,16910.89,623.14,2005-2010
+SN0702,Médina-Yorofoula,Kolda,Tree cover,296094.52,19116.84,20390.12,294821.23,-1273.29,2005-2010
+SN0702,Médina-Yorofoula,Kolda,Mangroves,16.52,1.73,5.66,12.59,-3.92,2005-2010
+SN0702,Médina-Yorofoula,Kolda,Shrub cover,142221.79,23280.71,25740.69,139761.81,-2459.98,2005-2010
+SN0702,Médina-Yorofoula,Kolda,Wet shrub/herb,178.76,49.91,68.35,160.32,-18.43,2005-2010
+SN0702,Médina-Yorofoula,Kolda,Sparse natural veg,0.0,0.09,0.0,0.09,0.09,2005-2010
+SN0702,Médina-Yorofoula,Kolda,Inland water,26.64,0.27,4.56,22.36,-4.29,2005-2010
+SN0703,Vélingara,Kolda,Artificial surfaces,3178.57,422.48,473.4,3127.65,-50.92,2005-2010
+SN0703,Vélingara,Kolda,Herbaceous crops,10008.0,6032.1,2119.35,13920.76,3912.75,2005-2010
+SN0703,Vélingara,Kolda,Grassland,14942.38,9720.75,5902.99,18760.14,3817.76,2005-2010
+SN0703,Vélingara,Kolda,Tree cover,363660.35,19557.57,34889.58,348328.34,-15332.01,2005-2010
+SN0703,Vélingara,Kolda,Shrub cover,152319.58,36634.72,29271.66,159682.64,7363.06,2005-2010
+SN0703,Vélingara,Kolda,Wet shrub/herb,2567.84,296.83,1245.91,1618.76,-949.08,2005-2010
+SN0703,Vélingara,Kolda,Sparse natural veg,5.84,3.1,5.84,3.1,-2.74,2005-2010
+SN0703,Vélingara,Kolda,Barren land,1.64,7.12,1.37,7.39,5.75,2005-2010
+SN0703,Vélingara,Kolda,Inland water,1654.89,1259.6,24.18,2890.31,1235.42,2005-2010
+SN0801,Kébémer,Louga,Artificial surfaces,3254.3,362.71,232.14,3384.88,130.58,2005-2010
+SN0801,Kébémer,Louga,Herbaceous crops,245929.87,10494.91,37501.58,218923.19,-27006.68,2005-2010
+SN0801,Kébémer,Louga,Grassland,136418.72,38011.57,11875.59,162554.7,26135.98,2005-2010
+SN0801,Kébémer,Louga,Tree cover,1110.86,74.0,278.95,905.92,-204.95,2005-2010
+SN0801,Kébémer,Louga,Shrub cover,1598.77,439.0,355.32,1682.45,83.68,2005-2010
+SN0801,Kébémer,Louga,Wet shrub/herb,173.19,40.7,41.34,172.55,-0.64,2005-2010
+SN0801,Kébémer,Louga,Sparse natural veg,2074.54,1319.28,485.63,2908.2,833.65,2005-2010
+SN0801,Kébémer,Louga,Barren land,3885.65,117.8,106.31,3897.15,11.5,2005-2010
+SN0801,Kébémer,Louga,Inland water,254.31,12.04,25.73,240.62,-13.69,2005-2010
+SN0801,Kébémer,Louga,Coastal water & intertidal,1.19,31.66,1.09,31.75,30.57,2005-2010
+SN0802,Linguère,Louga,Artificial surfaces,1979.19,168.72,593.03,1554.88,-424.31,2005-2010
+SN0802,Linguère,Louga,Herbaceous crops,284545.69,128727.72,67267.44,346005.96,61460.27,2005-2010
+SN0802,Linguère,Louga,Grassland,1226414.56,73500.75,138904.44,1161010.88,-65403.68,2005-2010
+SN0802,Linguère,Louga,Tree cover,508.9,610.82,318.73,800.98,292.09,2005-2010
+SN0802,Linguère,Louga,Shrub cover,83442.14,20441.95,15807.42,88076.68,4634.53,2005-2010
+SN0802,Linguère,Louga,Wet shrub/herb,230.4,16.88,13.6,233.69,3.28,2005-2010
+SN0802,Linguère,Louga,Sparse natural veg,2114.6,180.58,692.58,1602.61,-512.0,2005-2010
+SN0802,Linguère,Louga,Barren land,148.64,37.96,86.14,100.47,-48.18,2005-2010
+SN0802,Linguère,Louga,Inland water,345.1,0.09,2.1,343.1,-2.01,2005-2010
+SN0803,Louga,Louga,Artificial surfaces,4331.31,596.68,349.76,4578.23,246.92,2005-2010
+SN0803,Louga,Louga,Herbaceous crops,191143.18,27464.93,39218.16,179389.95,-11753.23,2005-2010
+SN0803,Louga,Louga,Grassland,349631.92,40810.36,28738.03,361704.25,12072.33,2005-2010
+SN0803,Louga,Louga,Tree cover,1174.19,363.44,386.07,1151.56,-22.63,2005-2010
+SN0803,Louga,Louga,Mangroves,0.09,0.0,0.09,0.0,-0.09,2005-2010
+SN0803,Louga,Louga,Shrub cover,4276.38,1310.88,1740.76,3846.51,-429.87,2005-2010
+SN0803,Louga,Louga,Wet shrub/herb,12477.38,1846.97,849.71,13474.64,997.26,2005-2010
+SN0803,Louga,Louga,Sparse natural veg,1477.59,529.15,568.85,1437.9,-39.69,2005-2010
+SN0803,Louga,Louga,Barren land,740.39,66.89,72.82,734.46,-5.93,2005-2010
+SN0803,Louga,Louga,Inland water,2260.51,375.58,1443.56,1192.53,-1067.98,2005-2010
+SN0803,Louga,Louga,Coastal water & intertidal,3.19,4.65,1.73,6.11,2.92,2005-2010
+SN0901,Kanel,Matam,Artificial surfaces,2504.97,224.75,298.48,2431.24,-73.73,2005-2010
+SN0901,Kanel,Matam,Herbaceous crops,2775.34,1755.17,897.71,3632.8,857.47,2005-2010
+SN0901,Kanel,Matam,Grassland,303240.96,29578.35,22878.57,309940.73,6699.77,2005-2010
+SN0901,Kanel,Matam,Tree cover,558.63,404.42,150.47,812.57,253.95,2005-2010
+SN0901,Kanel,Matam,Shrub cover,543490.39,20194.67,27854.47,535830.59,-7659.8,2005-2010
+SN0901,Kanel,Matam,Wet shrub/herb,9233.85,1893.42,2044.52,9082.74,-151.11,2005-2010
+SN0901,Kanel,Matam,Sparse natural veg,2887.39,295.37,222.83,2959.93,72.54,2005-2010
+SN0901,Kanel,Matam,Barren land,618.3,182.77,146.82,654.25,35.95,2005-2010
+SN0901,Kanel,Matam,Inland water,89.97,36.32,71.36,54.93,-35.04,2005-2010
+SN0902,Matam,Matam,Artificial surfaces,2733.09,385.16,271.01,2847.24,114.15,2005-2010
+SN0902,Matam,Matam,Herbaceous crops,407.88,322.02,241.63,488.27,80.39,2005-2010
+SN0902,Matam,Matam,Grassland,513064.26,15452.01,22724.18,505792.08,-7272.18,2005-2010
+SN0902,Matam,Matam,Tree cover,175.84,870.33,135.05,911.12,735.28,2005-2010
+SN0902,Matam,Matam,Shrub cover,15096.32,12788.72,4220.81,23664.23,8567.91,2005-2010
+SN0902,Matam,Matam,Wet shrub/herb,15595.9,8387.97,3750.15,20233.72,4637.82,2005-2010
+SN0902,Matam,Matam,Sparse natural veg,25669.51,1209.96,7844.22,19035.26,-6634.25,2005-2010
+SN0902,Matam,Matam,Barren land,1740.76,296.74,500.32,1537.18,-203.58,2005-2010
+SN0902,Matam,Matam,Inland water,72.73,33.21,58.76,47.18,-25.55,2005-2010
+SN0903,Ranérou,Matam,Artificial surfaces,272.56,59.59,168.17,163.97,-108.59,2005-2010
+SN0903,Ranérou,Matam,Herbaceous crops,7096.16,5927.99,4369.46,8654.69,1558.53,2005-2010
+SN0903,Ranérou,Matam,Grassland,726402.19,32243.0,140271.07,618374.12,-108028.07,2005-2010
+SN0903,Ranérou,Matam,Tree cover,1451.31,1148.82,1068.89,1531.25,79.93,2005-2010
+SN0903,Ranérou,Matam,Shrub cover,705316.66,137173.53,30015.15,812475.04,107158.38,2005-2010
+SN0903,Ranérou,Matam,Sparse natural veg,2434.43,300.39,952.37,1782.46,-651.97,2005-2010
+SN0903,Ranérou,Matam,Barren land,45.08,9.76,17.88,36.96,-8.12,2005-2010
+SN0903,Ranérou,Matam,Inland water,7.57,0.0,0.09,7.48,-0.09,2005-2010
+SN1001,Dagana,Saint-Louis,Artificial surfaces,2190.98,343.28,251.85,2282.41,91.43,2005-2010
+SN1001,Dagana,Saint-Louis,Herbaceous crops,27463.47,15754.22,11492.62,31725.07,4261.6,2005-2010
+SN1001,Dagana,Saint-Louis,Grassland,365296.99,22382.0,20341.76,367337.23,2040.24,2005-2010
+SN1001,Dagana,Saint-Louis,Tree cover,14485.31,4012.31,5678.88,12818.74,-1666.57,2005-2010
+SN1001,Dagana,Saint-Louis,Mangroves,313.9,13.32,6.11,321.11,7.21,2005-2010
+SN1001,Dagana,Saint-Louis,Shrub cover,47706.32,14441.61,16164.48,45983.45,-1722.87,2005-2010
+SN1001,Dagana,Saint-Louis,Wet shrub/herb,37277.75,8568.37,10079.54,35766.58,-1511.17,2005-2010
+SN1001,Dagana,Saint-Louis,Sparse natural veg,3072.44,847.61,871.79,3048.26,-24.18,2005-2010
+SN1001,Dagana,Saint-Louis,Barren land,11038.48,2339.81,2545.75,10832.53,-205.95,2005-2010
+SN1001,Dagana,Saint-Louis,Inland water,19307.36,1737.47,3119.35,17925.49,-1381.87,2005-2010
+SN1001,Dagana,Saint-Louis,Coastal water & intertidal,29.84,114.7,2.55,141.98,112.14,2005-2010
+SN1002,Podor,Saint-Louis,Artificial surfaces,1878.54,514.01,375.12,2017.42,138.88,2005-2010
+SN1002,Podor,Saint-Louis,Herbaceous crops,1106.12,1189.98,477.32,1818.77,712.65,2005-2010
+SN1002,Podor,Saint-Louis,Grassland,1220738.33,15828.22,27990.43,1208576.12,-12162.21,2005-2010
+SN1002,Podor,Saint-Louis,Tree cover,435.07,618.03,161.6,891.5,456.43,2005-2010
+SN1002,Podor,Saint-Louis,Shrub cover,13546.91,11511.05,3863.75,21194.21,7647.3,2005-2010
+SN1002,Podor,Saint-Louis,Wet shrub/herb,33712.74,16247.7,8534.97,41425.47,7712.73,2005-2010
+SN1002,Podor,Saint-Louis,Sparse natural veg,17986.44,1065.88,5524.12,13528.2,-4458.24,2005-2010
+SN1002,Podor,Saint-Louis,Barren land,2538.0,483.44,865.31,2156.12,-381.88,2005-2010
+SN1002,Podor,Saint-Louis,Inland water,851.08,473.58,139.25,1185.42,334.34,2005-2010
+SN1003,Saint Louis,Saint-Louis,Artificial surfaces,2524.4,218.63,367.0,2376.03,-148.37,2005-2010
+SN1003,Saint Louis,Saint-Louis,Herbaceous crops,10070.23,5228.29,2389.44,12909.08,2838.85,2005-2010
+SN1003,Saint Louis,Saint-Louis,Grassland,51576.73,4674.14,6412.43,49838.44,-1738.29,2005-2010
+SN1003,Saint Louis,Saint-Louis,Tree cover,433.43,107.13,216.08,324.48,-108.95,2005-2010
+SN1003,Saint Louis,Saint-Louis,Mangroves,981.66,31.85,37.5,976.0,-5.66,2005-2010
+SN1003,Saint Louis,Saint-Louis,Shrub cover,4397.38,685.19,1845.05,3237.51,-1159.87,2005-2010
+SN1003,Saint Louis,Saint-Louis,Wet shrub/herb,5295.91,1177.39,1169.45,5303.84,7.94,2005-2010
+SN1003,Saint Louis,Saint-Louis,Sparse natural veg,406.42,114.52,130.21,390.73,-15.69,2005-2010
+SN1003,Saint Louis,Saint-Louis,Barren land,1197.28,567.2,258.69,1505.79,308.51,2005-2010
+SN1003,Saint Louis,Saint-Louis,Inland water,3141.43,397.21,381.88,3156.76,15.33,2005-2010
+SN1003,Saint Louis,Saint-Louis,Coastal water & intertidal,10.68,12.87,6.66,16.88,6.2,2005-2010
+SN1101,Bounkiling,Sédhiou,Artificial surfaces,1270.28,223.1,311.89,1181.49,-88.79,2005-2010
+SN1101,Bounkiling,Sédhiou,Herbaceous crops,8874.05,4656.34,1730.99,11799.4,2925.35,2005-2010
+SN1101,Bounkiling,Sédhiou,Grassland,5290.61,384.07,458.98,5215.7,-74.92,2005-2010
+SN1101,Bounkiling,Sédhiou,Tree cover,247824.29,3592.47,7644.47,243772.29,-4052.0,2005-2010
+SN1101,Bounkiling,Sédhiou,Mangroves,75.37,48.09,14.69,108.77,33.4,2005-2010
+SN1101,Bounkiling,Sédhiou,Shrub cover,18923.94,5498.02,4295.45,20126.51,1202.57,2005-2010
+SN1101,Bounkiling,Sédhiou,Wet shrub/herb,430.7,269.09,322.93,376.86,-53.84,2005-2010
+SN1101,Bounkiling,Sédhiou,Inland water,3662.19,227.48,153.85,3735.82,73.64,2005-2010
+SN1101,Bounkiling,Sédhiou,Coastal water & intertidal,4.74,36.59,2.01,39.33,34.58,2005-2010
+SN1102,Goudomp,Sédhiou,Artificial surfaces,1346.1,273.2,227.67,1391.64,45.53,2005-2010
+SN1102,Goudomp,Sédhiou,Herbaceous crops,630.17,180.49,151.11,659.55,29.38,2005-2010
+SN1102,Goudomp,Sédhiou,Grassland,3736.1,532.53,575.78,3692.84,-43.25,2005-2010
+SN1102,Goudomp,Sédhiou,Tree cover,153091.0,838.94,726.98,153202.96,111.96,2005-2010
+SN1102,Goudomp,Sédhiou,Mangroves,147.73,117.16,54.75,210.15,62.41,2005-2010
+SN1102,Goudomp,Sédhiou,Shrub cover,2356.05,212.06,512.45,2055.66,-300.39,2005-2010
+SN1102,Goudomp,Sédhiou,Wet shrub/herb,636.64,598.32,421.94,813.03,176.38,2005-2010
+SN1102,Goudomp,Sédhiou,Barren land,1.19,0.0,0.27,0.91,-0.27,2005-2010
+SN1102,Goudomp,Sédhiou,Inland water,13406.29,192.26,306.87,13291.69,-114.61,2005-2010
+SN1102,Goudomp,Sédhiou,Coastal water & intertidal,15.6,48.18,15.33,48.45,32.85,2005-2010
+SN1103,Sédhiou,Sédhiou,Artificial surfaces,1475.95,251.12,253.22,1473.85,-2.1,2005-2010
+SN1103,Sédhiou,Sédhiou,Herbaceous crops,1906.74,1101.65,648.69,2359.7,452.96,2005-2010
+SN1103,Sédhiou,Sédhiou,Grassland,10380.02,750.25,1200.74,9929.53,-450.5,2005-2010
+SN1103,Sédhiou,Sédhiou,Tree cover,232471.01,2377.31,1826.99,233021.34,550.32,2005-2010
+SN1103,Sédhiou,Sédhiou,Mangroves,160.87,184.96,108.86,236.97,76.1,2005-2010
+SN1103,Sédhiou,Sédhiou,Shrub cover,8545.28,982.2,2162.23,7365.25,-1180.03,2005-2010
+SN1103,Sédhiou,Sédhiou,Wet shrub/herb,836.75,975.27,608.08,1203.94,367.19,2005-2010
+SN1103,Sédhiou,Sédhiou,Barren land,1.46,0.09,0.82,0.73,-0.73,2005-2010
+SN1103,Sédhiou,Sédhiou,Inland water,17762.79,502.6,481.43,17783.96,21.17,2005-2010
+SN1103,Sédhiou,Sédhiou,Coastal water & intertidal,32.12,187.24,21.63,197.74,165.62,2005-2010
+SN1201,Bakel,Tambacounda,Artificial surfaces,1268.18,188.16,223.74,1232.59,-35.59,2005-2010
+SN1201,Bakel,Tambacounda,Herbaceous crops,2400.21,1025.64,755.82,2670.04,269.82,2005-2010
+SN1201,Bakel,Tambacounda,Grassland,134731.53,7159.3,9020.51,132870.33,-1861.2,2005-2010
+SN1201,Bakel,Tambacounda,Tree cover,14477.47,1425.86,1055.11,14848.21,370.74,2005-2010
+SN1201,Bakel,Tambacounda,Shrub cover,513584.1,8907.54,7864.11,514627.53,1043.43,2005-2010
+SN1201,Bakel,Tambacounda,Wet shrub/herb,2208.59,1246.46,396.93,3058.12,849.53,2005-2010
+SN1201,Bakel,Tambacounda,Sparse natural veg,329.04,31.21,54.93,305.32,-23.72,2005-2010
+SN1201,Bakel,Tambacounda,Barren land,81.03,37.59,40.51,78.11,-2.92,2005-2010
+SN1201,Bakel,Tambacounda,Inland water,992.33,132.13,742.22,382.24,-610.09,2005-2010
+SN1202,Goudiry,Tambacounda,Artificial surfaces,1024.82,126.2,319.37,831.64,-193.17,2005-2010
+SN1202,Goudiry,Tambacounda,Herbaceous crops,4935.56,3491.28,1472.48,6954.36,2018.79,2005-2010
+SN1202,Goudiry,Tambacounda,Grassland,36192.53,5397.56,8308.76,33281.32,-2911.21,2005-2010
+SN1202,Goudiry,Tambacounda,Tree cover,82554.84,18373.89,13951.42,86977.31,4422.47,2005-2010
+SN1202,Goudiry,Tambacounda,Shrub cover,1442388.77,20799.38,24127.86,1439060.28,-3328.49,2005-2010
+SN1202,Goudiry,Tambacounda,Wet shrub/herb,1.09,1.19,0.55,1.73,0.64,2005-2010
+SN1202,Goudiry,Tambacounda,Sparse natural veg,137.97,2.74,14.23,126.47,-11.5,2005-2010
+SN1202,Goudiry,Tambacounda,Barren land,4.65,0.82,0.46,5.02,0.36,2005-2010
+SN1202,Goudiry,Tambacounda,Inland water,0.27,2.28,0.18,2.37,2.1,2005-2010
+SN1203,Koumpentoum,Tambacounda,Artificial surfaces,1193.9,130.94,296.65,1028.19,-165.71,2005-2010
+SN1203,Koumpentoum,Tambacounda,Herbaceous crops,12365.69,5369.45,6123.17,11611.98,-753.72,2005-2010
+SN1203,Koumpentoum,Tambacounda,Grassland,90078.49,26224.22,23519.23,92783.48,2704.98,2005-2010
+SN1203,Koumpentoum,Tambacounda,Tree cover,1399.49,659.82,770.41,1288.89,-110.59,2005-2010
+SN1203,Koumpentoum,Tambacounda,Shrub cover,582497.4,22373.33,24048.93,580821.8,-1675.6,2005-2010
+SN1203,Koumpentoum,Tambacounda,Wet shrub/herb,2.19,0.27,0.18,2.28,0.09,2005-2010
+SN1203,Koumpentoum,Tambacounda,Sparse natural veg,1.0,0.0,0.36,0.64,-0.36,2005-2010
+SN1203,Koumpentoum,Tambacounda,Inland water,0.0,0.91,0.0,0.91,0.91,2005-2010
+SN1204,Tambacounda,Tambacounda,Artificial surfaces,3112.87,339.26,679.07,2773.06,-339.81,2005-2010
+SN1204,Tambacounda,Tambacounda,Herbaceous crops,11854.88,4038.77,3259.59,12634.06,779.17,2005-2010
+SN1204,Tambacounda,Tambacounda,Grassland,29850.72,11043.22,9344.8,31549.14,1698.42,2005-2010
+SN1204,Tambacounda,Tambacounda,Tree cover,361189.42,31519.94,27091.45,365617.91,4428.49,2005-2010
+SN1204,Tambacounda,Tambacounda,Shrub cover,927600.18,35988.22,42448.19,921140.21,-6459.97,2005-2010
+SN1204,Tambacounda,Tambacounda,Wet shrub/herb,2617.75,228.67,520.85,2325.57,-292.18,2005-2010
+SN1204,Tambacounda,Tambacounda,Sparse natural veg,3.74,19.8,2.46,21.08,17.34,2005-2010
+SN1204,Tambacounda,Tambacounda,Barren land,2.37,3.65,1.09,4.93,2.55,2005-2010
+SN1204,Tambacounda,Tambacounda,Inland water,244.27,283.24,117.25,410.26,165.98,2005-2010
+SN1301,Mbour,Thiès,Artificial surfaces,5894.77,1654.98,434.62,7115.14,1220.36,2005-2010
+SN1301,Mbour,Thiès,Herbaceous crops,139215.6,7442.63,7651.04,139007.18,-208.41,2005-2010
+SN1301,Mbour,Thiès,Grassland,22097.3,2371.93,6983.37,17485.85,-4611.45,2005-2010
+SN1301,Mbour,Thiès,Tree cover,6613.54,4114.6,1284.15,9443.99,2830.45,2005-2010
+SN1301,Mbour,Thiès,Mangroves,1041.15,38.87,32.12,1047.9,6.75,2005-2010
+SN1301,Mbour,Thiès,Shrub cover,12674.48,5291.34,4651.69,13314.13,639.66,2005-2010
+SN1301,Mbour,Thiès,Wet shrub/herb,441.92,333.97,240.99,534.9,92.98,2005-2010
+SN1301,Mbour,Thiès,Sparse natural veg,50.83,39.69,18.71,71.81,20.99,2005-2010
+SN1301,Mbour,Thiès,Barren land,544.76,118.08,149.47,513.37,-31.39,2005-2010
+SN1301,Mbour,Thiès,Inland water,271.19,108.22,80.21,299.21,28.01,2005-2010
+SN1301,Mbour,Thiès,Coastal water & intertidal,232.23,77.29,65.24,244.27,12.04,2005-2010
+SN1302,Thiès,Thiès,Artificial surfaces,7035.48,1306.32,621.41,7720.39,684.91,2005-2010
+SN1302,Thiès,Thiès,Herbaceous crops,100844.23,9265.33,7006.55,103103.0,2258.78,2005-2010
+SN1302,Thiès,Thiès,Grassland,29214.99,4160.4,8147.07,25228.33,-3986.67,2005-2010
+SN1302,Thiès,Thiès,Tree cover,5508.88,2731.9,1629.25,6611.53,1102.65,2005-2010
+SN1302,Thiès,Thiès,Shrub cover,17285.38,4916.68,5019.79,17182.27,-103.11,2005-2010
+SN1302,Thiès,Thiès,Wet shrub/herb,4.84,7.94,2.1,10.68,5.84,2005-2010
+SN1302,Thiès,Thiès,Sparse natural veg,151.29,39.05,22.63,167.72,16.42,2005-2010
+SN1302,Thiès,Thiès,Barren land,214.34,56.76,28.65,242.45,28.1,2005-2010
+SN1302,Thiès,Thiès,Inland water,49.91,6.84,23.18,33.58,-16.33,2005-2010
+SN1302,Thiès,Thiès,Coastal water & intertidal,12.96,13.96,4.56,22.36,9.4,2005-2010
+SN1303,Tivaouane,Thiès,Artificial surfaces,5968.32,717.95,578.24,6108.02,139.7,2005-2010
+SN1303,Tivaouane,Thiès,Herbaceous crops,178669.36,14256.01,32961.95,159963.42,-18705.94,2005-2010
+SN1303,Tivaouane,Thiès,Grassland,102433.05,33416.73,15134.55,120715.24,18282.18,2005-2010
+SN1303,Tivaouane,Thiès,Tree cover,2739.57,855.46,601.42,2993.6,254.04,2005-2010
+SN1303,Tivaouane,Thiès,Shrub cover,12609.42,2783.64,2519.29,12873.77,264.35,2005-2010
+SN1303,Tivaouane,Thiès,Wet shrub/herb,373.66,101.56,98.09,377.13,3.47,2005-2010
+SN1303,Tivaouane,Thiès,Sparse natural veg,1761.56,523.04,365.82,1918.78,157.22,2005-2010
+SN1303,Tivaouane,Thiès,Barren land,3319.45,329.32,758.64,2890.13,-429.33,2005-2010
+SN1303,Tivaouane,Thiès,Inland water,542.02,75.65,88.97,528.7,-13.32,2005-2010
+SN1303,Tivaouane,Thiès,Coastal water & intertidal,21.72,60.59,12.96,69.35,47.63,2005-2010
+SN1401,Bignona,Ziguinchor,Artificial surfaces,3186.69,589.65,645.22,3131.12,-55.57,2005-2010
+SN1401,Bignona,Ziguinchor,Herbaceous crops,3382.32,1181.49,1002.55,3561.26,178.94,2005-2010
+SN1401,Bignona,Ziguinchor,Grassland,55351.24,6638.0,6701.87,55287.37,-63.87,2005-2010
+SN1401,Bignona,Ziguinchor,Tree cover,338590.25,2886.57,3335.79,338141.03,-449.22,2005-2010
+SN1401,Bignona,Ziguinchor,Mangroves,65047.18,1819.14,1595.12,65271.19,224.02,2005-2010
+SN1401,Bignona,Ziguinchor,Shrub cover,10591.08,2180.48,2110.77,10660.8,69.71,2005-2010
+SN1401,Bignona,Ziguinchor,Wet shrub/herb,7035.11,2439.18,4067.97,5406.32,-1628.79,2005-2010
+SN1401,Bignona,Ziguinchor,Sparse natural veg,44.89,9.03,13.41,40.51,-4.38,2005-2010
+SN1401,Bignona,Ziguinchor,Barren land,1201.84,227.21,295.1,1133.95,-67.89,2005-2010
+SN1401,Bignona,Ziguinchor,Inland water,47004.25,5591.37,3506.06,49089.56,2085.31,2005-2010
+SN1401,Bignona,Ziguinchor,Coastal water & intertidal,1171.45,372.48,660.73,883.2,-288.26,2005-2010
+SN1402,Oussouye,Ziguinchor,Artificial surfaces,658.36,196.46,154.03,700.79,42.43,2005-2010
+SN1402,Oussouye,Ziguinchor,Herbaceous crops,510.08,177.94,105.48,582.53,72.45,2005-2010
+SN1402,Oussouye,Ziguinchor,Grassland,17468.7,1792.22,1244.73,18016.19,547.49,2005-2010
+SN1402,Oussouye,Ziguinchor,Tree cover,29821.25,665.93,852.63,29634.55,-186.7,2005-2010
+SN1402,Oussouye,Ziguinchor,Mangroves,20705.12,446.66,543.75,20608.03,-97.09,2005-2010
+SN1402,Oussouye,Ziguinchor,Shrub cover,1489.37,435.26,251.3,1673.32,183.96,2005-2010
+SN1402,Oussouye,Ziguinchor,Wet shrub/herb,1948.62,782.92,874.8,1856.73,-91.89,2005-2010
+SN1402,Oussouye,Ziguinchor,Sparse natural veg,5.93,1.55,1.09,6.39,0.46,2005-2010
+SN1402,Oussouye,Ziguinchor,Barren land,184.51,27.28,28.29,183.5,-1.0,2005-2010
+SN1402,Oussouye,Ziguinchor,Inland water,13946.4,1042.52,1345.37,13643.54,-302.86,2005-2010
+SN1402,Oussouye,Ziguinchor,Coastal water & intertidal,1039.87,303.49,470.75,872.61,-167.26,2005-2010
+SN1403,Ziguinchor,Ziguinchor,Artificial surfaces,2162.42,270.28,235.7,2197.0,34.58,2005-2010
+SN1403,Ziguinchor,Ziguinchor,Herbaceous crops,112.42,46.72,63.05,96.09,-16.33,2005-2010
+SN1403,Ziguinchor,Ziguinchor,Grassland,11517.99,1310.61,897.34,11931.26,413.27,2005-2010
+SN1403,Ziguinchor,Ziguinchor,Tree cover,75646.56,602.52,820.42,75428.66,-217.9,2005-2010
+SN1403,Ziguinchor,Ziguinchor,Mangroves,9333.58,616.11,406.88,9542.81,209.23,2005-2010
+SN1403,Ziguinchor,Ziguinchor,Shrub cover,2362.16,452.5,494.48,2320.19,-41.97,2005-2010
+SN1403,Ziguinchor,Ziguinchor,Wet shrub/herb,1315.72,521.58,697.51,1139.79,-175.93,2005-2010
+SN1403,Ziguinchor,Ziguinchor,Sparse natural veg,12.14,0.0,1.73,10.4,-1.73,2005-2010
+SN1403,Ziguinchor,Ziguinchor,Barren land,187.52,12.59,29.66,170.45,-17.06,2005-2010
+SN1403,Ziguinchor,Ziguinchor,Inland water,9295.17,610.09,703.26,9202.0,-93.17,2005-2010
+SN1403,Ziguinchor,Ziguinchor,Coastal water & intertidal,598.14,112.05,205.04,505.15,-92.98,2005-2010
+SN0101,Dakar,Dakar,Artificial surfaces,6514.81,382.42,177.66,6719.57,204.76,2010-2015
+SN0101,Dakar,Dakar,Herbaceous crops,1.09,0.09,0.73,0.46,-0.64,2010-2015
+SN0101,Dakar,Dakar,Grassland,850.26,232.87,276.76,806.37,-43.89,2010-2015
+SN0101,Dakar,Dakar,Tree cover,121.36,14.14,38.23,97.27,-24.09,2010-2015
+SN0101,Dakar,Dakar,Shrub cover,241.26,20.26,130.39,131.12,-110.14,2010-2015
+SN0101,Dakar,Dakar,Wet shrub/herb,30.93,7.57,17.34,21.17,-9.76,2010-2015
+SN0101,Dakar,Dakar,Sparse natural veg,7.48,0.09,6.48,1.09,-6.39,2010-2015
+SN0101,Dakar,Dakar,Barren land,60.5,8.85,19.62,49.73,-10.77,2010-2015
+SN0101,Dakar,Dakar,Inland water,19.53,5.84,3.01,22.36,2.83,2010-2015
+SN0101,Dakar,Dakar,Coastal water & intertidal,7.3,3.74,5.66,5.38,-1.92,2010-2015
+SN0102,Guédiawaye,Dakar,Artificial surfaces,1111.23,92.71,16.88,1187.06,75.83,2010-2015
+SN0102,Guédiawaye,Dakar,Herbaceous crops,2.19,1.09,2.1,1.19,-1.0,2010-2015
+SN0102,Guédiawaye,Dakar,Grassland,129.85,35.77,61.78,103.84,-26.01,2010-2015
+SN0102,Guédiawaye,Dakar,Tree cover,59.31,4.38,25.64,38.05,-21.26,2010-2015
+SN0102,Guédiawaye,Dakar,Shrub cover,19.98,5.29,13.41,11.86,-8.12,2010-2015
+SN0102,Guédiawaye,Dakar,Wet shrub/herb,5.02,0.55,2.92,2.65,-2.37,2010-2015
+SN0102,Guédiawaye,Dakar,Sparse natural veg,19.98,7.66,16.7,10.95,-9.03,2010-2015
+SN0102,Guédiawaye,Dakar,Barren land,58.4,6.39,14.78,50.0,-8.39,2010-2015
+SN0102,Guédiawaye,Dakar,Inland water,0.36,0.73,0.27,0.82,0.46,2010-2015
+SN0102,Guédiawaye,Dakar,Coastal water & intertidal,0.09,0.0,0.09,0.0,-0.09,2010-2015
+SN0103,Pikine,Dakar,Artificial surfaces,2985.57,270.01,55.39,3200.19,214.62,2010-2015
+SN0103,Pikine,Dakar,Herbaceous crops,150.56,5.84,117.07,39.33,-111.23,2010-2015
+SN0103,Pikine,Dakar,Grassland,566.75,153.94,200.93,519.75,-46.99,2010-2015
+SN0103,Pikine,Dakar,Tree cover,252.76,32.85,86.05,199.56,-53.2,2010-2015
+SN0103,Pikine,Dakar,Shrub cover,492.84,154.21,146.82,500.23,7.39,2010-2015
+SN0103,Pikine,Dakar,Wet shrub/herb,40.79,16.06,21.08,35.77,-5.02,2010-2015
+SN0103,Pikine,Dakar,Sparse natural veg,6.48,2.19,6.02,2.65,-3.83,2010-2015
+SN0103,Pikine,Dakar,Barren land,35.86,13.05,11.41,37.5,1.64,2010-2015
+SN0103,Pikine,Dakar,Inland water,32.94,14.33,17.06,30.2,-2.74,2010-2015
+SN0103,Pikine,Dakar,Coastal water & intertidal,1.09,0.18,0.82,0.46,-0.64,2010-2015
+SN0104,Rufisque,Dakar,Artificial surfaces,4553.41,1494.29,427.68,5620.02,1066.61,2010-2015
+SN0104,Rufisque,Dakar,Herbaceous crops,13136.38,1829.27,4779.8,10185.85,-2950.53,2010-2015
+SN0104,Rufisque,Dakar,Grassland,8385.69,2143.8,1675.24,8854.25,468.56,2010-2015
+SN0104,Rufisque,Dakar,Tree cover,3220.08,745.69,1525.23,2440.54,-779.54,2010-2015
+SN0104,Rufisque,Dakar,Shrub cover,5195.71,3764.11,1736.74,7223.08,2027.37,2010-2015
+SN0104,Rufisque,Dakar,Wet shrub/herb,337.71,101.1,58.49,380.33,42.61,2010-2015
+SN0104,Rufisque,Dakar,Sparse natural veg,192.35,159.23,87.42,264.17,71.81,2010-2015
+SN0104,Rufisque,Dakar,Barren land,579.52,248.74,69.9,758.37,178.85,2010-2015
+SN0104,Rufisque,Dakar,Inland water,134.59,23.54,107.58,50.55,-84.04,2010-2015
+SN0104,Rufisque,Dakar,Coastal water & intertidal,58.58,7.39,49.09,16.88,-41.7,2010-2015
+SN0105,Keur Massar,Dakar,Artificial surfaces,2474.58,643.94,67.25,3051.27,576.69,2010-2015
+SN0105,Keur Massar,Dakar,Herbaceous crops,313.26,11.86,254.95,70.17,-243.09,2010-2015
+SN0105,Keur Massar,Dakar,Grassland,1059.49,196.73,392.55,863.67,-195.82,2010-2015
+SN0105,Keur Massar,Dakar,Tree cover,122.64,38.69,46.81,114.52,-8.12,2010-2015
+SN0105,Keur Massar,Dakar,Shrub cover,316.0,178.76,153.3,341.45,25.46,2010-2015
+SN0105,Keur Massar,Dakar,Wet shrub/herb,39.33,20.99,24.55,35.77,-3.56,2010-2015
+SN0105,Keur Massar,Dakar,Sparse natural veg,132.77,18.16,125.47,25.46,-107.31,2010-2015
+SN0105,Keur Massar,Dakar,Barren land,83.86,35.5,50.37,68.98,-14.87,2010-2015
+SN0105,Keur Massar,Dakar,Inland water,39.51,3.56,32.94,10.13,-29.38,2010-2015
+SN0201,Bambey,Diourbel,Artificial surfaces,3072.17,341.27,386.62,3026.82,-45.35,2010-2015
+SN0201,Bambey,Diourbel,Herbaceous crops,124643.78,1407.88,6445.73,119605.92,-5037.85,2010-2015
+SN0201,Bambey,Diourbel,Grassland,5161.13,6043.51,1088.69,10115.95,4954.82,2010-2015
+SN0201,Bambey,Diourbel,Tree cover,101.38,30.75,45.9,86.23,-15.15,2010-2015
+SN0201,Bambey,Diourbel,Shrub cover,304.86,229.67,85.68,448.85,143.99,2010-2015
+SN0201,Bambey,Diourbel,Sparse natural veg,2.01,0.18,0.64,1.55,-0.46,2010-2015
+SN0201,Bambey,Diourbel,Inland water,44.07,0.0,0.0,44.07,0.0,2010-2015
+SN0202,Diourbel,Diourbel,Artificial surfaces,2292.36,275.75,218.18,2349.93,57.58,2010-2015
+SN0202,Diourbel,Diourbel,Herbaceous crops,121383.09,1807.64,2984.11,120206.61,-1176.47,2010-2015
+SN0202,Diourbel,Diourbel,Grassland,4542.74,2649.87,1750.7,5441.9,899.17,2010-2015
+SN0202,Diourbel,Diourbel,Tree cover,35.68,6.57,22.08,20.17,-15.51,2010-2015
+SN0202,Diourbel,Diourbel,Shrub cover,344.28,312.8,77.01,580.07,235.79,2010-2015
+SN0202,Diourbel,Diourbel,Wet shrub/herb,0.0,0.18,0.0,0.18,0.18,2010-2015
+SN0202,Diourbel,Diourbel,Sparse natural veg,1.37,0.27,1.09,0.55,-0.82,2010-2015
+SN0202,Diourbel,Diourbel,Barren land,0.73,0.64,0.55,0.82,0.09,2010-2015
+SN0202,Diourbel,Diourbel,Inland water,15.79,0.0,0.0,15.79,0.0,2010-2015
+SN0203,Mbacké,Diourbel,Artificial surfaces,9368.44,758.19,678.8,9447.82,79.39,2010-2015
+SN0203,Mbacké,Diourbel,Herbaceous crops,154897.64,24069.56,20438.76,158528.43,3630.8,2010-2015
+SN0203,Mbacké,Diourbel,Grassland,58901.01,20609.3,24929.85,54580.47,-4320.55,2010-2015
+SN0203,Mbacké,Diourbel,Tree cover,4.38,1.46,2.55,3.28,-1.09,2010-2015
+SN0203,Mbacké,Diourbel,Shrub cover,806.0,966.42,355.41,1417.0,611.0,2010-2015
+SN0203,Mbacké,Diourbel,Sparse natural veg,11.5,7.12,6.66,11.95,0.46,2010-2015
+SN0203,Mbacké,Diourbel,Barren land,5.02,2.01,2.01,5.02,0.0,2010-2015
+SN0203,Mbacké,Diourbel,Inland water,27.56,0.0,0.0,27.56,0.0,2010-2015
+SN0301,Fatick,Fatick,Artificial surfaces,2988.68,566.84,373.57,3181.94,193.27,2010-2015
+SN0301,Fatick,Fatick,Herbaceous crops,158767.51,3891.77,5055.65,157603.63,-1163.88,2010-2015
+SN0301,Fatick,Fatick,Grassland,56980.4,7480.77,5709.81,58751.36,1770.96,2010-2015
+SN0301,Fatick,Fatick,Tree cover,835.29,468.2,301.21,1002.28,166.99,2010-2015
+SN0301,Fatick,Fatick,Mangroves,4902.99,157.04,178.57,4881.45,-21.53,2010-2015
+SN0301,Fatick,Fatick,Shrub cover,5776.51,2253.39,1736.65,6293.26,516.74,2010-2015
+SN0301,Fatick,Fatick,Wet shrub/herb,9442.99,3278.48,6384.41,6337.06,-3105.93,2010-2015
+SN0301,Fatick,Fatick,Sparse natural veg,365.54,136.87,59.04,443.38,77.84,2010-2015
+SN0301,Fatick,Fatick,Barren land,8462.24,4202.47,864.49,11800.22,3337.98,2010-2015
+SN0301,Fatick,Fatick,Inland water,13553.39,1269.46,3014.59,11808.25,-1745.14,2010-2015
+SN0301,Fatick,Fatick,Coastal water & intertidal,221.0,84.59,111.87,193.72,-27.28,2010-2015
+SN0302,Foundiougne,Fatick,Artificial surfaces,2798.24,616.11,397.12,3017.24,219.0,2010-2015
+SN0302,Foundiougne,Fatick,Herbaceous crops,91555.18,10434.59,4381.96,97607.81,6052.63,2010-2015
+SN0302,Foundiougne,Fatick,Grassland,29752.63,3817.49,3180.3,30389.82,637.19,2010-2015
+SN0302,Foundiougne,Fatick,Tree cover,49361.21,3913.85,5896.23,47378.82,-1982.38,2010-2015
+SN0302,Foundiougne,Fatick,Mangroves,64451.23,976.64,1358.06,64069.81,-381.42,2010-2015
+SN0302,Foundiougne,Fatick,Shrub cover,22361.47,4611.9,8635.44,18337.94,-4023.53,2010-2015
+SN0302,Foundiougne,Fatick,Wet shrub/herb,5364.62,2036.68,2532.34,4868.95,-495.66,2010-2015
+SN0302,Foundiougne,Fatick,Sparse natural veg,72.45,31.85,18.61,85.68,13.23,2010-2015
+SN0302,Foundiougne,Fatick,Barren land,1667.57,416.28,265.53,1818.32,150.74,2010-2015
+SN0302,Foundiougne,Fatick,Inland water,24559.84,1615.56,1676.88,24498.52,-61.32,2010-2015
+SN0302,Foundiougne,Fatick,Coastal water & intertidal,1501.05,462.81,591.29,1372.57,-128.48,2010-2015
+SN0303,Gossas,Fatick,Artificial surfaces,808.83,163.15,93.07,878.91,70.08,2010-2015
+SN0303,Gossas,Fatick,Herbaceous crops,110007.72,13791.46,14886.35,108912.82,-1094.9,2010-2015
+SN0303,Gossas,Fatick,Grassland,33042.79,14635.97,13855.15,33823.61,780.82,2010-2015
+SN0303,Gossas,Fatick,Tree cover,48.0,32.3,22.54,57.76,9.76,2010-2015
+SN0303,Gossas,Fatick,Shrub cover,1303.86,1000.64,766.13,1538.37,234.51,2010-2015
+SN0303,Gossas,Fatick,Sparse natural veg,2.1,0.18,0.82,1.46,-0.64,2010-2015
+SN0303,Gossas,Fatick,Barren land,0.64,0.36,0.0,1.0,0.36,2010-2015
+SN0401,Birkelane,Kaffrine,Artificial surfaces,941.05,142.26,155.21,928.09,-12.96,2010-2015
+SN0401,Birkelane,Kaffrine,Herbaceous crops,76477.47,14738.99,6020.42,85196.04,8718.56,2010-2015
+SN0401,Birkelane,Kaffrine,Grassland,24860.68,4178.93,11342.7,17696.91,-7163.77,2010-2015
+SN0401,Birkelane,Kaffrine,Tree cover,444.2,262.98,276.94,430.24,-13.96,2010-2015
+SN0401,Birkelane,Kaffrine,Shrub cover,11984.18,4090.23,5430.32,10644.1,-1340.08,2010-2015
+SN0401,Birkelane,Kaffrine,Wet shrub/herb,280.41,6.02,270.83,15.6,-264.8,2010-2015
+SN0401,Birkelane,Kaffrine,Sparse natural veg,0.64,0.18,0.27,0.55,-0.09,2010-2015
+SN0401,Birkelane,Kaffrine,Barren land,2.28,12.77,0.73,14.33,12.04,2010-2015
+SN0401,Birkelane,Kaffrine,Inland water,163.88,114.79,49.73,228.94,65.06,2010-2015
+SN0402,Kaffrine,Kaffrine,Artificial surfaces,1875.53,262.98,325.85,1812.66,-62.87,2010-2015
+SN0402,Kaffrine,Kaffrine,Herbaceous crops,97384.34,37039.95,16827.58,117596.71,20212.37,2010-2015
+SN0402,Kaffrine,Kaffrine,Grassland,98260.7,15413.86,35350.39,78324.17,-19936.53,2010-2015
+SN0402,Kaffrine,Kaffrine,Tree cover,1834.83,825.44,900.9,1759.37,-75.46,2010-2015
+SN0402,Kaffrine,Kaffrine,Shrub cover,67608.17,15254.63,15387.58,67475.22,-132.95,2010-2015
+SN0402,Kaffrine,Kaffrine,Wet shrub/herb,3.19,0.0,3.19,0.0,-3.19,2010-2015
+SN0402,Kaffrine,Kaffrine,Sparse natural veg,9.31,2.65,3.19,8.76,-0.55,2010-2015
+SN0402,Kaffrine,Kaffrine,Barren land,3.1,0.55,1.46,2.19,-0.91,2010-2015
+SN0402,Kaffrine,Kaffrine,Inland water,0.09,0.18,0.09,0.18,0.09,2010-2015
+SN0403,Koungheul,Kaffrine,Artificial surfaces,1211.69,186.24,349.48,1048.45,-163.24,2010-2015
+SN0403,Koungheul,Kaffrine,Herbaceous crops,25076.58,23338.74,9734.16,38681.16,13604.58,2010-2015
+SN0403,Koungheul,Kaffrine,Grassland,125453.7,26747.8,45585.51,106616.0,-18837.71,2010-2015
+SN0403,Koungheul,Kaffrine,Tree cover,1016.6,1325.12,597.22,1744.5,727.89,2010-2015
+SN0403,Koungheul,Kaffrine,Shrub cover,301639.99,35548.31,30879.1,306309.2,4669.21,2010-2015
+SN0403,Koungheul,Kaffrine,Wet shrub/herb,1.55,0.09,1.09,0.55,-1.0,2010-2015
+SN0403,Koungheul,Kaffrine,Sparse natural veg,2.65,0.09,0.0,2.74,0.09,2010-2015
+SN0403,Koungheul,Kaffrine,Barren land,0.27,0.46,0.27,0.46,0.18,2010-2015
+SN0403,Koungheul,Kaffrine,Inland water,55.02,0.0,0.0,55.02,0.0,2010-2015
+SN0404,Malem-Hodar,Kaffrine,Artificial surfaces,656.63,120.45,147.64,629.44,-27.19,2010-2015
+SN0404,Malem-Hodar,Kaffrine,Herbaceous crops,63153.39,35729.07,17930.6,80951.87,17798.47,2010-2015
+SN0404,Malem-Hodar,Kaffrine,Grassland,78330.56,19520.43,31216.36,66634.63,-11695.92,2010-2015
+SN0404,Malem-Hodar,Kaffrine,Tree cover,142.35,36.5,116.34,62.51,-79.84,2010-2015
+SN0404,Malem-Hodar,Kaffrine,Shrub cover,126823.71,17933.61,23929.03,120828.29,-5995.42,2010-2015
+SN0404,Malem-Hodar,Kaffrine,Sparse natural veg,0.55,0.27,0.46,0.36,-0.18,2010-2015
+SN0404,Malem-Hodar,Kaffrine,Barren land,0.46,0.46,0.36,0.55,0.09,2010-2015
+SN0501,Guinguinéo,Kaolack,Artificial surfaces,1072.08,203.85,120.17,1155.76,83.68,2010-2015
+SN0501,Guinguinéo,Kaolack,Herbaceous crops,83996.75,8454.21,11366.61,81084.36,-2912.39,2010-2015
+SN0501,Guinguinéo,Kaolack,Grassland,20066.46,11141.04,7440.44,23767.07,3700.6,2010-2015
+SN0501,Guinguinéo,Kaolack,Tree cover,106.4,33.94,66.98,73.36,-33.03,2010-2015
+SN0501,Guinguinéo,Kaolack,Shrub cover,2190.25,774.7,1492.38,1472.58,-717.67,2010-2015
+SN0501,Guinguinéo,Kaolack,Wet shrub/herb,339.17,24.45,177.21,186.42,-152.75,2010-2015
+SN0501,Guinguinéo,Kaolack,Sparse natural veg,9.31,4.29,3.65,9.95,0.64,2010-2015
+SN0501,Guinguinéo,Kaolack,Barren land,220.64,114.24,82.67,252.21,31.57,2010-2015
+SN0501,Guinguinéo,Kaolack,Inland water,8.3,7.03,7.66,7.66,-0.64,2010-2015
+SN0502,Kaolack,Kaolack,Artificial surfaces,4285.51,459.53,410.16,4334.87,49.37,2010-2015
+SN0502,Kaolack,Kaolack,Herbaceous crops,127681.36,12700.12,4367.08,136014.4,8333.04,2010-2015
+SN0502,Kaolack,Kaolack,Grassland,27579.9,4653.24,6729.34,25503.81,-2076.1,2010-2015
+SN0502,Kaolack,Kaolack,Tree cover,4607.16,1294.09,1337.89,4563.36,-43.8,2010-2015
+SN0502,Kaolack,Kaolack,Mangroves,0.27,0.0,0.27,0.0,-0.27,2010-2015
+SN0502,Kaolack,Kaolack,Shrub cover,15214.21,2704.44,8260.58,9658.06,-5556.15,2010-2015
+SN0502,Kaolack,Kaolack,Wet shrub/herb,4549.95,1328.77,2342.73,3535.99,-1013.96,2010-2015
+SN0502,Kaolack,Kaolack,Sparse natural veg,97.45,53.93,22.08,129.3,31.85,2010-2015
+SN0502,Kaolack,Kaolack,Barren land,4144.34,1407.24,702.89,4848.7,704.35,2010-2015
+SN0502,Kaolack,Kaolack,Inland water,2259.78,529.24,958.84,1830.18,-429.6,2010-2015
+SN0502,Kaolack,Kaolack,Coastal water & intertidal,0.46,1.64,0.36,1.73,1.28,2010-2015
+SN0503,Nioro du Rip,Kaolack,Artificial surfaces,2945.24,444.29,465.28,2924.25,-20.99,2010-2015
+SN0503,Nioro du Rip,Kaolack,Herbaceous crops,179547.35,11639.99,7146.53,184040.82,4493.46,2010-2015
+SN0503,Nioro du Rip,Kaolack,Grassland,13546.27,3080.38,5434.51,11192.14,-2354.13,2010-2015
+SN0503,Nioro du Rip,Kaolack,Tree cover,11036.56,3793.77,2170.9,12659.42,1622.86,2010-2015
+SN0503,Nioro du Rip,Kaolack,Mangroves,1911.3,22.54,76.56,1857.28,-54.02,2010-2015
+SN0503,Nioro du Rip,Kaolack,Shrub cover,20240.84,5916.03,8544.92,17611.96,-2628.88,2010-2015
+SN0503,Nioro du Rip,Kaolack,Wet shrub/herb,2001.0,470.84,1049.73,1422.11,-578.88,2010-2015
+SN0503,Nioro du Rip,Kaolack,Sparse natural veg,1.64,0.82,0.82,1.64,0.0,2010-2015
+SN0503,Nioro du Rip,Kaolack,Barren land,72.45,21.99,62.32,32.12,-40.33,2010-2015
+SN0503,Nioro du Rip,Kaolack,Inland water,736.65,189.16,580.07,345.74,-390.91,2010-2015
+SN0503,Nioro du Rip,Kaolack,Coastal water & intertidal,498.13,31.02,79.2,449.95,-48.18,2010-2015
+SN0601,Kédougou,Kédougou,Artificial surfaces,745.14,329.59,173.65,901.08,155.94,2010-2015
+SN0601,Kédougou,Kédougou,Herbaceous crops,57.21,17.7,18.71,56.21,-1.0,2010-2015
+SN0601,Kédougou,Kédougou,Grassland,214.25,68.8,88.69,194.36,-19.89,2010-2015
+SN0601,Kédougou,Kédougou,Tree cover,450233.52,10142.78,15797.66,444578.64,-5654.88,2010-2015
+SN0601,Kédougou,Kédougou,Shrub cover,249505.46,15842.37,10311.59,255036.24,5530.78,2010-2015
+SN0601,Kédougou,Kédougou,Wet shrub/herb,1133.04,299.75,66.79,1366.0,232.96,2010-2015
+SN0601,Kédougou,Kédougou,Sparse natural veg,15.42,9.76,14.14,11.04,-4.38,2010-2015
+SN0601,Kédougou,Kédougou,Barren land,0.73,0.09,0.09,0.73,0.0,2010-2015
+SN0601,Kédougou,Kédougou,Inland water,303.59,5.75,245.28,64.06,-239.53,2010-2015
+SN0602,Salémata,Kédougou,Artificial surfaces,96.18,18.8,51.28,63.69,-32.48,2010-2015
+SN0602,Salémata,Kédougou,Herbaceous crops,16.88,13.96,6.57,24.27,7.39,2010-2015
+SN0602,Salémata,Kédougou,Grassland,70.63,34.77,29.75,75.65,5.02,2010-2015
+SN0602,Salémata,Kédougou,Tree cover,134387.8,3989.59,3500.77,134876.62,488.82,2010-2015
+SN0602,Salémata,Kédougou,Shrub cover,63131.31,3524.76,3993.88,62662.2,-469.11,2010-2015
+SN0602,Salémata,Kédougou,Wet shrub/herb,638.56,272.47,26.92,884.11,245.55,2010-2015
+SN0602,Salémata,Kédougou,Sparse natural veg,0.27,0.18,0.27,0.18,-0.09,2010-2015
+SN0602,Salémata,Kédougou,Barren land,2.01,0.09,0.09,2.01,0.0,2010-2015
+SN0602,Salémata,Kédougou,Inland water,372.93,11.22,256.32,127.84,-245.09,2010-2015
+SN0603,Saraya,Kédougou,Artificial surfaces,534.26,237.7,111.32,660.64,126.38,2010-2015
+SN0603,Saraya,Kédougou,Herbaceous crops,52.19,41.52,19.62,74.09,21.9,2010-2015
+SN0603,Saraya,Kédougou,Grassland,552.97,608.17,234.87,926.27,373.3,2010-2015
+SN0603,Saraya,Kédougou,Tree cover,393126.73,15566.34,15737.34,392955.73,-171.0,2010-2015
+SN0603,Saraya,Kédougou,Shrub cover,393471.75,15748.47,16157.18,393063.04,-408.7,2010-2015
+SN0603,Saraya,Kédougou,Wet shrub/herb,1214.07,464.82,275.48,1403.41,189.34,2010-2015
+SN0603,Saraya,Kédougou,Sparse natural veg,8.12,12.23,6.66,13.69,5.57,2010-2015
+SN0603,Saraya,Kédougou,Barren land,41.79,102.29,25.0,119.08,77.29,2010-2015
+SN0603,Saraya,Kédougou,Inland water,433.34,105.39,319.46,219.27,-214.07,2010-2015
+SN0701,Kolda,Kolda,Artificial surfaces,2889.95,564.28,340.27,3113.96,224.02,2010-2015
+SN0701,Kolda,Kolda,Herbaceous crops,4610.63,3516.92,1533.07,6594.47,1983.84,2010-2015
+SN0701,Kolda,Kolda,Grassland,4843.13,5439.08,1926.17,8356.03,3512.9,2010-2015
+SN0701,Kolda,Kolda,Tree cover,283592.05,10090.76,32254.95,261427.86,-22164.19,2010-2015
+SN0701,Kolda,Kolda,Mangroves,5.38,0.27,3.38,2.28,-3.1,2010-2015
+SN0701,Kolda,Kolda,Shrub cover,61974.91,30841.6,14273.16,78543.35,16568.44,2010-2015
+SN0701,Kolda,Kolda,Wet shrub/herb,539.65,145.54,164.07,521.12,-18.52,2010-2015
+SN0701,Kolda,Kolda,Sparse natural veg,1.46,0.27,1.46,0.27,-1.19,2010-2015
+SN0701,Kolda,Kolda,Barren land,0.18,0.46,0.09,0.55,0.36,2010-2015
+SN0701,Kolda,Kolda,Inland water,418.56,15.69,118.26,316.0,-102.56,2010-2015
+SN0702,Médina-Yorofoula,Kolda,Artificial surfaces,1073.36,168.17,218.72,1022.81,-50.55,2010-2015
+SN0702,Médina-Yorofoula,Kolda,Herbaceous crops,15205.18,8139.77,4620.3,18724.65,3519.47,2010-2015
+SN0702,Médina-Yorofoula,Kolda,Grassland,16910.89,12099.61,4346.92,24663.59,7752.69,2010-2015
+SN0702,Médina-Yorofoula,Kolda,Tree cover,294821.23,19720.17,31585.18,282956.23,-11865.01,2010-2015
+SN0702,Médina-Yorofoula,Kolda,Mangroves,12.59,2.1,3.74,10.95,-1.64,2010-2015
+SN0702,Médina-Yorofoula,Kolda,Shrub cover,139761.81,33670.13,33006.93,140425.01,663.2,2010-2015
+SN0702,Médina-Yorofoula,Kolda,Wet shrub/herb,160.32,45.99,64.7,141.62,-18.71,2010-2015
+SN0702,Médina-Yorofoula,Kolda,Sparse natural veg,0.09,0.0,0.09,0.0,-0.09,2010-2015
+SN0702,Médina-Yorofoula,Kolda,Barren land,0.0,0.09,0.0,0.09,0.09,2010-2015
+SN0702,Médina-Yorofoula,Kolda,Inland water,22.36,1.0,0.46,22.9,0.55,2010-2015
+SN0703,Vélingara,Kolda,Artificial surfaces,3127.65,501.6,395.56,3233.68,106.03,2010-2015
+SN0703,Vélingara,Kolda,Herbaceous crops,13920.76,4468.55,5318.08,13071.23,-849.53,2010-2015
+SN0703,Vélingara,Kolda,Grassland,18760.14,13632.96,7831.44,24561.66,5801.52,2010-2015
+SN0703,Vélingara,Kolda,Tree cover,348328.34,17798.02,46464.97,319661.39,-28666.95,2010-2015
+SN0703,Vélingara,Kolda,Shrub cover,159682.64,51727.38,27869.98,183540.04,23857.4,2010-2015
+SN0703,Vélingara,Kolda,Wet shrub/herb,1618.76,1592.84,334.7,2876.9,1258.14,2010-2015
+SN0703,Vélingara,Kolda,Sparse natural veg,3.1,6.84,3.01,6.93,3.83,2010-2015
+SN0703,Vélingara,Kolda,Barren land,7.39,1.92,7.21,2.1,-5.29,2010-2015
+SN0703,Vélingara,Kolda,Inland water,2890.31,37.59,1542.75,1385.16,-1505.15,2010-2015
+SN0801,Kébémer,Louga,Artificial surfaces,3384.88,335.89,281.59,3439.17,54.29,2010-2015
+SN0801,Kébémer,Louga,Herbaceous crops,218923.19,12423.45,30982.94,200363.7,-18559.49,2010-2015
+SN0801,Kébémer,Louga,Grassland,162554.7,31483.9,15845.47,178193.13,15638.43,2010-2015
+SN0801,Kébémer,Louga,Tree cover,905.92,265.81,299.66,872.07,-33.85,2010-2015
+SN0801,Kébémer,Louga,Shrub cover,1682.45,1052.28,406.42,2328.31,645.86,2010-2015
+SN0801,Kébémer,Louga,Wet shrub/herb,172.55,143.26,39.24,276.58,104.02,2010-2015
+SN0801,Kébémer,Louga,Sparse natural veg,2908.2,3087.23,774.16,5221.26,2313.07,2010-2015
+SN0801,Kébémer,Louga,Barren land,3897.15,90.52,175.47,3812.2,-84.95,2010-2015
+SN0801,Kébémer,Louga,Inland water,240.62,5.11,91.98,153.75,-86.87,2010-2015
+SN0801,Kébémer,Louga,Coastal water & intertidal,31.75,18.8,9.31,41.24,9.49,2010-2015
+SN0802,Linguère,Louga,Artificial surfaces,1554.88,358.06,281.96,1630.98,76.1,2010-2015
+SN0802,Linguère,Louga,Herbaceous crops,346005.96,124829.29,77563.34,393271.91,47265.95,2010-2015
+SN0802,Linguère,Louga,Grassland,1161010.88,89406.99,134579.78,1115838.09,-45172.79,2010-2015
+SN0802,Linguère,Louga,Tree cover,800.98,786.93,561.55,1026.37,225.38,2010-2015
+SN0802,Linguère,Louga,Shrub cover,88076.68,19964.81,23192.2,84849.29,-3227.38,2010-2015
+SN0802,Linguère,Louga,Wet shrub/herb,233.69,7.3,86.69,154.3,-79.39,2010-2015
+SN0802,Linguère,Louga,Sparse natural veg,1602.61,999.36,117.89,2484.07,881.46,2010-2015
+SN0802,Linguère,Louga,Barren land,100.47,70.35,39.51,131.31,30.84,2010-2015
+SN0802,Linguère,Louga,Inland water,343.1,0.0,0.18,342.91,-0.18,2010-2015
+SN0803,Louga,Louga,Artificial surfaces,4578.23,542.11,439.0,4681.34,103.11,2010-2015
+SN0803,Louga,Louga,Herbaceous crops,179389.95,16129.16,40784.26,154734.85,-24655.1,2010-2015
+SN0803,Louga,Louga,Grassland,361704.25,41606.14,19218.49,384091.9,22387.65,2010-2015
+SN0803,Louga,Louga,Tree cover,1151.56,453.23,376.04,1228.76,77.2,2010-2015
+SN0803,Louga,Louga,Mangroves,0.0,0.09,0.0,0.09,0.09,2010-2015
+SN0803,Louga,Louga,Shrub cover,3846.51,1803.81,1096.36,4553.96,707.45,2010-2015
+SN0803,Louga,Louga,Wet shrub/herb,13474.64,1475.59,623.78,14326.45,851.81,2010-2015
+SN0803,Louga,Louga,Sparse natural veg,1437.9,1812.02,446.12,2803.81,1365.91,2010-2015
+SN0803,Louga,Louga,Barren land,734.46,60.22,73.73,720.96,-13.5,2010-2015
+SN0803,Louga,Louga,Inland water,1192.53,117.98,946.34,364.17,-828.36,2010-2015
+SN0803,Louga,Louga,Coastal water & intertidal,6.11,6.11,2.37,9.85,3.74,2010-2015
+SN0901,Kanel,Matam,Artificial surfaces,2431.24,311.89,188.79,2554.33,123.09,2010-2015
+SN0901,Kanel,Matam,Herbaceous crops,3632.8,1275.3,1694.95,3213.15,-419.65,2010-2015
+SN0901,Kanel,Matam,Grassland,309940.73,16845.83,35068.16,291718.41,-18222.32,2010-2015
+SN0901,Kanel,Matam,Tree cover,812.57,821.61,380.42,1253.76,441.19,2010-2015
+SN0901,Kanel,Matam,Shrub cover,535830.59,32814.49,14313.4,554331.68,18501.09,2010-2015
+SN0901,Kanel,Matam,Wet shrub/herb,9082.74,1182.22,2227.93,8037.02,-1045.71,2010-2015
+SN0901,Kanel,Matam,Sparse natural veg,2959.93,668.76,263.07,3365.63,405.69,2010-2015
+SN0901,Kanel,Matam,Barren land,654.25,384.34,128.93,909.66,255.41,2010-2015
+SN0901,Kanel,Matam,Inland water,54.93,2.83,41.61,16.15,-38.78,2010-2015
+SN0902,Matam,Matam,Artificial surfaces,2847.24,361.8,312.35,2896.7,49.46,2010-2015
+SN0902,Matam,Matam,Herbaceous crops,488.27,309.33,308.06,489.55,1.28,2010-2015
+SN0902,Matam,Matam,Grassland,505792.08,16044.76,25883.31,495953.53,-9838.55,2010-2015
+SN0902,Matam,Matam,Tree cover,911.12,1221.64,670.13,1462.63,551.51,2010-2015
+SN0902,Matam,Matam,Shrub cover,23664.23,13812.72,8238.68,29238.26,5574.03,2010-2015
+SN0902,Matam,Matam,Wet shrub/herb,20233.72,3268.72,7601.49,15900.95,-4332.77,2010-2015
+SN0902,Matam,Matam,Sparse natural veg,19035.26,8284.77,1063.78,26256.25,7220.99,2010-2015
+SN0902,Matam,Matam,Barren land,1537.18,1036.77,230.13,2343.82,806.64,2010-2015
+SN0902,Matam,Matam,Inland water,47.18,6.84,39.42,14.6,-32.58,2010-2015
+SN0903,Ranérou,Matam,Artificial surfaces,163.97,95.63,78.2,181.4,17.43,2010-2015
+SN0903,Ranérou,Matam,Herbaceous crops,8654.69,3614.55,6257.76,6011.48,-2643.21,2010-2015
+SN0903,Ranérou,Matam,Grassland,618374.12,137030.18,40239.69,715164.61,96790.49,2010-2015
+SN0903,Ranérou,Matam,Tree cover,1531.25,2631.07,1097.63,3064.69,1533.44,2010-2015
+SN0903,Ranérou,Matam,Shrub cover,812475.04,37051.73,133659.72,715867.04,-96608.0,2010-2015
+SN0903,Ranérou,Matam,Sparse natural veg,1782.46,1029.11,205.22,2606.34,823.89,2010-2015
+SN0903,Ranérou,Matam,Barren land,36.96,89.79,3.83,122.91,85.96,2010-2015
+SN0903,Ranérou,Matam,Inland water,7.48,0.0,0.0,7.48,0.0,2010-2015
+SN1001,Dagana,Saint-Louis,Artificial surfaces,2282.41,339.17,253.22,2368.37,85.96,2010-2015
+SN1001,Dagana,Saint-Louis,Herbaceous crops,31725.07,10883.63,16773.65,25835.04,-5890.03,2010-2015
+SN1001,Dagana,Saint-Louis,Grassland,367337.23,28314.64,21668.07,373983.8,6646.57,2010-2015
+SN1001,Dagana,Saint-Louis,Tree cover,12818.74,9030.09,4175.1,17673.73,4854.99,2010-2015
+SN1001,Dagana,Saint-Louis,Mangroves,321.11,11.77,1.73,331.14,10.04,2010-2015
+SN1001,Dagana,Saint-Louis,Shrub cover,45983.45,17628.38,19096.4,44515.43,-1468.01,2010-2015
+SN1001,Dagana,Saint-Louis,Wet shrub/herb,35766.58,10515.71,9378.29,36903.99,1137.42,2010-2015
+SN1001,Dagana,Saint-Louis,Sparse natural veg,3048.26,954.01,1053.47,2948.8,-99.46,2010-2015
+SN1001,Dagana,Saint-Louis,Barren land,10832.53,2132.94,3293.45,9672.02,-1160.5,2010-2015
+SN1001,Dagana,Saint-Louis,Inland water,17925.49,1665.66,5667.84,13923.31,-4002.18,2010-2015
+SN1001,Dagana,Saint-Louis,Coastal water & intertidal,141.98,3.56,118.35,27.19,-114.79,2010-2015
+SN1002,Podor,Saint-Louis,Artificial surfaces,2017.42,518.02,386.07,2149.37,131.95,2010-2015
+SN1002,Podor,Saint-Louis,Herbaceous crops,1818.77,912.85,1103.84,1627.79,-190.98,2010-2015
+SN1002,Podor,Saint-Louis,Grassland,1208576.12,24408.09,18877.13,1214107.09,5530.96,2010-2015
+SN1002,Podor,Saint-Louis,Tree cover,891.5,1148.09,434.16,1605.43,713.93,2010-2015
+SN1002,Podor,Saint-Louis,Shrub cover,21194.21,9450.38,8114.49,22530.09,1335.88,2010-2015
+SN1002,Podor,Saint-Louis,Wet shrub/herb,41425.47,7063.95,16502.28,31987.14,-9438.33,2010-2015
+SN1002,Podor,Saint-Louis,Sparse natural veg,13528.2,4374.47,1473.85,16428.83,2900.62,2010-2015
+SN1002,Podor,Saint-Louis,Barren land,2156.12,734.01,586.0,2304.13,148.01,2010-2015
+SN1002,Podor,Saint-Louis,Inland water,1185.42,11.5,1143.53,53.38,-1132.03,2010-2015
+SN1003,Saint Louis,Saint-Louis,Artificial surfaces,2376.03,426.32,150.38,2651.97,275.94,2010-2015
+SN1003,Saint Louis,Saint-Louis,Herbaceous crops,12909.08,1292.72,6815.93,7385.87,-5523.21,2010-2015
+SN1003,Saint Louis,Saint-Louis,Grassland,49838.44,8227.46,3184.59,54881.31,5042.87,2010-2015
+SN1003,Saint Louis,Saint-Louis,Tree cover,324.48,198.01,128.3,394.2,69.71,2010-2015
+SN1003,Saint Louis,Saint-Louis,Mangroves,976.0,18.34,13.87,980.47,4.47,2010-2015
+SN1003,Saint Louis,Saint-Louis,Shrub cover,3237.51,1905.46,1061.04,4081.93,844.42,2010-2015
+SN1003,Saint Louis,Saint-Louis,Wet shrub/herb,5303.84,1052.56,1416.73,4939.67,-364.17,2010-2015
+SN1003,Saint Louis,Saint-Louis,Sparse natural veg,390.73,146.27,125.01,411.99,21.26,2010-2015
+SN1003,Saint Louis,Saint-Louis,Barren land,1505.79,413.72,513.64,1405.87,-99.92,2010-2015
+SN1003,Saint Louis,Saint-Louis,Inland water,3156.76,269.46,530.25,2895.97,-260.79,2010-2015
+SN1003,Saint Louis,Saint-Louis,Coastal water & intertidal,16.88,5.02,15.6,6.3,-10.58,2010-2015
+SN1101,Bounkiling,Sédhiou,Artificial surfaces,1181.49,377.04,153.39,1405.14,223.65,2010-2015
+SN1101,Bounkiling,Sédhiou,Herbaceous crops,11799.4,5583.52,3671.95,13710.98,1911.57,2010-2015
+SN1101,Bounkiling,Sédhiou,Grassland,5215.7,524.32,270.37,5469.64,253.95,2010-2015
+SN1101,Bounkiling,Sédhiou,Tree cover,243772.29,5266.16,10994.68,238043.77,-5728.52,2010-2015
+SN1101,Bounkiling,Sédhiou,Mangroves,108.77,35.13,26.01,117.89,9.12,2010-2015
+SN1101,Bounkiling,Sédhiou,Shrub cover,20126.51,9544.82,6045.97,23625.36,3498.85,2010-2015
+SN1101,Bounkiling,Sédhiou,Wet shrub/herb,376.86,204.31,276.48,304.68,-72.18,2010-2015
+SN1101,Bounkiling,Sédhiou,Inland water,3735.82,140.43,202.85,3673.41,-62.41,2010-2015
+SN1101,Bounkiling,Sédhiou,Coastal water & intertidal,39.33,1.28,35.31,5.29,-34.04,2010-2015
+SN1102,Goudomp,Sédhiou,Artificial surfaces,1391.64,402.23,102.11,1691.76,300.12,2010-2015
+SN1102,Goudomp,Sédhiou,Herbaceous crops,659.55,341.18,227.57,773.15,113.6,2010-2015
+SN1102,Goudomp,Sédhiou,Grassland,3692.84,792.22,324.39,4160.68,467.83,2010-2015
+SN1102,Goudomp,Sédhiou,Tree cover,153202.96,727.44,1557.62,152372.78,-830.18,2010-2015
+SN1102,Goudomp,Sédhiou,Mangroves,210.15,67.8,117.8,160.14,-50.0,2010-2015
+SN1102,Goudomp,Sédhiou,Shrub cover,2055.66,889.13,489.0,2455.78,400.13,2010-2015
+SN1102,Goudomp,Sédhiou,Wet shrub/herb,813.03,369.28,632.26,550.05,-262.98,2010-2015
+SN1102,Goudomp,Sédhiou,Barren land,0.91,0.27,0.82,0.36,-0.55,2010-2015
+SN1102,Goudomp,Sédhiou,Inland water,13291.69,166.71,296.65,13161.75,-129.94,2010-2015
+SN1102,Goudomp,Sédhiou,Coastal water & intertidal,48.45,31.85,39.88,40.42,-8.03,2010-2015
+SN1103,Sédhiou,Sédhiou,Artificial surfaces,1473.85,397.02,104.02,1766.85,293.0,2010-2015
+SN1103,Sédhiou,Sédhiou,Herbaceous crops,2359.7,1232.96,1130.21,2462.44,102.75,2010-2015
+SN1103,Sédhiou,Sédhiou,Grassland,9929.53,1620.49,630.8,10919.21,989.69,2010-2015
+SN1103,Sédhiou,Sédhiou,Tree cover,233021.34,1957.38,4559.07,230419.65,-2601.69,2010-2015
+SN1103,Sédhiou,Sédhiou,Mangroves,236.97,60.04,188.43,108.59,-128.39,2010-2015
+SN1103,Sédhiou,Sédhiou,Shrub cover,7365.25,3379.68,1789.3,8955.63,1590.38,2010-2015
+SN1103,Sédhiou,Sédhiou,Wet shrub/herb,1203.94,773.79,981.84,995.89,-208.05,2010-2015
+SN1103,Sédhiou,Sédhiou,Barren land,0.73,0.27,0.18,0.82,0.09,2010-2015
+SN1103,Sédhiou,Sédhiou,Inland water,17783.96,604.07,550.14,17837.89,53.93,2010-2015
+SN1103,Sédhiou,Sédhiou,Coastal water & intertidal,197.74,57.85,149.56,106.03,-91.71,2010-2015
+SN1201,Bakel,Tambacounda,Artificial surfaces,1232.59,270.1,157.04,1345.65,113.06,2010-2015
+SN1201,Bakel,Tambacounda,Herbaceous crops,2670.04,823.43,1114.51,2378.95,-291.08,2010-2015
+SN1201,Bakel,Tambacounda,Grassland,132870.33,8258.3,11840.83,129287.8,-3582.52,2010-2015
+SN1201,Bakel,Tambacounda,Tree cover,14848.21,1008.57,2048.45,13808.34,-1039.87,2010-2015
+SN1201,Bakel,Tambacounda,Shrub cover,514627.53,13213.12,8166.96,519673.69,5046.16,2010-2015
+SN1201,Bakel,Tambacounda,Wet shrub/herb,3058.12,305.5,789.03,2574.59,-483.53,2010-2015
+SN1201,Bakel,Tambacounda,Sparse natural veg,305.32,90.61,38.96,356.97,51.65,2010-2015
+SN1201,Bakel,Tambacounda,Barren land,78.11,33.31,36.77,74.64,-3.47,2010-2015
+SN1201,Bakel,Tambacounda,Inland water,382.24,352.95,163.34,571.86,189.62,2010-2015
+SN1202,Goudiry,Tambacounda,Artificial surfaces,831.64,276.67,100.83,1007.48,175.84,2010-2015
+SN1202,Goudiry,Tambacounda,Herbaceous crops,6954.36,1591.93,3225.19,5321.09,-1633.26,2010-2015
+SN1202,Goudiry,Tambacounda,Grassland,33281.32,6295.17,7030.46,32546.03,-735.28,2010-2015
+SN1202,Goudiry,Tambacounda,Tree cover,86977.31,14675.29,17319.69,84332.91,-2644.39,2010-2015
+SN1202,Goudiry,Tambacounda,Shrub cover,1439060.28,24845.26,20007.52,1443898.03,4837.75,2010-2015
+SN1202,Goudiry,Tambacounda,Wet shrub/herb,1.73,1.0,1.09,1.64,-0.09,2010-2015
+SN1202,Goudiry,Tambacounda,Sparse natural veg,126.47,7.39,8.03,125.83,-0.64,2010-2015
+SN1202,Goudiry,Tambacounda,Barren land,5.02,2.37,0.0,7.39,2.37,2010-2015
+SN1202,Goudiry,Tambacounda,Inland water,2.37,0.0,2.28,0.09,-2.28,2010-2015
+SN1203,Koumpentoum,Tambacounda,Artificial surfaces,1028.19,154.76,288.35,894.6,-133.59,2010-2015
+SN1203,Koumpentoum,Tambacounda,Herbaceous crops,11611.98,9309.03,5837.19,15083.82,3471.84,2010-2015
+SN1203,Koumpentoum,Tambacounda,Grassland,92783.48,18652.2,39935.83,71499.84,-21283.63,2010-2015
+SN1203,Koumpentoum,Tambacounda,Tree cover,1288.89,1321.28,770.87,1839.3,550.41,2010-2015
+SN1203,Koumpentoum,Tambacounda,Shrub cover,580821.8,36280.03,18883.88,598217.95,17396.16,2010-2015
+SN1203,Koumpentoum,Tambacounda,Wet shrub/herb,2.28,0.18,0.46,2.01,-0.27,2010-2015
+SN1203,Koumpentoum,Tambacounda,Sparse natural veg,0.64,0.18,0.27,0.55,-0.09,2010-2015
+SN1203,Koumpentoum,Tambacounda,Barren land,0.0,0.09,0.0,0.09,0.09,2010-2015
+SN1203,Koumpentoum,Tambacounda,Inland water,0.91,0.0,0.91,0.0,-0.91,2010-2015
+SN1204,Tambacounda,Tambacounda,Artificial surfaces,2773.06,809.56,242.45,3340.17,567.11,2010-2015
+SN1204,Tambacounda,Tambacounda,Herbaceous crops,12634.06,3235.32,4311.79,11557.59,-1076.46,2010-2015
+SN1204,Tambacounda,Tambacounda,Grassland,31549.14,8191.69,12517.07,27223.76,-4325.38,2010-2015
+SN1204,Tambacounda,Tambacounda,Tree cover,365617.91,20769.35,28074.47,358312.8,-7305.12,2010-2015
+SN1204,Tambacounda,Tambacounda,Shrub cover,921140.21,40918.31,28987.78,933070.74,11930.53,2010-2015
+SN1204,Tambacounda,Tambacounda,Wet shrub/herb,2325.57,618.94,69.81,2874.71,549.14,2010-2015
+SN1204,Tambacounda,Tambacounda,Sparse natural veg,21.08,2.92,19.8,4.2,-16.88,2010-2015
+SN1204,Tambacounda,Tambacounda,Barren land,4.93,10.22,2.92,12.23,7.3,2010-2015
+SN1204,Tambacounda,Tambacounda,Inland water,410.26,4.11,334.34,80.03,-330.23,2010-2015
+SN1301,Mbour,Thiès,Artificial surfaces,7115.14,1391.73,656.81,7850.06,734.92,2010-2015
+SN1301,Mbour,Thiès,Herbaceous crops,139007.18,4619.2,11582.68,132043.7,-6963.48,2010-2015
+SN1301,Mbour,Thiès,Grassland,17485.85,3496.84,3938.4,17044.3,-441.55,2010-2015
+SN1301,Mbour,Thiès,Tree cover,9443.99,3498.94,2612.64,10330.29,886.3,2010-2015
+SN1301,Mbour,Thiès,Mangroves,1047.9,52.74,23.27,1077.38,29.47,2010-2015
+SN1301,Mbour,Thiès,Shrub cover,13314.13,9697.85,3929.73,19082.25,5768.12,2010-2015
+SN1301,Mbour,Thiès,Wet shrub/herb,534.9,249.75,301.21,483.44,-51.46,2010-2015
+SN1301,Mbour,Thiès,Sparse natural veg,71.81,40.79,33.49,79.11,7.3,2010-2015
+SN1301,Mbour,Thiès,Barren land,513.37,199.2,142.8,569.76,56.39,2010-2015
+SN1301,Mbour,Thiès,Inland water,299.21,87.96,100.92,286.25,-12.96,2010-2015
+SN1301,Mbour,Thiès,Coastal water & intertidal,244.27,69.81,82.85,231.22,-13.05,2010-2015
+SN1302,Thiès,Thiès,Artificial surfaces,7720.39,1358.24,658.54,8420.09,699.7,2010-2015
+SN1302,Thiès,Thiès,Herbaceous crops,103103.0,4043.51,16551.92,90594.6,-12508.41,2010-2015
+SN1302,Thiès,Thiès,Grassland,25228.33,8784.63,5440.72,28572.23,3343.91,2010-2015
+SN1302,Thiès,Thiès,Tree cover,6611.53,2051.82,2697.68,5965.67,-645.86,2010-2015
+SN1302,Thiès,Thiès,Shrub cover,17182.27,12081.91,3023.63,26240.55,9058.28,2010-2015
+SN1302,Thiès,Thiès,Wet shrub/herb,10.68,15.97,5.38,21.26,10.58,2010-2015
+SN1302,Thiès,Thiès,Sparse natural veg,167.72,69.26,36.04,200.93,33.21,2010-2015
+SN1302,Thiès,Thiès,Barren land,242.45,82.76,50.92,274.29,31.85,2010-2015
+SN1302,Thiès,Thiès,Inland water,33.58,7.94,19.53,21.99,-11.59,2010-2015
+SN1302,Thiès,Thiès,Coastal water & intertidal,22.36,5.11,16.79,10.68,-11.68,2010-2015
+SN1303,Tivaouane,Thiès,Artificial surfaces,6108.02,894.51,551.51,6451.03,343.0,2010-2015
+SN1303,Tivaouane,Thiès,Herbaceous crops,159963.42,13896.85,29883.94,143976.33,-15987.09,2010-2015
+SN1303,Tivaouane,Thiès,Grassland,120715.24,26876.28,18919.37,128672.14,7956.91,2010-2015
+SN1303,Tivaouane,Thiès,Tree cover,2993.6,1397.93,869.78,3521.75,528.15,2010-2015
+SN1303,Tivaouane,Thiès,Shrub cover,12873.77,8693.01,1559.63,20007.15,7133.39,2010-2015
+SN1303,Tivaouane,Thiès,Wet shrub/herb,377.13,222.83,86.69,513.28,136.14,2010-2015
+SN1303,Tivaouane,Thiès,Sparse natural veg,1918.78,690.66,454.6,2154.84,236.06,2010-2015
+SN1303,Tivaouane,Thiès,Barren land,2890.13,532.35,720.32,2702.16,-187.97,2010-2015
+SN1303,Tivaouane,Thiès,Inland water,528.7,25.73,178.03,376.4,-152.29,2010-2015
+SN1303,Tivaouane,Thiès,Coastal water & intertidal,69.35,23.91,30.2,63.05,-6.3,2010-2015
+SN1401,Bignona,Ziguinchor,Artificial surfaces,3131.12,628.71,531.62,3228.21,97.09,2010-2015
+SN1401,Bignona,Ziguinchor,Herbaceous crops,3561.26,908.93,1528.88,2941.32,-619.95,2010-2015
+SN1401,Bignona,Ziguinchor,Grassland,55287.37,5968.23,4637.45,56618.15,1330.77,2010-2015
+SN1401,Bignona,Ziguinchor,Tree cover,338141.03,3109.86,3847.15,337403.74,-737.29,2010-2015
+SN1401,Bignona,Ziguinchor,Mangroves,65271.19,1978.64,1251.48,65998.35,727.16,2010-2015
+SN1401,Bignona,Ziguinchor,Shrub cover,10660.8,2756.08,2647.04,10769.84,109.04,2010-2015
+SN1401,Bignona,Ziguinchor,Wet shrub/herb,5406.32,3114.42,2473.21,6047.52,641.21,2010-2015
+SN1401,Bignona,Ziguinchor,Sparse natural veg,40.51,8.76,9.4,39.88,-0.64,2010-2015
+SN1401,Bignona,Ziguinchor,Barren land,1133.95,191.71,210.33,1115.34,-18.61,2010-2015
+SN1401,Bignona,Ziguinchor,Inland water,49089.56,2879.18,5101.09,46867.65,-2221.91,2010-2015
+SN1401,Bignona,Ziguinchor,Coastal water & intertidal,883.2,986.86,293.73,1576.33,693.13,2010-2015
+SN1402,Oussouye,Ziguinchor,Artificial surfaces,700.79,178.94,160.42,719.32,18.52,2010-2015
+SN1402,Oussouye,Ziguinchor,Herbaceous crops,582.53,132.86,208.78,506.61,-75.92,2010-2015
+SN1402,Oussouye,Ziguinchor,Grassland,18016.19,1276.39,1641.02,17651.56,-364.63,2010-2015
+SN1402,Oussouye,Ziguinchor,Tree cover,29634.55,545.3,1362.44,28817.42,-817.13,2010-2015
+SN1402,Oussouye,Ziguinchor,Mangroves,20608.03,524.32,431.97,20700.37,92.34,2010-2015
+SN1402,Oussouye,Ziguinchor,Shrub cover,1673.32,950.91,316.18,2308.05,634.73,2010-2015
+SN1402,Oussouye,Ziguinchor,Wet shrub/herb,1856.73,834.47,625.79,2065.42,208.69,2010-2015
+SN1402,Oussouye,Ziguinchor,Sparse natural veg,6.39,0.91,2.01,5.29,-1.09,2010-2015
+SN1402,Oussouye,Ziguinchor,Barren land,183.5,27.83,23.91,187.43,3.92,2010-2015
+SN1402,Oussouye,Ziguinchor,Inland water,13643.54,1173.83,1332.42,13484.95,-158.59,2010-2015
+SN1402,Oussouye,Ziguinchor,Coastal water & intertidal,872.61,704.99,245.82,1331.78,459.16,2010-2015
+SN1403,Ziguinchor,Ziguinchor,Artificial surfaces,2197.0,329.23,137.6,2388.62,191.62,2010-2015
+SN1403,Ziguinchor,Ziguinchor,Herbaceous crops,96.09,17.25,44.53,68.8,-27.28,2010-2015
+SN1403,Ziguinchor,Ziguinchor,Grassland,11931.26,1173.92,1137.24,11967.94,36.68,2010-2015
+SN1403,Ziguinchor,Ziguinchor,Tree cover,75428.66,421.48,1254.58,74595.56,-833.1,2010-2015
+SN1403,Ziguinchor,Ziguinchor,Mangroves,9542.81,450.31,487.36,9505.77,-37.05,2010-2015
+SN1403,Ziguinchor,Ziguinchor,Shrub cover,2320.19,775.89,579.7,2516.37,196.19,2010-2015
+SN1403,Ziguinchor,Ziguinchor,Wet shrub/herb,1139.79,780.45,380.05,1540.19,400.4,2010-2015
+SN1403,Ziguinchor,Ziguinchor,Sparse natural veg,10.4,0.91,1.37,9.95,-0.46,2010-2015
+SN1403,Ziguinchor,Ziguinchor,Barren land,170.45,14.05,16.79,167.72,-2.74,2010-2015
+SN1403,Ziguinchor,Ziguinchor,Inland water,9202.0,568.66,731.0,9039.67,-162.33,2010-2015
+SN1403,Ziguinchor,Ziguinchor,Coastal water & intertidal,505.15,302.58,64.51,743.22,238.07,2010-2015
+SN0101,Dakar,Dakar,Artificial surfaces,6719.57,199.29,276.94,6641.92,-77.65,2015-2020
+SN0101,Dakar,Dakar,Herbaceous crops,0.46,1.37,0.0,1.82,1.37,2015-2020
+SN0101,Dakar,Dakar,Grassland,806.37,331.96,198.19,940.14,133.77,2015-2020
+SN0101,Dakar,Dakar,Tree cover,97.27,8.67,30.11,75.83,-21.44,2015-2020
+SN0101,Dakar,Dakar,Shrub cover,131.12,22.36,56.85,96.63,-34.49,2015-2020
+SN0101,Dakar,Dakar,Wet shrub/herb,21.17,12.32,8.21,25.28,4.11,2015-2020
+SN0101,Dakar,Dakar,Sparse natural veg,1.09,1.28,0.46,1.92,0.82,2015-2020
+SN0101,Dakar,Dakar,Barren land,49.73,13.6,11.95,51.37,1.64,2015-2020
+SN0101,Dakar,Dakar,Inland water,22.36,3.38,12.23,13.5,-8.85,2015-2020
+SN0101,Dakar,Dakar,Coastal water & intertidal,5.38,4.01,3.28,6.11,0.73,2015-2020
+SN0102,Guédiawaye,Dakar,Artificial surfaces,1187.06,23.82,32.21,1178.66,-8.39,2015-2020
+SN0102,Guédiawaye,Dakar,Herbaceous crops,1.19,0.0,1.09,0.09,-1.09,2015-2020
+SN0102,Guédiawaye,Dakar,Grassland,103.84,43.8,25.64,122.0,18.16,2015-2020
+SN0102,Guédiawaye,Dakar,Tree cover,38.05,2.46,18.07,22.45,-15.6,2015-2020
+SN0102,Guédiawaye,Dakar,Shrub cover,11.86,2.37,5.84,8.39,-3.47,2015-2020
+SN0102,Guédiawaye,Dakar,Wet shrub/herb,2.65,0.73,0.82,2.55,-0.09,2015-2020
+SN0102,Guédiawaye,Dakar,Sparse natural veg,10.95,6.48,7.39,10.04,-0.91,2015-2020
+SN0102,Guédiawaye,Dakar,Barren land,50.0,15.42,4.56,60.86,10.86,2015-2020
+SN0102,Guédiawaye,Dakar,Inland water,0.82,1.0,0.46,1.37,0.55,2015-2020
+SN0103,Pikine,Dakar,Artificial surfaces,3200.19,107.4,91.34,3216.25,16.06,2015-2020
+SN0103,Pikine,Dakar,Herbaceous crops,39.33,1.55,26.37,14.51,-24.82,2015-2020
+SN0103,Pikine,Dakar,Grassland,519.75,187.7,130.3,577.15,57.4,2015-2020
+SN0103,Pikine,Dakar,Tree cover,199.56,17.61,73.46,143.72,-55.84,2015-2020
+SN0103,Pikine,Dakar,Shrub cover,500.23,87.78,100.65,487.36,-12.87,2015-2020
+SN0103,Pikine,Dakar,Wet shrub/herb,35.77,21.08,15.15,41.7,5.93,2015-2020
+SN0103,Pikine,Dakar,Sparse natural veg,2.65,1.55,1.73,2.46,-0.18,2015-2020
+SN0103,Pikine,Dakar,Barren land,37.5,21.17,11.22,47.45,9.95,2015-2020
+SN0103,Pikine,Dakar,Inland water,30.2,17.98,14.05,34.13,3.92,2015-2020
+SN0103,Pikine,Dakar,Coastal water & intertidal,0.46,0.91,0.46,0.91,0.46,2015-2020
+SN0104,Rufisque,Dakar,Artificial surfaces,5620.02,1245.09,576.51,6288.6,668.58,2015-2020
+SN0104,Rufisque,Dakar,Herbaceous crops,10185.85,1281.23,4408.24,7058.84,-3127.01,2015-2020
+SN0104,Rufisque,Dakar,Grassland,8854.25,3253.57,1653.43,10454.39,1600.14,2015-2020
+SN0104,Rufisque,Dakar,Tree cover,2440.54,517.75,1179.03,1779.26,-661.28,2015-2020
+SN0104,Rufisque,Dakar,Shrub cover,7223.08,3925.53,2589.01,8559.61,1336.52,2015-2020
+SN0104,Rufisque,Dakar,Wet shrub/herb,380.33,41.06,108.22,313.17,-67.16,2015-2020
+SN0104,Rufisque,Dakar,Sparse natural veg,264.17,163.34,112.6,314.9,50.73,2015-2020
+SN0104,Rufisque,Dakar,Barren land,758.37,287.43,110.14,935.67,177.3,2015-2020
+SN0104,Rufisque,Dakar,Inland water,50.55,53.11,24.09,79.57,29.02,2015-2020
+SN0104,Rufisque,Dakar,Coastal water & intertidal,16.88,7.03,13.87,10.04,-6.84,2015-2020
+SN0105,Keur Massar,Dakar,Artificial surfaces,3051.27,179.94,122.82,3108.4,57.12,2015-2020
+SN0105,Keur Massar,Dakar,Herbaceous crops,70.17,7.3,43.53,33.94,-36.23,2015-2020
+SN0105,Keur Massar,Dakar,Grassland,863.67,201.48,180.95,884.2,20.53,2015-2020
+SN0105,Keur Massar,Dakar,Tree cover,114.52,16.06,51.01,79.57,-34.95,2015-2020
+SN0105,Keur Massar,Dakar,Shrub cover,341.45,97.36,112.6,326.21,-15.24,2015-2020
+SN0105,Keur Massar,Dakar,Wet shrub/herb,35.77,4.84,14.14,26.46,-9.31,2015-2020
+SN0105,Keur Massar,Dakar,Sparse natural veg,25.46,12.41,12.96,24.91,-0.55,2015-2020
+SN0105,Keur Massar,Dakar,Barren land,68.98,26.55,13.14,82.4,13.41,2015-2020
+SN0105,Keur Massar,Dakar,Inland water,10.13,7.94,2.74,15.33,5.2,2015-2020
+SN0201,Bambey,Diourbel,Artificial surfaces,3026.82,468.47,280.41,3214.88,188.06,2015-2020
+SN0201,Bambey,Diourbel,Herbaceous crops,119605.92,3036.22,4817.31,117824.83,-1781.09,2015-2020
+SN0201,Bambey,Diourbel,Grassland,10115.95,4139.23,2960.21,11294.98,1179.03,2015-2020
+SN0201,Bambey,Diourbel,Tree cover,86.23,9.22,26.74,68.71,-17.52,2015-2020
+SN0201,Bambey,Diourbel,Shrub cover,448.85,498.31,89.15,858.01,409.16,2015-2020
+SN0201,Bambey,Diourbel,Sparse natural veg,1.55,13.05,0.27,14.33,12.77,2015-2020
+SN0201,Bambey,Diourbel,Barren land,0.0,9.58,0.0,9.58,9.58,2015-2020
+SN0201,Bambey,Diourbel,Inland water,44.07,0.0,0.0,44.07,0.0,2015-2020
+SN0202,Diourbel,Diourbel,Artificial surfaces,2349.93,343.46,152.84,2540.55,190.62,2015-2020
+SN0202,Diourbel,Diourbel,Herbaceous crops,120206.61,1673.23,4207.95,117671.9,-2534.71,2015-2020
+SN0202,Diourbel,Diourbel,Grassland,5441.9,3672.04,1724.51,7389.43,1947.53,2015-2020
+SN0202,Diourbel,Diourbel,Tree cover,20.17,5.29,9.12,16.33,-3.83,2015-2020
+SN0202,Diourbel,Diourbel,Shrub cover,580.07,500.32,101.38,979.01,398.94,2015-2020
+SN0202,Diourbel,Diourbel,Wet shrub/herb,0.18,0.36,0.0,0.55,0.36,2015-2020
+SN0202,Diourbel,Diourbel,Sparse natural veg,0.55,0.55,0.09,1.0,0.46,2015-2020
+SN0202,Diourbel,Diourbel,Barren land,0.82,0.73,0.09,1.46,0.64,2015-2020
+SN0202,Diourbel,Diourbel,Inland water,15.79,0.0,0.0,15.79,0.0,2015-2020
+SN0203,Mbacké,Diourbel,Artificial surfaces,9447.82,808.28,615.2,9640.91,193.08,2015-2020
+SN0203,Mbacké,Diourbel,Herbaceous crops,158528.43,17146.95,24708.21,150967.18,-7561.25,2015-2020
+SN0203,Mbacké,Diourbel,Grassland,54580.47,25243.47,17879.5,61944.44,7363.97,2015-2020
+SN0203,Mbacké,Diourbel,Tree cover,3.28,0.09,1.64,1.73,-1.55,2015-2020
+SN0203,Mbacké,Diourbel,Shrub cover,1417.0,845.79,845.24,1417.55,0.55,2015-2020
+SN0203,Mbacké,Diourbel,Sparse natural veg,11.95,8.21,5.93,14.23,2.28,2015-2020
+SN0203,Mbacké,Diourbel,Barren land,5.02,4.47,1.55,7.94,2.92,2015-2020
+SN0203,Mbacké,Diourbel,Inland water,27.56,0.0,0.0,27.56,0.0,2015-2020
+SN0301,Fatick,Fatick,Artificial surfaces,3181.94,544.66,324.03,3402.58,220.64,2015-2020
+SN0301,Fatick,Fatick,Herbaceous crops,157603.63,2869.96,8812.46,151661.13,-5942.5,2015-2020
+SN0301,Fatick,Fatick,Grassland,58751.36,9221.34,5545.29,62427.42,3676.05,2015-2020
+SN0301,Fatick,Fatick,Tree cover,1002.28,156.22,513.37,645.13,-357.15,2015-2020
+SN0301,Fatick,Fatick,Mangroves,4881.45,321.56,107.95,5095.07,213.61,2015-2020
+SN0301,Fatick,Fatick,Shrub cover,6293.26,3366.17,1635.82,8023.61,1730.35,2015-2020
+SN0301,Fatick,Fatick,Wet shrub/herb,6337.06,1224.47,3559.17,4002.36,-2334.7,2015-2020
+SN0301,Fatick,Fatick,Sparse natural veg,443.38,309.88,97.73,655.53,212.15,2015-2020
+SN0301,Fatick,Fatick,Barren land,11800.22,766.58,1397.48,11169.33,-630.9,2015-2020
+SN0301,Fatick,Fatick,Inland water,11808.25,3924.16,792.5,14939.92,3131.66,2015-2020
+SN0301,Fatick,Fatick,Coastal water & intertidal,193.72,139.25,58.49,274.48,80.76,2015-2020
+SN0302,Foundiougne,Fatick,Artificial surfaces,3017.24,616.11,308.24,3325.11,307.87,2015-2020
+SN0302,Foundiougne,Fatick,Herbaceous crops,97607.81,6992.59,5958.19,98642.21,1034.4,2015-2020
+SN0302,Foundiougne,Fatick,Grassland,30389.82,3933.29,2841.67,31481.43,1091.61,2015-2020
+SN0302,Foundiougne,Fatick,Tree cover,47378.82,2111.32,8272.9,41217.24,-6161.58,2015-2020
+SN0302,Foundiougne,Fatick,Mangroves,64069.81,1279.31,697.78,64651.34,581.53,2015-2020
+SN0302,Foundiougne,Fatick,Shrub cover,18337.94,9412.42,5441.27,22309.09,3971.15,2015-2020
+SN0302,Foundiougne,Fatick,Wet shrub/herb,4868.95,1213.98,2083.03,3999.9,-869.05,2015-2020
+SN0302,Foundiougne,Fatick,Sparse natural veg,85.68,20.26,25.09,80.85,-4.84,2015-2020
+SN0302,Foundiougne,Fatick,Barren land,1818.32,188.98,274.11,1733.18,-85.14,2015-2020
+SN0302,Foundiougne,Fatick,Inland water,24498.52,1418.01,1745.87,24170.66,-327.86,2015-2020
+SN0302,Foundiougne,Fatick,Coastal water & intertidal,1372.57,766.03,304.13,1834.47,461.9,2015-2020
+SN0303,Gossas,Fatick,Artificial surfaces,878.91,99.92,122.09,856.74,-22.17,2015-2020
+SN0303,Gossas,Fatick,Herbaceous crops,108912.82,9757.98,18862.89,99807.91,-9104.91,2015-2020
+SN0303,Gossas,Fatick,Grassland,33823.61,18745.36,9672.57,42896.4,9072.79,2015-2020
+SN0303,Gossas,Fatick,Tree cover,57.76,2.28,33.76,26.28,-31.48,2015-2020
+SN0303,Gossas,Fatick,Shrub cover,1538.37,910.85,825.53,1623.68,85.32,2015-2020
+SN0303,Gossas,Fatick,Sparse natural veg,1.46,0.73,0.27,1.92,0.46,2015-2020
+SN0303,Gossas,Fatick,Barren land,1.0,0.27,0.27,1.0,0.0,2015-2020
+SN0401,Birkelane,Kaffrine,Artificial surfaces,928.09,94.35,203.21,819.23,-108.86,2015-2020
+SN0401,Birkelane,Kaffrine,Herbaceous crops,85196.04,6563.35,13007.45,78751.95,-6444.09,2015-2020
+SN0401,Birkelane,Kaffrine,Grassland,17696.91,11757.43,5030.83,24423.51,6726.6,2015-2020
+SN0401,Birkelane,Kaffrine,Tree cover,430.24,218.45,225.29,423.4,-6.84,2015-2020
+SN0401,Birkelane,Kaffrine,Shrub cover,10644.1,3502.23,3797.69,10348.63,-295.46,2015-2020
+SN0401,Birkelane,Kaffrine,Wet shrub/herb,15.6,105.76,10.68,110.68,95.08,2015-2020
+SN0401,Birkelane,Kaffrine,Sparse natural veg,0.55,0.64,0.27,0.91,0.36,2015-2020
+SN0401,Birkelane,Kaffrine,Barren land,14.33,21.9,4.11,32.12,17.79,2015-2020
+SN0401,Birkelane,Kaffrine,Inland water,228.94,76.83,61.41,244.36,15.42,2015-2020
+SN0402,Kaffrine,Kaffrine,Artificial surfaces,1812.66,233.87,351.76,1694.77,-117.89,2015-2020
+SN0402,Kaffrine,Kaffrine,Herbaceous crops,117596.71,16072.5,33173.83,100495.38,-17101.33,2015-2020
+SN0402,Kaffrine,Kaffrine,Grassland,78324.17,30485.27,13571.82,95237.62,16913.45,2015-2020
+SN0402,Kaffrine,Kaffrine,Tree cover,1759.37,317.18,1003.56,1073.0,-686.37,2015-2020
+SN0402,Kaffrine,Kaffrine,Shrub cover,67475.22,13586.88,12599.11,68462.99,987.77,2015-2020
+SN0402,Kaffrine,Kaffrine,Wet shrub/herb,0.0,0.09,0.0,0.09,0.09,2015-2020
+SN0402,Kaffrine,Kaffrine,Sparse natural veg,8.76,5.66,1.92,12.5,3.74,2015-2020
+SN0402,Kaffrine,Kaffrine,Barren land,2.19,1.09,0.46,2.83,0.64,2015-2020
+SN0402,Kaffrine,Kaffrine,Inland water,0.18,0.0,0.09,0.09,-0.09,2015-2020
+SN0403,Koungheul,Kaffrine,Artificial surfaces,1048.45,160.96,315.54,893.87,-154.58,2015-2020
+SN0403,Koungheul,Kaffrine,Herbaceous crops,38681.16,12579.76,16274.16,34986.76,-3694.4,2015-2020
+SN0403,Koungheul,Kaffrine,Grassland,106616.0,47368.51,18319.05,135665.46,29049.47,2015-2020
+SN0403,Koungheul,Kaffrine,Tree cover,1744.5,610.82,991.97,1363.35,-381.15,2015-2020
+SN0403,Koungheul,Kaffrine,Shrub cover,306309.2,18623.64,43445.36,281487.48,-24821.72,2015-2020
+SN0403,Koungheul,Kaffrine,Wet shrub/herb,0.55,0.27,0.55,0.27,-0.27,2015-2020
+SN0403,Koungheul,Kaffrine,Sparse natural veg,2.74,2.1,0.36,4.47,1.73,2015-2020
+SN0403,Koungheul,Kaffrine,Barren land,0.46,1.19,0.27,1.37,0.91,2015-2020
+SN0403,Koungheul,Kaffrine,Inland water,55.02,0.0,0.0,55.02,0.0,2015-2020
+SN0404,Malem-Hodar,Kaffrine,Artificial surfaces,629.44,110.96,128.93,611.46,-17.98,2015-2020
+SN0404,Malem-Hodar,Kaffrine,Herbaceous crops,80951.87,17374.53,34499.77,63826.63,-17125.24,2015-2020
+SN0404,Malem-Hodar,Kaffrine,Grassland,66634.63,32821.88,16808.33,82648.18,16013.55,2015-2020
+SN0404,Malem-Hodar,Kaffrine,Tree cover,62.51,39.42,41.34,60.59,-1.92,2015-2020
+SN0404,Malem-Hodar,Kaffrine,Shrub cover,120828.29,19879.13,18747.1,121960.33,1132.03,2015-2020
+SN0404,Malem-Hodar,Kaffrine,Sparse natural veg,0.36,0.0,0.09,0.27,-0.09,2015-2020
+SN0404,Malem-Hodar,Kaffrine,Barren land,0.55,0.0,0.36,0.18,-0.36,2015-2020
+SN0501,Guinguinéo,Kaolack,Artificial surfaces,1155.76,135.87,185.78,1105.85,-49.91,2015-2020
+SN0501,Guinguinéo,Kaolack,Herbaceous crops,81084.36,7823.05,11708.52,77198.89,-3885.47,2015-2020
+SN0501,Guinguinéo,Kaolack,Grassland,23767.07,10982.72,7844.85,26904.93,3137.87,2015-2020
+SN0501,Guinguinéo,Kaolack,Tree cover,73.36,9.95,46.17,37.14,-36.23,2015-2020
+SN0501,Guinguinéo,Kaolack,Shrub cover,1472.58,1268.91,479.15,2262.34,789.76,2015-2020
+SN0501,Guinguinéo,Kaolack,Wet shrub/herb,186.42,75.01,37.69,223.74,37.32,2015-2020
+SN0501,Guinguinéo,Kaolack,Sparse natural veg,9.95,2.46,3.65,8.76,-1.19,2015-2020
+SN0501,Guinguinéo,Kaolack,Barren land,252.21,79.84,76.92,255.13,2.92,2015-2020
+SN0501,Guinguinéo,Kaolack,Inland water,7.66,10.68,5.75,12.59,4.93,2015-2020
+SN0502,Kaolack,Kaolack,Artificial surfaces,4334.87,430.88,453.14,4312.61,-22.26,2015-2020
+SN0502,Kaolack,Kaolack,Herbaceous crops,136014.4,4344.18,9622.2,130736.38,-5278.02,2015-2020
+SN0502,Kaolack,Kaolack,Grassland,25503.81,7729.06,3924.53,29308.34,3804.53,2015-2020
+SN0502,Kaolack,Kaolack,Tree cover,4563.36,777.08,823.98,4516.46,-46.9,2015-2020
+SN0502,Kaolack,Kaolack,Mangroves,0.0,0.09,0.0,0.09,0.09,2015-2020
+SN0502,Kaolack,Kaolack,Shrub cover,9658.06,4445.92,3037.13,11066.85,1408.79,2015-2020
+SN0502,Kaolack,Kaolack,Wet shrub/herb,3535.99,792.22,1417.64,2910.57,-625.42,2015-2020
+SN0502,Kaolack,Kaolack,Sparse natural veg,129.3,94.44,44.89,178.85,49.55,2015-2020
+SN0502,Kaolack,Kaolack,Barren land,4848.7,769.59,1144.72,4473.57,-375.12,2015-2020
+SN0502,Kaolack,Kaolack,Inland water,1830.18,1328.13,242.36,2915.95,1085.77,2015-2020
+SN0502,Kaolack,Kaolack,Coastal water & intertidal,1.73,0.55,1.55,0.73,-1.0,2015-2020
+SN0503,Nioro du Rip,Kaolack,Artificial surfaces,2924.25,430.06,440.55,2913.76,-10.49,2015-2020
+SN0503,Nioro du Rip,Kaolack,Herbaceous crops,184040.82,6398.47,8086.76,182352.53,-1688.29,2015-2020
+SN0503,Nioro du Rip,Kaolack,Grassland,11192.14,3891.77,3498.21,11585.7,393.56,2015-2020
+SN0503,Nioro du Rip,Kaolack,Tree cover,12659.42,1365.36,3442.46,10582.32,-2077.1,2015-2020
+SN0503,Nioro du Rip,Kaolack,Mangroves,1857.28,55.39,14.14,1898.53,41.24,2015-2020
+SN0503,Nioro du Rip,Kaolack,Shrub cover,17611.96,7034.38,4606.79,20039.55,2427.59,2015-2020
+SN0503,Nioro du Rip,Kaolack,Wet shrub/herb,1422.11,820.6,282.05,1960.67,538.55,2015-2020
+SN0503,Nioro du Rip,Kaolack,Sparse natural veg,1.64,4.01,1.19,4.47,2.83,2015-2020
+SN0503,Nioro du Rip,Kaolack,Barren land,32.12,412.9,7.48,437.54,405.42,2015-2020
+SN0503,Nioro du Rip,Kaolack,Inland water,345.74,230.59,210.24,366.09,20.35,2015-2020
+SN0503,Nioro du Rip,Kaolack,Coastal water & intertidal,449.95,50.37,104.02,396.29,-53.65,2015-2020
+SN0601,Kédougou,Kédougou,Artificial surfaces,901.08,263.44,156.4,1008.12,107.04,2015-2020
+SN0601,Kédougou,Kédougou,Herbaceous crops,56.21,5.29,20.35,41.15,-15.06,2015-2020
+SN0601,Kédougou,Kédougou,Grassland,194.36,284.97,55.48,423.85,229.49,2015-2020
+SN0601,Kédougou,Kédougou,Tree cover,444578.64,10756.52,15630.94,439704.21,-4874.43,2015-2020
+SN0601,Kédougou,Kédougou,Shrub cover,255036.24,15493.8,11014.66,259515.38,4479.14,2015-2020
+SN0601,Kédougou,Kédougou,Wet shrub/herb,1366.0,113.42,149.37,1330.04,-35.95,2015-2020
+SN0601,Kédougou,Kédougou,Sparse natural veg,11.04,1.37,10.86,1.55,-9.49,2015-2020
+SN0601,Kédougou,Kédougou,Barren land,0.73,4.56,0.27,5.02,4.29,2015-2020
+SN0601,Kédougou,Kédougou,Inland water,64.06,129.48,14.51,179.03,114.97,2015-2020
+SN0602,Salémata,Kédougou,Artificial surfaces,63.69,18.07,21.72,60.04,-3.65,2015-2020
+SN0602,Salémata,Kédougou,Herbaceous crops,24.27,2.55,13.41,13.41,-10.86,2015-2020
+SN0602,Salémata,Kédougou,Grassland,75.65,49.09,27.01,97.73,22.08,2015-2020
+SN0602,Salémata,Kédougou,Tree cover,134876.62,2420.83,4028.0,133269.45,-1607.17,2015-2020
+SN0602,Salémata,Kédougou,Shrub cover,62662.2,4040.69,2438.54,64264.35,1602.15,2015-2020
+SN0602,Salémata,Kédougou,Wet shrub/herb,884.11,26.64,206.68,704.08,-180.03,2015-2020
+SN0602,Salémata,Kédougou,Sparse natural veg,0.18,0.09,0.18,0.09,-0.09,2015-2020
+SN0602,Salémata,Kédougou,Barren land,2.01,0.46,0.64,1.82,-0.18,2015-2020
+SN0602,Salémata,Kédougou,Inland water,127.84,196.37,18.61,305.59,177.75,2015-2020
+SN0603,Saraya,Kédougou,Artificial surfaces,660.64,174.19,108.59,726.25,65.61,2015-2020
+SN0603,Saraya,Kédougou,Herbaceous crops,74.09,20.62,39.78,54.93,-19.16,2015-2020
+SN0603,Saraya,Kédougou,Grassland,926.27,1529.97,402.96,2053.28,1127.02,2015-2020
+SN0603,Saraya,Kédougou,Tree cover,392955.73,11464.06,15994.21,388425.59,-4530.15,2015-2020
+SN0603,Saraya,Kédougou,Shrub cover,393063.04,15931.15,12474.73,396519.46,3456.42,2015-2020
+SN0603,Saraya,Kédougou,Wet shrub/herb,1403.41,98.73,841.59,660.55,-742.86,2015-2020
+SN0603,Saraya,Kédougou,Sparse natural veg,13.69,7.57,13.14,8.12,-5.57,2015-2020
+SN0603,Saraya,Kédougou,Barren land,119.08,173.65,66.89,225.84,106.76,2015-2020
+SN0603,Saraya,Kédougou,Inland water,219.27,631.35,89.42,761.2,541.93,2015-2020
+SN0701,Kolda,Kolda,Artificial surfaces,3113.96,381.15,365.0,3130.11,16.15,2015-2020
+SN0701,Kolda,Kolda,Herbaceous crops,6594.47,2091.97,2928.73,5757.72,-836.75,2015-2020
+SN0701,Kolda,Kolda,Grassland,8356.03,5256.3,3881.55,9730.79,1374.76,2015-2020
+SN0701,Kolda,Kolda,Tree cover,261427.86,22844.63,15237.84,269034.65,7606.79,2015-2020
+SN0701,Kolda,Kolda,Mangroves,2.28,0.27,0.64,1.92,-0.36,2015-2020
+SN0701,Kolda,Kolda,Shrub cover,78543.35,16652.48,24890.43,70305.4,-8237.95,2015-2020
+SN0701,Kolda,Kolda,Wet shrub/herb,521.12,235.42,80.48,676.06,154.94,2015-2020
+SN0701,Kolda,Kolda,Sparse natural veg,0.27,0.0,0.27,0.0,-0.27,2015-2020
+SN0701,Kolda,Kolda,Barren land,0.55,0.09,0.36,0.27,-0.27,2015-2020
+SN0701,Kolda,Kolda,Inland water,316.0,8.58,85.59,238.98,-77.01,2015-2020
+SN0702,Médina-Yorofoula,Kolda,Artificial surfaces,1022.81,130.49,218.45,934.85,-87.96,2015-2020
+SN0702,Médina-Yorofoula,Kolda,Herbaceous crops,18724.65,8824.5,5339.52,22209.63,3484.98,2015-2020
+SN0702,Médina-Yorofoula,Kolda,Grassland,24663.59,11342.15,8676.41,27329.33,2665.75,2015-2020
+SN0702,Médina-Yorofoula,Kolda,Tree cover,282956.23,20590.87,29013.97,274533.13,-8423.1,2015-2020
+SN0702,Médina-Yorofoula,Kolda,Mangroves,10.95,5.02,1.0,14.96,4.01,2015-2020
+SN0702,Médina-Yorofoula,Kolda,Shrub cover,140425.01,34393.28,32053.93,142764.36,2339.35,2015-2020
+SN0702,Médina-Yorofoula,Kolda,Wet shrub/herb,141.62,45.72,28.2,159.14,17.52,2015-2020
+SN0702,Médina-Yorofoula,Kolda,Barren land,0.09,0.0,0.0,0.09,0.0,2015-2020
+SN0702,Médina-Yorofoula,Kolda,Inland water,22.9,0.36,0.91,22.36,-0.55,2015-2020
+SN0703,Vélingara,Kolda,Artificial surfaces,3233.68,320.1,450.22,3103.56,-130.12,2015-2020
+SN0703,Vélingara,Kolda,Herbaceous crops,13071.23,5189.69,5108.66,13152.26,81.03,2015-2020
+SN0703,Vélingara,Kolda,Grassland,24561.66,14955.7,10695.2,28822.17,4260.5,2015-2020
+SN0703,Vélingara,Kolda,Tree cover,319661.39,39226.1,24083.61,334803.88,15142.49,2015-2020
+SN0703,Vélingara,Kolda,Shrub cover,183540.04,30630.63,50250.06,163920.61,-19619.44,2015-2020
+SN0703,Vélingara,Kolda,Wet shrub/herb,2876.9,504.42,1158.04,2223.28,-653.62,2015-2020
+SN0703,Vélingara,Kolda,Sparse natural veg,6.93,3.47,6.66,3.74,-3.19,2015-2020
+SN0703,Vélingara,Kolda,Barren land,2.1,10.4,1.55,10.95,8.85,2015-2020
+SN0703,Vélingara,Kolda,Inland water,1385.16,1058.12,144.63,2298.65,913.49,2015-2020
+SN0801,Kébémer,Louga,Artificial surfaces,3439.17,352.49,312.62,3479.05,39.88,2015-2020
+SN0801,Kébémer,Louga,Herbaceous crops,200363.7,17144.76,15097.59,202410.87,2047.17,2015-2020
+SN0801,Kébémer,Louga,Grassland,178193.13,17895.83,18748.1,177340.86,-852.27,2015-2020
+SN0801,Kébémer,Louga,Tree cover,872.07,247.74,368.65,751.16,-120.9,2015-2020
+SN0801,Kébémer,Louga,Shrub cover,2328.31,1726.43,512.09,3542.65,1214.34,2015-2020
+SN0801,Kébémer,Louga,Wet shrub/herb,276.58,73.0,57.58,292.0,15.42,2015-2020
+SN0801,Kébémer,Louga,Sparse natural veg,5221.26,753.26,2870.97,3103.56,-2117.71,2015-2020
+SN0801,Kébémer,Louga,Barren land,3812.2,198.01,475.41,3534.8,-277.4,2015-2020
+SN0801,Kébémer,Louga,Inland water,153.75,60.5,19.71,194.54,40.79,2015-2020
+SN0801,Kébémer,Louga,Coastal water & intertidal,41.24,35.4,24.73,51.92,10.68,2015-2020
+SN0802,Linguère,Louga,Artificial surfaces,1630.98,299.57,298.66,1631.9,0.91,2015-2020
+SN0802,Linguère,Louga,Herbaceous crops,393271.91,102063.22,66686.46,428648.67,35376.76,2015-2020
+SN0802,Linguère,Louga,Grassland,1115838.09,74708.7,117386.75,1073160.04,-42678.04,2015-2020
+SN0802,Linguère,Louga,Tree cover,1026.37,752.8,469.75,1309.42,283.05,2015-2020
+SN0802,Linguère,Louga,Shrub cover,84849.29,25011.52,17771.92,92088.89,7239.6,2015-2020
+SN0802,Linguère,Louga,Wet shrub/herb,154.3,12.32,118.9,47.72,-106.58,2015-2020
+SN0802,Linguère,Louga,Sparse natural veg,2484.07,312.07,417.65,2378.49,-105.58,2015-2020
+SN0802,Linguère,Louga,Barren land,131.31,27.28,37.32,121.27,-10.04,2015-2020
+SN0802,Linguère,Louga,Inland water,342.91,0.0,0.09,342.82,-0.09,2015-2020
+SN0803,Louga,Louga,Artificial surfaces,4681.34,632.17,350.12,4963.4,282.05,2015-2020
+SN0803,Louga,Louga,Herbaceous crops,154734.85,27050.2,21556.29,160228.77,5493.92,2015-2020
+SN0803,Louga,Louga,Grassland,384091.9,22492.13,29140.62,377443.41,-6648.49,2015-2020
+SN0803,Louga,Louga,Tree cover,1228.76,218.63,656.26,791.13,-437.63,2015-2020
+SN0803,Louga,Louga,Mangroves,0.09,0.0,0.09,0.0,-0.09,2015-2020
+SN0803,Louga,Louga,Shrub cover,4553.96,3521.02,1044.34,7030.64,2476.68,2015-2020
+SN0803,Louga,Louga,Wet shrub/herb,14326.45,496.21,718.22,14104.44,-222.01,2015-2020
+SN0803,Louga,Louga,Sparse natural veg,2803.81,248.47,1326.12,1726.16,-1077.65,2015-2020
+SN0803,Louga,Louga,Barren land,720.96,17.15,106.76,631.35,-89.61,2015-2020
+SN0803,Louga,Louga,Inland water,364.17,396.93,173.46,587.64,223.47,2015-2020
+SN0803,Louga,Louga,Coastal water & intertidal,9.85,5.11,5.75,9.22,-0.64,2015-2020
+SN0901,Kanel,Matam,Artificial surfaces,2554.33,207.77,234.42,2527.69,-26.64,2015-2020
+SN0901,Kanel,Matam,Herbaceous crops,3213.15,1236.51,1525.32,2924.35,-288.8,2015-2020
+SN0901,Kanel,Matam,Grassland,291718.41,29640.58,19116.29,302242.69,10524.29,2015-2020
+SN0901,Kanel,Matam,Tree cover,1253.76,1124.92,689.57,1689.11,435.35,2015-2020
+SN0901,Kanel,Matam,Shrub cover,554331.68,16662.06,28207.7,542786.04,-11545.64,2015-2020
+SN0901,Kanel,Matam,Wet shrub/herb,8037.02,1822.61,1125.56,8734.08,697.05,2015-2020
+SN0901,Kanel,Matam,Sparse natural veg,3365.63,579.8,408.98,3536.44,170.82,2015-2020
+SN0901,Kanel,Matam,Barren land,909.66,299.21,289.53,919.33,9.67,2015-2020
+SN0901,Kanel,Matam,Inland water,16.15,29.47,5.57,40.06,23.91,2015-2020
+SN0902,Matam,Matam,Artificial surfaces,2896.7,387.17,339.72,2944.15,47.45,2015-2020
+SN0902,Matam,Matam,Herbaceous crops,489.55,296.65,308.51,477.69,-11.86,2015-2020
+SN0902,Matam,Matam,Grassland,495953.53,15663.61,17577.38,494039.76,-1913.76,2015-2020
+SN0902,Matam,Matam,Tree cover,1462.63,1967.78,915.68,2514.73,1052.1,2015-2020
+SN0902,Matam,Matam,Shrub cover,29238.26,7488.8,11002.89,25724.17,-3514.09,2015-2020
+SN0902,Matam,Matam,Wet shrub/herb,15900.95,6583.61,2130.02,20354.54,4453.59,2015-2020
+SN0902,Matam,Matam,Sparse natural veg,26256.25,3452.13,3480.33,26228.05,-28.2,2015-2020
+SN0902,Matam,Matam,Barren land,2343.82,389.91,479.7,2254.03,-89.79,2015-2020
+SN0902,Matam,Matam,Inland water,14.6,13.05,8.49,19.16,4.56,2015-2020
+SN0903,Ranérou,Matam,Artificial surfaces,181.4,138.61,79.75,240.26,58.86,2015-2020
+SN0903,Ranérou,Matam,Herbaceous crops,6011.48,9811.0,3336.79,12485.68,6474.2,2015-2020
+SN0903,Ranérou,Matam,Grassland,715164.61,63917.97,46826.59,732255.99,17091.38,2015-2020
+SN0903,Ranérou,Matam,Tree cover,3064.69,6547.48,1524.59,8087.58,5022.89,2015-2020
+SN0903,Ranérou,Matam,Shrub cover,715867.04,36044.25,64753.9,687157.39,-28709.66,2015-2020
+SN0903,Ranérou,Matam,Wet shrub/herb,0.0,0.18,0.0,0.18,0.18,2015-2020
+SN0903,Ranérou,Matam,Sparse natural veg,2606.34,380.6,321.29,2665.66,59.31,2015-2020
+SN0903,Ranérou,Matam,Barren land,122.91,18.98,16.15,125.74,2.83,2015-2020
+SN0903,Ranérou,Matam,Inland water,7.48,0.0,0.0,7.48,0.0,2015-2020
+SN1001,Dagana,Saint-Louis,Artificial surfaces,2368.37,290.26,227.12,2431.51,63.14,2015-2020
+SN1001,Dagana,Saint-Louis,Herbaceous crops,25835.04,19408.74,9603.13,35640.65,9805.61,2015-2020
+SN1001,Dagana,Saint-Louis,Grassland,373983.8,26260.9,22629.01,377615.69,3631.89,2015-2020
+SN1001,Dagana,Saint-Louis,Tree cover,17673.73,3272.73,7852.52,13093.95,-4579.78,2015-2020
+SN1001,Dagana,Saint-Louis,Mangroves,331.14,2.46,13.5,320.1,-11.04,2015-2020
+SN1001,Dagana,Saint-Louis,Shrub cover,44515.43,13905.34,20934.88,37485.89,-7029.54,2015-2020
+SN1001,Dagana,Saint-Louis,Wet shrub/herb,36903.99,7931.91,6575.76,38260.14,1356.14,2015-2020
+SN1001,Dagana,Saint-Louis,Sparse natural veg,2948.8,478.24,1317.18,2109.86,-838.94,2015-2020
+SN1001,Dagana,Saint-Louis,Barren land,9672.02,1116.98,3710.64,7078.36,-2593.66,2015-2020
+SN1001,Dagana,Saint-Louis,Inland water,13923.31,2297.65,2120.81,14100.15,176.84,2015-2020
+SN1001,Dagana,Saint-Louis,Coastal water & intertidal,27.19,31.12,11.77,46.54,19.34,2015-2020
+SN1002,Podor,Saint-Louis,Artificial surfaces,2149.37,416.64,478.14,2087.87,-61.5,2015-2020
+SN1002,Podor,Saint-Louis,Herbaceous crops,1627.79,1809.74,829.0,2608.53,980.74,2015-2020
+SN1002,Podor,Saint-Louis,Grassland,1214107.09,15165.67,17933.98,1211338.78,-2768.31,2015-2020
+SN1002,Podor,Saint-Louis,Tree cover,1605.43,1097.54,1066.52,1636.46,31.02,2015-2020
+SN1002,Podor,Saint-Louis,Shrub cover,22530.09,8195.25,7487.71,23237.64,707.54,2015-2020
+SN1002,Podor,Saint-Louis,Wet shrub/herb,31987.14,8532.78,5793.4,34726.52,2739.38,2015-2020
+SN1002,Podor,Saint-Louis,Sparse natural veg,16428.83,1866.22,3187.42,15107.63,-1321.19,2015-2020
+SN1002,Podor,Saint-Louis,Barren land,2304.13,387.35,695.04,1996.44,-307.69,2015-2020
+SN1002,Podor,Saint-Louis,Inland water,53.38,15.69,15.69,53.38,0.0,2015-2020
+SN1003,Saint Louis,Saint-Louis,Artificial surfaces,2651.97,305.78,153.57,2804.17,152.2,2015-2020
+SN1003,Saint Louis,Saint-Louis,Herbaceous crops,7385.87,3404.68,2162.14,8628.41,1242.54,2015-2020
+SN1003,Saint Louis,Saint-Louis,Grassland,54881.31,3490.91,5227.83,53144.39,-1736.92,2015-2020
+SN1003,Saint Louis,Saint-Louis,Tree cover,394.2,190.16,207.04,377.31,-16.88,2015-2020
+SN1003,Saint Louis,Saint-Louis,Mangroves,980.47,13.14,13.32,980.29,-0.18,2015-2020
+SN1003,Saint Louis,Saint-Louis,Shrub cover,4081.93,1817.5,1260.42,4639.01,557.07,2015-2020
+SN1003,Saint Louis,Saint-Louis,Wet shrub/herb,4939.67,753.72,857.47,4835.92,-103.75,2015-2020
+SN1003,Saint Louis,Saint-Louis,Sparse natural veg,411.99,88.42,155.49,344.92,-67.07,2015-2020
+SN1003,Saint Louis,Saint-Louis,Barren land,1405.87,358.15,495.48,1268.54,-137.33,2015-2020
+SN1003,Saint Louis,Saint-Louis,Inland water,2895.97,376.49,272.47,2999.99,104.02,2015-2020
+SN1003,Saint Louis,Saint-Louis,Coastal water & intertidal,6.3,9.95,3.65,12.59,6.3,2015-2020
+SN1101,Bounkiling,Sédhiou,Artificial surfaces,1405.14,199.74,315.54,1289.35,-115.79,2015-2020
+SN1101,Bounkiling,Sédhiou,Herbaceous crops,13710.98,5497.48,4165.15,15043.3,1332.33,2015-2020
+SN1101,Bounkiling,Sédhiou,Grassland,5469.64,1697.69,331.14,6836.19,1366.54,2015-2020
+SN1101,Bounkiling,Sédhiou,Tree cover,238043.77,4283.23,15621.0,226706.0,-11337.77,2015-2020
+SN1101,Bounkiling,Sédhiou,Mangroves,117.89,9.31,44.07,83.13,-34.77,2015-2020
+SN1101,Bounkiling,Sédhiou,Shrub cover,23625.36,14766.73,6012.12,32379.96,8754.61,2015-2020
+SN1101,Bounkiling,Sédhiou,Wet shrub/herb,304.68,147.18,228.49,223.38,-81.3,2015-2020
+SN1101,Bounkiling,Sédhiou,Inland water,3673.41,213.43,96.18,3790.66,117.25,2015-2020
+SN1101,Bounkiling,Sédhiou,Coastal water & intertidal,5.29,3.01,4.11,4.2,-1.09,2015-2020
+SN1102,Goudomp,Sédhiou,Artificial surfaces,1691.76,218.18,199.47,1710.46,18.71,2015-2020
+SN1102,Goudomp,Sédhiou,Herbaceous crops,773.15,366.82,296.56,843.41,70.26,2015-2020
+SN1102,Goudomp,Sédhiou,Grassland,4160.68,473.49,336.34,4297.83,137.15,2015-2020
+SN1102,Goudomp,Sédhiou,Tree cover,152372.78,835.93,1748.88,151459.83,-912.95,2015-2020
+SN1102,Goudomp,Sédhiou,Mangroves,160.14,60.41,38.96,181.59,21.44,2015-2020
+SN1102,Goudomp,Sédhiou,Shrub cover,2455.78,1355.87,595.58,3216.07,760.29,2015-2020
+SN1102,Goudomp,Sédhiou,Wet shrub/herb,550.05,128.66,409.89,268.82,-281.23,2015-2020
+SN1102,Goudomp,Sédhiou,Barren land,0.36,2.92,0.0,3.28,2.92,2015-2020
+SN1102,Goudomp,Sédhiou,Inland water,13161.75,281.59,65.43,13377.92,216.17,2015-2020
+SN1102,Goudomp,Sédhiou,Coastal water & intertidal,40.42,6.48,39.24,7.66,-32.76,2015-2020
+SN1103,Sédhiou,Sédhiou,Artificial surfaces,1766.85,190.44,256.14,1701.15,-65.7,2015-2020
+SN1103,Sédhiou,Sédhiou,Herbaceous crops,2462.44,1399.58,1167.07,2694.95,232.5,2015-2020
+SN1103,Sédhiou,Sédhiou,Grassland,10919.21,1055.57,740.39,11234.39,315.17,2015-2020
+SN1103,Sédhiou,Sédhiou,Tree cover,230419.65,2756.54,4448.84,228727.34,-1692.3,2015-2020
+SN1103,Sédhiou,Sédhiou,Mangroves,108.59,46.08,47.63,107.04,-1.55,2015-2020
+SN1103,Sédhiou,Sédhiou,Shrub cover,8955.63,3828.62,2611.27,10172.98,1217.35,2015-2020
+SN1103,Sédhiou,Sédhiou,Wet shrub/herb,995.89,229.4,814.49,410.8,-585.09,2015-2020
+SN1103,Sédhiou,Sédhiou,Barren land,0.82,5.47,0.27,6.02,5.2,2015-2020
+SN1103,Sédhiou,Sédhiou,Inland water,17837.89,769.68,107.95,18499.63,661.74,2015-2020
+SN1103,Sédhiou,Sédhiou,Coastal water & intertidal,106.03,10.4,97.73,18.71,-87.33,2015-2020
+SN1201,Bakel,Tambacounda,Artificial surfaces,1345.65,183.59,182.5,1346.74,1.09,2015-2020
+SN1201,Bakel,Tambacounda,Herbaceous crops,2378.95,712.29,1110.32,1980.92,-398.03,2015-2020
+SN1201,Bakel,Tambacounda,Grassland,129287.8,4697.04,20906.14,113078.7,-16209.1,2015-2020
+SN1201,Bakel,Tambacounda,Tree cover,13808.34,2142.07,1632.9,14317.51,509.17,2015-2020
+SN1201,Bakel,Tambacounda,Shrub cover,519673.69,21337.65,5754.07,535257.28,15583.59,2015-2020
+SN1201,Bakel,Tambacounda,Wet shrub/herb,2574.59,484.17,389.72,2669.03,94.44,2015-2020
+SN1201,Bakel,Tambacounda,Sparse natural veg,356.97,33.85,89.15,301.67,-55.3,2015-2020
+SN1201,Bakel,Tambacounda,Barren land,74.64,300.3,40.79,334.15,259.51,2015-2020
+SN1201,Bakel,Tambacounda,Inland water,571.86,518.11,303.49,786.47,214.62,2015-2020
+SN1202,Goudiry,Tambacounda,Artificial surfaces,1007.48,178.12,164.61,1020.98,13.5,2015-2020
+SN1202,Goudiry,Tambacounda,Herbaceous crops,5321.09,1143.44,1989.41,4475.12,-845.97,2015-2020
+SN1202,Goudiry,Tambacounda,Grassland,32546.03,6500.3,6470.83,32575.51,29.47,2015-2020
+SN1202,Goudiry,Tambacounda,Tree cover,84332.91,12785.16,17515.14,79602.93,-4729.98,2015-2020
+SN1202,Goudiry,Tambacounda,Shrub cover,1443898.03,24075.76,18545.53,1449428.26,5530.23,2015-2020
+SN1202,Goudiry,Tambacounda,Wet shrub/herb,1.64,0.27,0.64,1.28,-0.36,2015-2020
+SN1202,Goudiry,Tambacounda,Sparse natural veg,125.83,2.55,5.93,122.46,-3.38,2015-2020
+SN1202,Goudiry,Tambacounda,Barren land,7.39,7.39,0.82,13.96,6.57,2015-2020
+SN1202,Goudiry,Tambacounda,Inland water,0.09,0.0,0.09,0.0,-0.09,2015-2020
+SN1203,Koumpentoum,Tambacounda,Artificial surfaces,894.6,188.43,258.6,824.43,-70.17,2015-2020
+SN1203,Koumpentoum,Tambacounda,Herbaceous crops,15083.82,7486.61,7567.37,15003.06,-80.76,2015-2020
+SN1203,Koumpentoum,Tambacounda,Grassland,71499.84,31767.41,19232.36,84034.89,12535.05,2015-2020
+SN1203,Koumpentoum,Tambacounda,Tree cover,1839.3,1057.03,1115.7,1780.63,-58.67,2015-2020
+SN1203,Koumpentoum,Tambacounda,Shrub cover,598217.95,18713.42,31039.7,585891.68,-12326.27,2015-2020
+SN1203,Koumpentoum,Tambacounda,Wet shrub/herb,2.01,0.46,0.0,2.46,0.46,2015-2020
+SN1203,Koumpentoum,Tambacounda,Sparse natural veg,0.55,0.46,0.18,0.82,0.27,2015-2020
+SN1203,Koumpentoum,Tambacounda,Barren land,0.09,0.09,0.0,0.18,0.09,2015-2020
+SN1204,Tambacounda,Tambacounda,Artificial surfaces,3340.17,291.63,507.34,3124.46,-215.71,2015-2020
+SN1204,Tambacounda,Tambacounda,Herbaceous crops,11557.59,4618.29,3276.29,12899.59,1342.0,2015-2020
+SN1204,Tambacounda,Tambacounda,Grassland,27223.76,17165.39,7475.84,36913.3,9689.54,2015-2020
+SN1204,Tambacounda,Tambacounda,Tree cover,358312.8,25185.71,21673.36,361825.15,3512.35,2015-2020
+SN1204,Tambacounda,Tambacounda,Shrub cover,933070.74,28333.62,42642.73,918761.63,-14309.11,2015-2020
+SN1204,Tambacounda,Tambacounda,Wet shrub/herb,2874.71,70.17,320.56,2624.32,-250.39,2015-2020
+SN1204,Tambacounda,Tambacounda,Sparse natural veg,4.2,1.82,2.46,3.56,-0.64,2015-2020
+SN1204,Tambacounda,Tambacounda,Barren land,12.23,8.49,7.12,13.6,1.37,2015-2020
+SN1204,Tambacounda,Tambacounda,Inland water,80.03,234.24,3.65,310.61,230.59,2015-2020
+SN1301,Mbour,Thiès,Artificial surfaces,7850.06,1072.45,739.94,8182.57,332.51,2015-2020
+SN1301,Mbour,Thiès,Herbaceous crops,132043.7,4584.07,12961.0,123666.77,-8376.93,2015-2020
+SN1301,Mbour,Thiès,Grassland,17044.3,6546.11,3482.52,20107.89,3063.59,2015-2020
+SN1301,Mbour,Thiès,Tree cover,10330.29,1087.41,5669.94,5747.77,-4582.52,2015-2020
+SN1301,Mbour,Thiès,Mangroves,1077.38,40.61,19.71,1098.27,20.9,2015-2020
+SN1301,Mbour,Thiès,Shrub cover,19082.25,13779.05,4318.08,28543.22,9460.96,2015-2020
+SN1301,Mbour,Thiès,Wet shrub/herb,483.44,121.09,243.82,360.71,-122.73,2015-2020
+SN1301,Mbour,Thiès,Sparse natural veg,79.11,44.89,35.77,88.24,9.12,2015-2020
+SN1301,Mbour,Thiès,Barren land,569.76,235.33,82.31,722.78,153.02,2015-2020
+SN1301,Mbour,Thiès,Inland water,286.25,114.61,62.78,338.08,51.83,2015-2020
+SN1301,Mbour,Thiès,Coastal water & intertidal,231.22,51.92,61.68,221.46,-9.76,2015-2020
+SN1302,Thiès,Thiès,Artificial surfaces,8420.09,925.9,902.54,8443.45,23.36,2015-2020
+SN1302,Thiès,Thiès,Herbaceous crops,90594.6,6753.97,13057.72,84290.85,-6303.75,2015-2020
+SN1302,Thiès,Thiès,Grassland,28572.23,9923.05,7042.5,31452.78,2880.55,2015-2020
+SN1302,Thiès,Thiès,Tree cover,5965.67,933.57,3217.16,3682.08,-2283.6,2015-2020
+SN1302,Thiès,Thiès,Shrub cover,26240.55,11096.78,5501.58,31835.75,5595.2,2015-2020
+SN1302,Thiès,Thiès,Wet shrub/herb,21.26,13.41,12.77,21.9,0.64,2015-2020
+SN1302,Thiès,Thiès,Sparse natural veg,200.93,78.47,61.32,218.08,17.15,2015-2020
+SN1302,Thiès,Thiès,Barren land,274.29,140.16,69.44,345.01,70.72,2015-2020
+SN1302,Thiès,Thiès,Inland water,21.99,16.33,8.49,29.84,7.85,2015-2020
+SN1302,Thiès,Thiès,Coastal water & intertidal,10.68,1.46,9.58,2.55,-8.12,2015-2020
+SN1303,Tivaouane,Thiès,Artificial surfaces,6451.03,804.36,498.77,6756.62,305.59,2015-2020
+SN1303,Tivaouane,Thiès,Herbaceous crops,143976.33,24529.72,16862.17,151643.88,7667.56,2015-2020
+SN1303,Tivaouane,Thiès,Grassland,128672.14,15235.02,27845.89,116061.27,-12610.88,2015-2020
+SN1303,Tivaouane,Thiès,Tree cover,3521.75,1488.73,1178.75,3831.73,309.97,2015-2020
+SN1303,Tivaouane,Thiès,Shrub cover,20007.15,8708.16,4066.51,24648.8,4641.65,2015-2020
+SN1303,Tivaouane,Thiès,Wet shrub/herb,513.28,156.13,111.23,558.17,44.89,2015-2020
+SN1303,Tivaouane,Thiès,Sparse natural veg,2154.84,425.95,680.26,1900.53,-254.31,2015-2020
+SN1303,Tivaouane,Thiès,Barren land,2702.16,500.96,606.26,2596.85,-105.3,2015-2020
+SN1303,Tivaouane,Thiès,Inland water,376.4,52.01,74.09,354.32,-22.08,2015-2020
+SN1303,Tivaouane,Thiès,Coastal water & intertidal,63.05,57.85,34.95,85.96,22.9,2015-2020
+SN1401,Bignona,Ziguinchor,Artificial surfaces,3228.21,423.49,684.82,2966.87,-261.34,2015-2020
+SN1401,Bignona,Ziguinchor,Herbaceous crops,2941.32,1188.15,1272.38,2857.1,-84.22,2015-2020
+SN1401,Bignona,Ziguinchor,Grassland,56618.15,4101.28,6249.09,54470.33,-2147.82,2015-2020
+SN1401,Bignona,Ziguinchor,Tree cover,337403.74,3067.15,5078.73,335392.16,-2011.58,2015-2020
+SN1401,Bignona,Ziguinchor,Mangroves,65998.35,2315.44,938.68,67375.12,1376.76,2015-2020
+SN1401,Bignona,Ziguinchor,Shrub cover,10769.84,4908.55,2566.38,13112.02,2342.18,2015-2020
+SN1401,Bignona,Ziguinchor,Wet shrub/herb,6047.52,3197.18,2664.93,6579.78,532.26,2015-2020
+SN1401,Bignona,Ziguinchor,Sparse natural veg,39.88,11.5,9.31,42.07,2.19,2015-2020
+SN1401,Bignona,Ziguinchor,Barren land,1115.34,161.24,214.34,1062.23,-53.11,2015-2020
+SN1401,Bignona,Ziguinchor,Inland water,46867.65,4990.59,4115.51,47742.73,875.08,2015-2020
+SN1401,Bignona,Ziguinchor,Coastal water & intertidal,1576.33,286.61,857.01,1005.93,-570.4,2015-2020
+SN1402,Oussouye,Ziguinchor,Artificial surfaces,719.32,127.29,164.07,682.54,-36.77,2015-2020
+SN1402,Oussouye,Ziguinchor,Herbaceous crops,506.61,165.98,138.88,533.72,27.1,2015-2020
+SN1402,Oussouye,Ziguinchor,Grassland,17651.56,1025.18,1843.5,16833.24,-818.32,2015-2020
+SN1402,Oussouye,Ziguinchor,Tree cover,28817.42,642.85,1221.28,28238.99,-578.43,2015-2020
+SN1402,Oussouye,Ziguinchor,Mangroves,20700.37,485.08,509.81,20675.64,-24.73,2015-2020
+SN1402,Oussouye,Ziguinchor,Shrub cover,2308.05,1070.9,365.18,3013.77,705.72,2015-2020
+SN1402,Oussouye,Ziguinchor,Wet shrub/herb,2065.42,703.07,783.74,1984.76,-80.66,2015-2020
+SN1402,Oussouye,Ziguinchor,Sparse natural veg,5.29,2.37,1.19,6.48,1.19,2015-2020
+SN1402,Oussouye,Ziguinchor,Barren land,187.43,17.15,29.56,175.02,-12.41,2015-2020
+SN1402,Oussouye,Ziguinchor,Inland water,13484.95,2158.86,831.83,14811.98,1327.03,2015-2020
+SN1402,Oussouye,Ziguinchor,Coastal water & intertidal,1331.78,259.24,768.95,822.06,-509.72,2015-2020
+SN1403,Ziguinchor,Ziguinchor,Artificial surfaces,2388.62,157.22,212.25,2333.6,-55.02,2015-2020
+SN1403,Ziguinchor,Ziguinchor,Herbaceous crops,68.8,68.44,25.28,111.96,43.16,2015-2020
+SN1403,Ziguinchor,Ziguinchor,Grassland,11967.94,953.1,1324.75,11596.28,-371.66,2015-2020
+SN1403,Ziguinchor,Ziguinchor,Tree cover,74595.56,596.59,1198.19,73993.95,-601.6,2015-2020
+SN1403,Ziguinchor,Ziguinchor,Mangroves,9505.77,511.91,505.06,9512.61,6.84,2015-2020
+SN1403,Ziguinchor,Ziguinchor,Shrub cover,2516.37,1221.55,505.43,3232.49,716.12,2015-2020
+SN1403,Ziguinchor,Ziguinchor,Wet shrub/herb,1540.19,400.58,656.63,1284.15,-256.04,2015-2020
+SN1403,Ziguinchor,Ziguinchor,Sparse natural veg,9.95,0.73,1.28,9.4,-0.55,2015-2020
+SN1403,Ziguinchor,Ziguinchor,Barren land,167.72,13.5,20.26,160.96,-6.75,2015-2020
+SN1403,Ziguinchor,Ziguinchor,Inland water,9039.67,1059.13,459.26,9639.54,599.87,2015-2020
+SN1403,Ziguinchor,Ziguinchor,Coastal water & intertidal,743.22,122.0,196.37,668.85,-74.37,2015-2020
+SN0101,Dakar,Dakar,Artificial surfaces,6641.92,187.24,237.16,6592.01,-49.91,2020-2022 (partial)
+SN0101,Dakar,Dakar,Herbaceous crops,1.82,2.01,0.46,3.38,1.55,2020-2022 (partial)
+SN0101,Dakar,Dakar,Grassland,940.14,226.21,214.98,951.36,11.22,2020-2022 (partial)
+SN0101,Dakar,Dakar,Tree cover,75.83,4.01,4.01,75.83,0.0,2020-2022 (partial)
+SN0101,Dakar,Dakar,Mangroves,0.0,0.55,0.0,0.55,0.55,2020-2022 (partial)
+SN0101,Dakar,Dakar,Shrub cover,96.63,41.52,11.77,126.38,29.75,2020-2022 (partial)
+SN0101,Dakar,Dakar,Wet shrub/herb,25.28,3.01,13.32,14.96,-10.31,2020-2022 (partial)
+SN0101,Dakar,Dakar,Sparse natural veg,1.92,3.28,0.55,4.65,2.74,2020-2022 (partial)
+SN0101,Dakar,Dakar,Barren land,51.37,16.79,11.5,56.67,5.29,2020-2022 (partial)
+SN0101,Dakar,Dakar,Inland water,13.5,10.95,1.92,22.54,9.03,2020-2022 (partial)
+SN0101,Dakar,Dakar,Coastal water & intertidal,6.11,3.74,3.65,6.2,0.09,2020-2022 (partial)
+SN0102,Guédiawaye,Dakar,Artificial surfaces,1178.66,17.34,29.47,1166.53,-12.14,2020-2022 (partial)
+SN0102,Guédiawaye,Dakar,Herbaceous crops,0.09,0.0,0.0,0.09,0.0,2020-2022 (partial)
+SN0102,Guédiawaye,Dakar,Grassland,122.0,24.91,22.36,124.55,2.55,2020-2022 (partial)
+SN0102,Guédiawaye,Dakar,Tree cover,22.45,3.83,0.91,25.37,2.92,2020-2022 (partial)
+SN0102,Guédiawaye,Dakar,Shrub cover,8.39,5.02,1.19,12.23,3.83,2020-2022 (partial)
+SN0102,Guédiawaye,Dakar,Wet shrub/herb,2.55,0.73,1.0,2.28,-0.27,2020-2022 (partial)
+SN0102,Guédiawaye,Dakar,Sparse natural veg,10.04,5.2,2.92,12.32,2.28,2020-2022 (partial)
+SN0102,Guédiawaye,Dakar,Barren land,60.86,6.75,6.2,61.41,0.55,2020-2022 (partial)
+SN0102,Guédiawaye,Dakar,Inland water,1.37,0.55,0.27,1.64,0.27,2020-2022 (partial)
+SN0103,Pikine,Dakar,Artificial surfaces,3216.25,64.7,88.51,3192.44,-23.82,2020-2022 (partial)
+SN0103,Pikine,Dakar,Herbaceous crops,14.51,3.38,3.47,14.42,-0.09,2020-2022 (partial)
+SN0103,Pikine,Dakar,Grassland,577.15,105.21,107.58,574.78,-2.37,2020-2022 (partial)
+SN0103,Pikine,Dakar,Tree cover,143.72,28.65,14.51,157.86,14.14,2020-2022 (partial)
+SN0103,Pikine,Dakar,Shrub cover,487.36,30.02,39.51,477.87,-9.49,2020-2022 (partial)
+SN0103,Pikine,Dakar,Wet shrub/herb,41.7,7.39,20.99,28.1,-13.6,2020-2022 (partial)
+SN0103,Pikine,Dakar,Sparse natural veg,2.46,1.37,1.09,2.74,0.27,2020-2022 (partial)
+SN0103,Pikine,Dakar,Barren land,47.45,12.77,21.08,39.15,-8.3,2020-2022 (partial)
+SN0103,Pikine,Dakar,Inland water,34.13,46.45,3.1,77.47,43.34,2020-2022 (partial)
+SN0103,Pikine,Dakar,Coastal water & intertidal,0.91,0.73,0.82,0.82,-0.09,2020-2022 (partial)
+SN0104,Rufisque,Dakar,Artificial surfaces,6288.6,785.65,503.69,6570.56,281.96,2020-2022 (partial)
+SN0104,Rufisque,Dakar,Herbaceous crops,7058.84,413.27,1137.87,6334.23,-724.61,2020-2022 (partial)
+SN0104,Rufisque,Dakar,Grassland,10454.39,911.39,1210.23,10155.55,-298.84,2020-2022 (partial)
+SN0104,Rufisque,Dakar,Tree cover,1779.26,437.08,215.62,2000.72,221.46,2020-2022 (partial)
+SN0104,Rufisque,Dakar,Shrub cover,8559.61,1407.51,901.9,9065.22,505.61,2020-2022 (partial)
+SN0104,Rufisque,Dakar,Wet shrub/herb,313.17,62.87,106.67,269.37,-43.8,2020-2022 (partial)
+SN0104,Rufisque,Dakar,Sparse natural veg,314.9,68.53,54.57,328.86,13.96,2020-2022 (partial)
+SN0104,Rufisque,Dakar,Barren land,935.67,77.38,146.36,866.68,-68.98,2020-2022 (partial)
+SN0104,Rufisque,Dakar,Inland water,79.57,129.94,27.01,182.5,102.93,2020-2022 (partial)
+SN0104,Rufisque,Dakar,Coastal water & intertidal,10.04,17.15,6.84,20.35,10.31,2020-2022 (partial)
+SN0105,Keur Massar,Dakar,Artificial surfaces,3108.4,86.78,98.64,3096.53,-11.86,2020-2022 (partial)
+SN0105,Keur Massar,Dakar,Herbaceous crops,33.94,4.65,8.85,29.75,-4.2,2020-2022 (partial)
+SN0105,Keur Massar,Dakar,Grassland,884.2,113.7,91.25,906.65,22.45,2020-2022 (partial)
+SN0105,Keur Massar,Dakar,Tree cover,79.57,10.13,9.31,80.39,0.82,2020-2022 (partial)
+SN0105,Keur Massar,Dakar,Shrub cover,326.21,33.76,45.9,314.08,-12.14,2020-2022 (partial)
+SN0105,Keur Massar,Dakar,Wet shrub/herb,26.46,4.65,12.5,18.61,-7.85,2020-2022 (partial)
+SN0105,Keur Massar,Dakar,Sparse natural veg,24.91,8.21,5.38,27.74,2.83,2020-2022 (partial)
+SN0105,Keur Massar,Dakar,Barren land,82.4,9.03,8.58,82.85,0.46,2020-2022 (partial)
+SN0105,Keur Massar,Dakar,Inland water,15.33,11.86,2.37,24.82,9.49,2020-2022 (partial)
+SN0201,Bambey,Diourbel,Artificial surfaces,3214.88,240.9,512.55,2943.23,-271.65,2020-2022 (partial)
+SN0201,Bambey,Diourbel,Herbaceous crops,117824.83,1924.44,1424.21,118325.06,500.23,2020-2022 (partial)
+SN0201,Bambey,Diourbel,Grassland,11294.98,1188.06,1740.66,10742.37,-552.6,2020-2022 (partial)
+SN0201,Bambey,Diourbel,Tree cover,68.71,16.24,3.1,81.85,13.14,2020-2022 (partial)
+SN0201,Bambey,Diourbel,Shrub cover,858.01,362.35,54.75,1165.61,307.6,2020-2022 (partial)
+SN0201,Bambey,Diourbel,Sparse natural veg,14.33,9.12,2.83,20.62,6.3,2020-2022 (partial)
+SN0201,Bambey,Diourbel,Barren land,9.58,1.37,4.38,6.57,-3.01,2020-2022 (partial)
+SN0201,Bambey,Diourbel,Inland water,44.07,0.0,0.0,44.07,0.0,2020-2022 (partial)
+SN0202,Diourbel,Diourbel,Artificial surfaces,2540.55,103.48,448.85,2195.18,-345.38,2020-2022 (partial)
+SN0202,Diourbel,Diourbel,Herbaceous crops,117671.9,1862.21,704.9,118829.21,1157.31,2020-2022 (partial)
+SN0202,Diourbel,Diourbel,Grassland,7389.43,721.87,1726.8,6384.51,-1004.92,2020-2022 (partial)
+SN0202,Diourbel,Diourbel,Tree cover,16.33,9.85,1.92,24.27,7.94,2020-2022 (partial)
+SN0202,Diourbel,Diourbel,Shrub cover,979.01,279.13,93.53,1164.61,185.6,2020-2022 (partial)
+SN0202,Diourbel,Diourbel,Wet shrub/herb,0.55,0.0,0.36,0.18,-0.36,2020-2022 (partial)
+SN0202,Diourbel,Diourbel,Sparse natural veg,1.0,0.09,0.27,0.82,-0.18,2020-2022 (partial)
+SN0202,Diourbel,Diourbel,Barren land,1.46,0.09,0.09,1.46,0.0,2020-2022 (partial)
+SN0202,Diourbel,Diourbel,Inland water,15.79,0.0,0.0,15.79,0.0,2020-2022 (partial)
+SN0203,Mbacké,Diourbel,Artificial surfaces,9640.91,591.2,929.28,9302.83,-338.08,2020-2022 (partial)
+SN0203,Mbacké,Diourbel,Herbaceous crops,150967.18,10977.61,5899.97,156044.82,5077.64,2020-2022 (partial)
+SN0203,Mbacké,Diourbel,Grassland,61944.44,6511.62,11337.32,57118.74,-4825.7,2020-2022 (partial)
+SN0203,Mbacké,Diourbel,Tree cover,1.73,1.0,0.0,2.74,1.0,2020-2022 (partial)
+SN0203,Mbacké,Diourbel,Shrub cover,1417.55,232.41,167.53,1482.43,64.88,2020-2022 (partial)
+SN0203,Mbacké,Diourbel,Sparse natural veg,14.23,14.87,3.56,25.55,11.31,2020-2022 (partial)
+SN0203,Mbacké,Diourbel,Barren land,7.94,10.77,1.82,16.88,8.94,2020-2022 (partial)
+SN0203,Mbacké,Diourbel,Inland water,27.56,0.0,0.0,27.56,0.0,2020-2022 (partial)
+SN0301,Fatick,Fatick,Artificial surfaces,3402.58,294.83,521.49,3175.92,-226.66,2020-2022 (partial)
+SN0301,Fatick,Fatick,Herbaceous crops,151661.13,3225.01,3057.75,151828.39,167.26,2020-2022 (partial)
+SN0301,Fatick,Fatick,Grassland,62427.42,3289.98,5916.4,59801.0,-2626.42,2020-2022 (partial)
+SN0301,Fatick,Fatick,Tree cover,645.13,685.74,50.83,1280.04,634.91,2020-2022 (partial)
+SN0301,Fatick,Fatick,Mangroves,5095.07,274.2,107.22,5262.05,166.99,2020-2022 (partial)
+SN0301,Fatick,Fatick,Shrub cover,8023.61,2043.61,898.44,9168.79,1145.17,2020-2022 (partial)
+SN0301,Fatick,Fatick,Wet shrub/herb,4002.36,1252.85,1418.92,3836.29,-166.07,2020-2022 (partial)
+SN0301,Fatick,Fatick,Sparse natural veg,655.53,82.4,106.67,631.26,-24.27,2020-2022 (partial)
+SN0301,Fatick,Fatick,Barren land,11169.33,525.32,1002.19,10692.46,-476.87,2020-2022 (partial)
+SN0301,Fatick,Fatick,Inland water,14939.92,2255.22,733.46,16461.67,1521.76,2020-2022 (partial)
+SN0301,Fatick,Fatick,Coastal water & intertidal,274.48,41.61,157.4,158.68,-115.79,2020-2022 (partial)
+SN0302,Foundiougne,Fatick,Artificial surfaces,3325.11,254.95,567.39,3012.68,-312.44,2020-2022 (partial)
+SN0302,Foundiougne,Fatick,Herbaceous crops,98642.21,1367.0,6383.23,93625.98,-5016.23,2020-2022 (partial)
+SN0302,Foundiougne,Fatick,Grassland,31481.43,2193.62,3101.19,30573.87,-907.56,2020-2022 (partial)
+SN0302,Foundiougne,Fatick,Tree cover,41217.24,6727.05,945.07,46999.23,5781.99,2020-2022 (partial)
+SN0302,Foundiougne,Fatick,Mangroves,64651.34,1022.54,810.38,64863.49,212.15,2020-2022 (partial)
+SN0302,Foundiougne,Fatick,Shrub cover,22309.09,3988.67,4695.67,21602.09,-707.0,2020-2022 (partial)
+SN0302,Foundiougne,Fatick,Wet shrub/herb,3999.9,1572.58,1461.99,4110.49,110.59,2020-2022 (partial)
+SN0302,Foundiougne,Fatick,Sparse natural veg,80.85,14.14,13.69,81.3,0.46,2020-2022 (partial)
+SN0302,Foundiougne,Fatick,Barren land,1733.18,185.14,233.32,1685.0,-48.18,2020-2022 (partial)
+SN0302,Foundiougne,Fatick,Inland water,24170.66,2402.77,646.96,25926.47,1755.81,2020-2022 (partial)
+SN0302,Foundiougne,Fatick,Coastal water & intertidal,1834.47,124.55,994.16,964.87,-869.6,2020-2022 (partial)
+SN0303,Gossas,Fatick,Artificial surfaces,856.74,92.07,119.08,829.73,-27.01,2020-2022 (partial)
+SN0303,Gossas,Fatick,Herbaceous crops,99807.91,9493.18,4133.39,105167.69,5359.78,2020-2022 (partial)
+SN0303,Gossas,Fatick,Grassland,42896.4,4120.25,9426.11,37590.55,-5305.85,2020-2022 (partial)
+SN0303,Gossas,Fatick,Tree cover,26.28,5.75,1.28,30.75,4.47,2020-2022 (partial)
+SN0303,Gossas,Fatick,Shrub cover,1623.68,214.71,248.47,1589.92,-33.76,2020-2022 (partial)
+SN0303,Gossas,Fatick,Sparse natural veg,1.92,2.46,0.09,4.29,2.37,2020-2022 (partial)
+SN0303,Gossas,Fatick,Barren land,1.0,0.0,0.0,1.0,0.0,2020-2022 (partial)
+SN0401,Birkelane,Kaffrine,Artificial surfaces,819.23,240.53,70.17,989.59,170.36,2020-2022 (partial)
+SN0401,Birkelane,Kaffrine,Herbaceous crops,78751.95,4609.9,5449.66,77912.18,-839.76,2020-2022 (partial)
+SN0401,Birkelane,Kaffrine,Grassland,24423.51,4131.11,5248.18,23306.44,-1117.07,2020-2022 (partial)
+SN0401,Birkelane,Kaffrine,Tree cover,423.4,390.91,67.71,746.6,323.2,2020-2022 (partial)
+SN0401,Birkelane,Kaffrine,Shrub cover,10348.63,2851.07,1501.05,11698.66,1350.03,2020-2022 (partial)
+SN0401,Birkelane,Kaffrine,Wet shrub/herb,110.68,306.87,11.31,406.24,295.56,2020-2022 (partial)
+SN0401,Birkelane,Kaffrine,Sparse natural veg,0.91,0.27,0.27,0.91,0.0,2020-2022 (partial)
+SN0401,Birkelane,Kaffrine,Barren land,32.12,1.28,7.48,25.91,-6.2,2020-2022 (partial)
+SN0401,Birkelane,Kaffrine,Inland water,244.36,17.98,194.09,68.25,-176.11,2020-2022 (partial)
+SN0402,Kaffrine,Kaffrine,Artificial surfaces,1694.77,366.18,185.87,1875.07,180.31,2020-2022 (partial)
+SN0402,Kaffrine,Kaffrine,Herbaceous crops,100495.38,15685.69,7762.73,108418.35,7922.96,2020-2022 (partial)
+SN0402,Kaffrine,Kaffrine,Grassland,95237.62,7230.75,13143.77,89324.6,-5913.02,2020-2022 (partial)
+SN0402,Kaffrine,Kaffrine,Tree cover,1073.0,955.1,105.94,1922.16,849.16,2020-2022 (partial)
+SN0402,Kaffrine,Kaffrine,Shrub cover,68462.99,4382.69,7424.84,65420.84,-3042.15,2020-2022 (partial)
+SN0402,Kaffrine,Kaffrine,Wet shrub/herb,0.09,1.09,0.09,1.09,1.0,2020-2022 (partial)
+SN0402,Kaffrine,Kaffrine,Sparse natural veg,12.5,2.19,0.91,13.78,1.28,2020-2022 (partial)
+SN0402,Kaffrine,Kaffrine,Barren land,2.83,0.36,0.46,2.74,-0.09,2020-2022 (partial)
+SN0402,Kaffrine,Kaffrine,Inland water,0.09,0.55,0.0,0.64,0.55,2020-2022 (partial)
+SN0403,Koungheul,Kaffrine,Artificial surfaces,893.87,387.26,128.3,1152.84,258.96,2020-2022 (partial)
+SN0403,Koungheul,Kaffrine,Herbaceous crops,34986.76,8508.05,5018.24,38476.58,3489.82,2020-2022 (partial)
+SN0403,Koungheul,Kaffrine,Grassland,135665.46,13863.27,12480.94,137047.79,1382.33,2020-2022 (partial)
+SN0403,Koungheul,Kaffrine,Tree cover,1363.35,784.01,258.05,1889.31,525.96,2020-2022 (partial)
+SN0403,Koungheul,Kaffrine,Shrub cover,281487.48,8907.45,14564.24,275830.69,-5656.8,2020-2022 (partial)
+SN0403,Koungheul,Kaffrine,Wet shrub/herb,0.27,0.0,0.27,0.0,-0.27,2020-2022 (partial)
+SN0403,Koungheul,Kaffrine,Sparse natural veg,4.47,0.27,0.36,4.38,-0.09,2020-2022 (partial)
+SN0403,Koungheul,Kaffrine,Barren land,1.37,0.64,0.55,1.46,0.09,2020-2022 (partial)
+SN0403,Koungheul,Kaffrine,Inland water,55.02,0.0,0.0,55.02,0.0,2020-2022 (partial)
+SN0404,Malem-Hodar,Kaffrine,Artificial surfaces,611.46,124.83,111.87,624.42,12.96,2020-2022 (partial)
+SN0404,Malem-Hodar,Kaffrine,Herbaceous crops,63826.63,15234.83,7706.79,71354.67,7528.04,2020-2022 (partial)
+SN0404,Malem-Hodar,Kaffrine,Grassland,82648.18,9463.15,13534.23,78577.11,-4071.07,2020-2022 (partial)
+SN0404,Malem-Hodar,Kaffrine,Tree cover,60.59,80.94,28.56,112.97,52.38,2020-2022 (partial)
+SN0404,Malem-Hodar,Kaffrine,Shrub cover,121960.33,7132.02,10654.59,118437.75,-3522.57,2020-2022 (partial)
+SN0404,Malem-Hodar,Kaffrine,Sparse natural veg,0.27,0.27,0.0,0.55,0.27,2020-2022 (partial)
+SN0404,Malem-Hodar,Kaffrine,Barren land,0.18,0.0,0.0,0.18,0.0,2020-2022 (partial)
+SN0501,Guinguinéo,Kaolack,Artificial surfaces,1105.85,141.89,161.6,1086.14,-19.71,2020-2022 (partial)
+SN0501,Guinguinéo,Kaolack,Herbaceous crops,77198.89,6330.3,4114.6,79414.6,2215.71,2020-2022 (partial)
+SN0501,Guinguinéo,Kaolack,Grassland,26904.93,4080.93,6348.46,24637.4,-2267.54,2020-2022 (partial)
+SN0501,Guinguinéo,Kaolack,Tree cover,37.14,71.45,1.64,106.94,69.81,2020-2022 (partial)
+SN0501,Guinguinéo,Kaolack,Shrub cover,2262.34,501.5,468.2,2295.64,33.31,2020-2022 (partial)
+SN0501,Guinguinéo,Kaolack,Wet shrub/herb,223.74,44.8,69.35,199.2,-24.55,2020-2022 (partial)
+SN0501,Guinguinéo,Kaolack,Sparse natural veg,8.76,3.74,0.82,11.68,2.92,2020-2022 (partial)
+SN0501,Guinguinéo,Kaolack,Barren land,255.13,22.54,48.91,228.76,-26.37,2020-2022 (partial)
+SN0501,Guinguinéo,Kaolack,Inland water,12.59,23.27,6.84,29.02,16.42,2020-2022 (partial)
+SN0502,Kaolack,Kaolack,Artificial surfaces,4312.61,427.05,463.27,4276.38,-36.23,2020-2022 (partial)
+SN0502,Kaolack,Kaolack,Herbaceous crops,130736.38,3479.96,4787.1,129429.24,-1307.14,2020-2022 (partial)
+SN0502,Kaolack,Kaolack,Grassland,29308.34,3833.73,4130.75,29011.32,-297.02,2020-2022 (partial)
+SN0502,Kaolack,Kaolack,Tree cover,4516.46,1755.26,209.42,6062.31,1545.85,2020-2022 (partial)
+SN0502,Kaolack,Kaolack,Mangroves,0.09,0.0,0.09,0.0,-0.09,2020-2022 (partial)
+SN0502,Kaolack,Kaolack,Shrub cover,11066.85,2064.96,2290.44,10841.38,-225.48,2020-2022 (partial)
+SN0502,Kaolack,Kaolack,Wet shrub/herb,2910.57,928.46,1047.63,2791.4,-119.17,2020-2022 (partial)
+SN0502,Kaolack,Kaolack,Sparse natural veg,178.85,30.29,29.93,179.21,0.36,2020-2022 (partial)
+SN0502,Kaolack,Kaolack,Barren land,4473.57,190.89,738.84,3925.62,-547.95,2020-2022 (partial)
+SN0502,Kaolack,Kaolack,Inland water,2915.95,1303.31,316.0,3903.26,987.31,2020-2022 (partial)
+SN0502,Kaolack,Kaolack,Coastal water & intertidal,0.73,0.09,0.55,0.27,-0.46,2020-2022 (partial)
+SN0503,Nioro du Rip,Kaolack,Artificial surfaces,2913.76,570.4,263.53,3220.63,306.87,2020-2022 (partial)
+SN0503,Nioro du Rip,Kaolack,Herbaceous crops,182352.53,2404.32,5981.82,178775.02,-3577.51,2020-2022 (partial)
+SN0503,Nioro du Rip,Kaolack,Grassland,11585.7,2009.39,2319.09,11276.0,-309.7,2020-2022 (partial)
+SN0503,Nioro du Rip,Kaolack,Tree cover,10582.32,2569.84,594.85,12557.31,1974.99,2020-2022 (partial)
+SN0503,Nioro du Rip,Kaolack,Mangroves,1898.53,18.16,28.65,1888.03,-10.49,2020-2022 (partial)
+SN0503,Nioro du Rip,Kaolack,Shrub cover,20039.55,4184.95,2903.54,21320.95,1281.41,2020-2022 (partial)
+SN0503,Nioro du Rip,Kaolack,Wet shrub/herb,1960.67,604.43,420.57,2144.53,183.87,2020-2022 (partial)
+SN0503,Nioro du Rip,Kaolack,Sparse natural veg,4.47,1.55,0.55,5.47,1.0,2020-2022 (partial)
+SN0503,Nioro du Rip,Kaolack,Barren land,437.54,38.6,201.48,274.66,-162.88,2020-2022 (partial)
+SN0503,Nioro du Rip,Kaolack,Inland water,366.09,473.03,212.43,626.7,260.61,2020-2022 (partial)
+SN0503,Nioro du Rip,Kaolack,Coastal water & intertidal,396.29,112.78,60.95,448.12,51.83,2020-2022 (partial)
+SN0601,Kédougou,Kédougou,Artificial surfaces,1008.12,354.87,50.46,1312.52,304.41,2020-2022 (partial)
+SN0601,Kédougou,Kédougou,Herbaceous crops,41.15,1.55,2.65,40.06,-1.09,2020-2022 (partial)
+SN0601,Kédougou,Kédougou,Grassland,423.85,71.45,94.99,400.31,-23.54,2020-2022 (partial)
+SN0601,Kédougou,Kédougou,Tree cover,439704.21,4012.58,3343.64,440373.16,668.95,2020-2022 (partial)
+SN0601,Kédougou,Kédougou,Shrub cover,259515.38,3353.95,4185.32,258684.01,-831.37,2020-2022 (partial)
+SN0601,Kédougou,Kédougou,Wet shrub/herb,1330.04,72.73,229.03,1173.74,-156.31,2020-2022 (partial)
+SN0601,Kédougou,Kédougou,Sparse natural veg,1.55,51.74,0.82,52.47,50.92,2020-2022 (partial)
+SN0601,Kédougou,Kédougou,Barren land,5.02,8.58,1.92,11.68,6.66,2020-2022 (partial)
+SN0601,Kédougou,Kédougou,Inland water,179.03,38.14,56.76,160.42,-18.61,2020-2022 (partial)
+SN0602,Salémata,Kédougou,Artificial surfaces,60.04,57.76,8.3,109.5,49.46,2020-2022 (partial)
+SN0602,Salémata,Kédougou,Herbaceous crops,13.41,0.91,1.46,12.87,-0.55,2020-2022 (partial)
+SN0602,Salémata,Kédougou,Grassland,97.73,11.86,15.88,93.71,-4.01,2020-2022 (partial)
+SN0602,Salémata,Kédougou,Tree cover,133269.45,1009.85,451.77,133827.53,558.08,2020-2022 (partial)
+SN0602,Salémata,Kédougou,Shrub cover,64264.35,449.04,1024.63,63688.75,-575.6,2020-2022 (partial)
+SN0602,Salémata,Kédougou,Wet shrub/herb,704.08,60.59,87.23,677.43,-26.64,2020-2022 (partial)
+SN0602,Salémata,Kédougou,Sparse natural veg,0.09,5.02,0.09,5.02,4.93,2020-2022 (partial)
+SN0602,Salémata,Kédougou,Barren land,1.82,0.0,0.46,1.37,-0.46,2020-2022 (partial)
+SN0602,Salémata,Kédougou,Inland water,305.59,52.01,57.21,300.39,-5.2,2020-2022 (partial)
+SN0603,Saraya,Kédougou,Artificial surfaces,726.25,171.91,44.16,854.0,127.75,2020-2022 (partial)
+SN0603,Saraya,Kédougou,Herbaceous crops,54.93,5.11,11.22,48.82,-6.11,2020-2022 (partial)
+SN0603,Saraya,Kédougou,Grassland,2053.28,452.59,288.89,2216.98,163.7,2020-2022 (partial)
+SN0603,Saraya,Kédougou,Tree cover,388425.59,2954.37,5083.57,386296.39,-2129.2,2020-2022 (partial)
+SN0603,Saraya,Kédougou,Shrub cover,396519.46,5191.15,3345.83,398364.79,1845.33,2020-2022 (partial)
+SN0603,Saraya,Kédougou,Wet shrub/herb,660.55,177.57,279.13,558.99,-101.56,2020-2022 (partial)
+SN0603,Saraya,Kédougou,Sparse natural veg,8.12,17.7,2.37,23.45,15.33,2020-2022 (partial)
+SN0603,Saraya,Kédougou,Barren land,225.84,124.28,27.74,322.38,96.54,2020-2022 (partial)
+SN0603,Saraya,Kédougou,Inland water,761.2,222.1,233.87,749.43,-11.77,2020-2022 (partial)
+SN0701,Kolda,Kolda,Artificial surfaces,3130.11,250.02,335.89,3044.25,-85.87,2020-2022 (partial)
+SN0701,Kolda,Kolda,Herbaceous crops,5757.72,651.61,977.73,5431.59,-326.12,2020-2022 (partial)
+SN0701,Kolda,Kolda,Grassland,9730.79,1143.26,2624.59,8249.45,-1481.34,2020-2022 (partial)
+SN0701,Kolda,Kolda,Tree cover,269034.65,9256.11,4937.12,273353.64,4319.0,2020-2022 (partial)
+SN0701,Kolda,Kolda,Mangroves,1.92,0.27,0.55,1.64,-0.27,2020-2022 (partial)
+SN0701,Kolda,Kolda,Shrub cover,70305.4,6473.38,8955.45,67823.33,-2482.06,2020-2022 (partial)
+SN0701,Kolda,Kolda,Wet shrub/herb,676.06,123.73,59.59,740.21,64.15,2020-2022 (partial)
+SN0701,Kolda,Kolda,Sparse natural veg,0.0,0.18,0.0,0.18,0.18,2020-2022 (partial)
+SN0701,Kolda,Kolda,Barren land,0.27,0.27,0.0,0.55,0.27,2020-2022 (partial)
+SN0701,Kolda,Kolda,Inland water,238.98,11.41,19.34,231.04,-7.94,2020-2022 (partial)
+SN0702,Médina-Yorofoula,Kolda,Artificial surfaces,934.85,163.24,130.76,967.33,32.48,2020-2022 (partial)
+SN0702,Médina-Yorofoula,Kolda,Herbaceous crops,22209.63,1436.81,4781.54,18864.9,-3344.73,2020-2022 (partial)
+SN0702,Médina-Yorofoula,Kolda,Grassland,27329.33,3031.75,6651.5,23709.58,-3619.75,2020-2022 (partial)
+SN0702,Médina-Yorofoula,Kolda,Tree cover,274533.13,12874.13,7679.97,279727.29,5194.16,2020-2022 (partial)
+SN0702,Médina-Yorofoula,Kolda,Mangroves,14.96,0.0,9.22,5.75,-9.22,2020-2022 (partial)
+SN0702,Médina-Yorofoula,Kolda,Shrub cover,142764.36,15585.78,13881.7,144468.43,1704.07,2020-2022 (partial)
+SN0702,Médina-Yorofoula,Kolda,Wet shrub/herb,159.14,58.22,15.6,201.75,42.61,2020-2022 (partial)
+SN0702,Médina-Yorofoula,Kolda,Barren land,0.09,0.18,0.0,0.27,0.18,2020-2022 (partial)
+SN0702,Médina-Yorofoula,Kolda,Inland water,22.36,0.36,0.18,22.54,0.18,2020-2022 (partial)
+SN0703,Vélingara,Kolda,Artificial surfaces,3103.56,334.24,366.73,3071.07,-32.48,2020-2022 (partial)
+SN0703,Vélingara,Kolda,Herbaceous crops,13152.26,1599.05,2306.68,12444.62,-707.64,2020-2022 (partial)
+SN0703,Vélingara,Kolda,Grassland,28822.17,3035.3,7233.49,24623.98,-4198.18,2020-2022 (partial)
+SN0703,Vélingara,Kolda,Tree cover,334803.88,15342.78,8568.91,341577.74,6773.87,2020-2022 (partial)
+SN0703,Vélingara,Kolda,Shrub cover,163920.61,13913.64,15501.01,162333.24,-1587.37,2020-2022 (partial)
+SN0703,Vélingara,Kolda,Wet shrub/herb,2223.28,662.38,542.75,2342.91,119.63,2020-2022 (partial)
+SN0703,Vélingara,Kolda,Sparse natural veg,3.74,10.31,3.28,10.77,7.03,2020-2022 (partial)
+SN0703,Vélingara,Kolda,Barren land,10.95,3.19,8.49,5.66,-5.29,2020-2022 (partial)
+SN0703,Vélingara,Kolda,Inland water,2298.65,174.74,544.3,1929.09,-369.56,2020-2022 (partial)
+SN0801,Kébémer,Louga,Artificial surfaces,3479.05,338.99,283.69,3534.35,55.3,2020-2022 (partial)
+SN0801,Kébémer,Louga,Herbaceous crops,202410.87,6599.49,9349.91,199660.45,-2750.43,2020-2022 (partial)
+SN0801,Kébémer,Louga,Grassland,177340.86,9701.13,8253.19,178788.8,1447.94,2020-2022 (partial)
+SN0801,Kébémer,Louga,Tree cover,751.16,142.9,109.32,784.74,33.58,2020-2022 (partial)
+SN0801,Kébémer,Louga,Shrub cover,3542.65,662.74,364.54,3840.85,298.2,2020-2022 (partial)
+SN0801,Kébémer,Louga,Wet shrub/herb,292.0,47.91,26.46,313.44,21.44,2020-2022 (partial)
+SN0801,Kébémer,Louga,Sparse natural veg,3103.56,1293.0,396.2,4000.35,896.79,2020-2022 (partial)
+SN0801,Kébémer,Louga,Barren land,3534.8,161.33,118.99,3577.14,42.34,2020-2022 (partial)
+SN0801,Kébémer,Louga,Inland water,194.54,28.83,39.51,183.87,-10.68,2020-2022 (partial)
+SN0801,Kébémer,Louga,Coastal water & intertidal,51.92,4.01,38.51,17.43,-34.49,2020-2022 (partial)
+SN0802,Linguère,Louga,Artificial surfaces,1631.9,472.94,137.42,1967.42,335.52,2020-2022 (partial)
+SN0802,Linguère,Louga,Herbaceous crops,428648.67,39298.46,36527.96,431419.17,2770.5,2020-2022 (partial)
+SN0802,Linguère,Louga,Grassland,1073160.04,39699.86,41938.2,1070921.71,-2238.34,2020-2022 (partial)
+SN0802,Linguère,Louga,Tree cover,1309.42,657.81,186.33,1780.91,471.48,2020-2022 (partial)
+SN0802,Linguère,Louga,Shrub cover,92088.89,7641.37,8968.86,90761.4,-1327.49,2020-2022 (partial)
+SN0802,Linguère,Louga,Wet shrub/herb,47.72,7.3,30.29,24.73,-22.99,2020-2022 (partial)
+SN0802,Linguère,Louga,Sparse natural veg,2378.49,48.54,39.24,2387.8,9.31,2020-2022 (partial)
+SN0802,Linguère,Louga,Barren land,121.27,8.39,6.39,123.28,2.01,2020-2022 (partial)
+SN0802,Linguère,Louga,Inland water,342.82,0.0,0.0,342.82,0.0,2020-2022 (partial)
+SN0803,Louga,Louga,Artificial surfaces,4963.4,497.12,303.04,5157.48,194.09,2020-2022 (partial)
+SN0803,Louga,Louga,Herbaceous crops,160228.77,8218.34,9833.63,158613.48,-1615.29,2020-2022 (partial)
+SN0803,Louga,Louga,Grassland,377443.41,10170.06,9185.85,378427.62,984.21,2020-2022 (partial)
+SN0803,Louga,Louga,Tree cover,791.13,171.82,152.2,810.75,19.62,2020-2022 (partial)
+SN0803,Louga,Louga,Shrub cover,7030.64,851.35,574.32,7307.67,277.03,2020-2022 (partial)
+SN0803,Louga,Louga,Wet shrub/herb,14104.44,208.14,3887.57,10425.01,-3679.43,2020-2022 (partial)
+SN0803,Louga,Louga,Sparse natural veg,1726.16,350.3,108.68,1967.78,241.63,2020-2022 (partial)
+SN0803,Louga,Louga,Barren land,631.35,47.54,24.45,654.44,23.09,2020-2022 (partial)
+SN0803,Louga,Louga,Inland water,587.64,3598.58,41.34,4144.89,3557.25,2020-2022 (partial)
+SN0803,Louga,Louga,Coastal water & intertidal,9.22,3.28,5.47,7.03,-2.19,2020-2022 (partial)
+SN0901,Kanel,Matam,Artificial surfaces,2527.69,211.79,235.6,2503.87,-23.82,2020-2022 (partial)
+SN0901,Kanel,Matam,Herbaceous crops,2924.35,1041.52,801.8,3164.06,239.71,2020-2022 (partial)
+SN0901,Kanel,Matam,Grassland,302242.69,9099.53,19114.46,292227.76,-10014.94,2020-2022 (partial)
+SN0901,Kanel,Matam,Tree cover,1689.11,1473.67,599.87,2562.91,873.8,2020-2022 (partial)
+SN0901,Kanel,Matam,Shrub cover,542786.04,17346.33,7010.84,553121.54,10335.49,2020-2022 (partial)
+SN0901,Kanel,Matam,Wet shrub/herb,8734.08,1009.94,1975.36,7768.66,-965.41,2020-2022 (partial)
+SN0901,Kanel,Matam,Sparse natural veg,3536.44,238.34,779.63,2995.16,-541.29,2020-2022 (partial)
+SN0901,Kanel,Matam,Barren land,919.33,248.47,156.95,1010.86,91.52,2020-2022 (partial)
+SN0901,Kanel,Matam,Inland water,40.06,16.61,11.68,44.99,4.93,2020-2022 (partial)
+SN0902,Matam,Matam,Artificial surfaces,2944.15,403.5,229.22,3118.43,174.29,2020-2022 (partial)
+SN0902,Matam,Matam,Herbaceous crops,477.69,123.73,176.38,425.04,-52.65,2020-2022 (partial)
+SN0902,Matam,Matam,Grassland,494039.76,13392.15,8704.6,498727.31,4687.55,2020-2022 (partial)
+SN0902,Matam,Matam,Tree cover,2514.73,1799.98,804.72,3509.98,995.25,2020-2022 (partial)
+SN0902,Matam,Matam,Shrub cover,25724.17,6135.12,3046.98,28812.31,3088.14,2020-2022 (partial)
+SN0902,Matam,Matam,Wet shrub/herb,20354.54,1604.52,8112.12,13846.94,-6507.6,2020-2022 (partial)
+SN0902,Matam,Matam,Sparse natural veg,26228.05,676.61,3101.0,23803.66,-2424.39,2020-2022 (partial)
+SN0902,Matam,Matam,Barren land,2254.03,268.82,233.32,2289.53,35.5,2020-2022 (partial)
+SN0902,Matam,Matam,Inland water,19.16,12.87,8.94,23.09,3.92,2020-2022 (partial)
+SN0903,Ranérou,Matam,Artificial surfaces,240.26,122.27,85.32,277.21,36.96,2020-2022 (partial)
+SN0903,Ranérou,Matam,Herbaceous crops,12485.68,3297.74,4042.24,11741.18,-744.5,2020-2022 (partial)
+SN0903,Ranérou,Matam,Grassland,732255.99,16845.47,36679.61,712421.85,-19834.14,2020-2022 (partial)
+SN0903,Ranérou,Matam,Tree cover,8087.58,4377.21,2163.33,10301.46,2213.88,2020-2022 (partial)
+SN0903,Ranérou,Matam,Shrub cover,687157.39,32662.47,14222.7,705597.16,18439.77,2020-2022 (partial)
+SN0903,Ranérou,Matam,Wet shrub/herb,0.18,0.0,0.18,0.0,-0.18,2020-2022 (partial)
+SN0903,Ranérou,Matam,Sparse natural veg,2665.66,78.29,184.51,2559.44,-106.21,2020-2022 (partial)
+SN0903,Ranérou,Matam,Barren land,125.74,4.74,10.31,120.17,-5.57,2020-2022 (partial)
+SN0903,Ranérou,Matam,Inland water,7.48,0.0,0.0,7.48,0.0,2020-2022 (partial)
+SN1001,Dagana,Saint-Louis,Artificial surfaces,2431.51,239.53,151.11,2519.93,88.42,2020-2022 (partial)
+SN1001,Dagana,Saint-Louis,Herbaceous crops,35640.65,5506.14,7200.45,33946.34,-1694.31,2020-2022 (partial)
+SN1001,Dagana,Saint-Louis,Grassland,377615.69,6204.56,15790.9,368029.35,-9586.34,2020-2022 (partial)
+SN1001,Dagana,Saint-Louis,Tree cover,13093.95,2350.48,2105.48,13338.95,245.0,2020-2022 (partial)
+SN1001,Dagana,Saint-Louis,Mangroves,320.1,8.21,4.01,324.3,4.2,2020-2022 (partial)
+SN1001,Dagana,Saint-Louis,Shrub cover,37485.89,14502.56,3335.33,48653.12,11167.23,2020-2022 (partial)
+SN1001,Dagana,Saint-Louis,Wet shrub/herb,38260.14,3247.46,10966.02,30541.57,-7718.57,2020-2022 (partial)
+SN1001,Dagana,Saint-Louis,Sparse natural veg,2109.86,339.45,179.12,2270.18,160.32,2020-2022 (partial)
+SN1001,Dagana,Saint-Louis,Barren land,7078.36,1613.01,577.79,8113.58,1035.22,2020-2022 (partial)
+SN1001,Dagana,Saint-Louis,Inland water,14100.15,6431.77,91.25,20440.68,6340.52,2020-2022 (partial)
+SN1001,Dagana,Saint-Louis,Coastal water & intertidal,46.54,1.82,43.53,4.84,-41.7,2020-2022 (partial)
+SN1002,Podor,Saint-Louis,Artificial surfaces,2087.87,552.42,284.7,2355.59,267.72,2020-2022 (partial)
+SN1002,Podor,Saint-Louis,Herbaceous crops,2608.53,687.74,615.11,2681.17,72.63,2020-2022 (partial)
+SN1002,Podor,Saint-Louis,Grassland,1211338.78,9938.38,9570.55,1211706.6,367.82,2020-2022 (partial)
+SN1002,Podor,Saint-Louis,Tree cover,1636.46,610.64,308.42,1938.68,302.22,2020-2022 (partial)
+SN1002,Podor,Saint-Louis,Shrub cover,23237.64,4612.27,2809.37,25040.54,1802.9,2020-2022 (partial)
+SN1002,Podor,Saint-Louis,Wet shrub/herb,34726.52,5607.89,8115.95,32218.45,-2508.07,2020-2022 (partial)
+SN1002,Podor,Saint-Louis,Sparse natural veg,15107.63,347.93,853.36,14602.2,-505.43,2020-2022 (partial)
+SN1002,Podor,Saint-Louis,Barren land,1996.44,402.59,232.87,2166.16,169.72,2020-2022 (partial)
+SN1002,Podor,Saint-Louis,Inland water,53.38,44.8,14.33,83.86,30.48,2020-2022 (partial)
+SN1003,Saint Louis,Saint-Louis,Artificial surfaces,2804.17,196.46,164.7,2835.93,31.75,2020-2022 (partial)
+SN1003,Saint Louis,Saint-Louis,Herbaceous crops,8628.41,843.51,755.82,8716.1,87.69,2020-2022 (partial)
+SN1003,Saint Louis,Saint-Louis,Grassland,53144.39,1367.46,1837.02,52674.82,-469.57,2020-2022 (partial)
+SN1003,Saint Louis,Saint-Louis,Tree cover,377.31,75.19,65.15,387.35,10.04,2020-2022 (partial)
+SN1003,Saint Louis,Saint-Louis,Mangroves,980.29,16.24,5.38,991.15,10.86,2020-2022 (partial)
+SN1003,Saint Louis,Saint-Louis,Shrub cover,4639.01,582.08,317.18,4903.9,264.9,2020-2022 (partial)
+SN1003,Saint Louis,Saint-Louis,Wet shrub/herb,4835.92,495.39,835.2,4496.11,-339.81,2020-2022 (partial)
+SN1003,Saint Louis,Saint-Louis,Sparse natural veg,344.92,74.82,37.05,382.7,37.78,2020-2022 (partial)
+SN1003,Saint Louis,Saint-Louis,Barren land,1268.54,265.99,191.81,1342.73,74.19,2020-2022 (partial)
+SN1003,Saint Louis,Saint-Louis,Inland water,2999.99,396.75,98.73,3298.01,298.02,2020-2022 (partial)
+SN1003,Saint Louis,Saint-Louis,Coastal water & intertidal,12.59,2.28,8.12,6.75,-5.84,2020-2022 (partial)
+SN1101,Bounkiling,Sédhiou,Artificial surfaces,1289.35,272.74,158.04,1404.05,114.7,2020-2022 (partial)
+SN1101,Bounkiling,Sédhiou,Herbaceous crops,15043.3,386.53,4080.11,11349.73,-3693.57,2020-2022 (partial)
+SN1101,Bounkiling,Sédhiou,Grassland,6836.19,162.7,943.97,6054.91,-781.27,2020-2022 (partial)
+SN1101,Bounkiling,Sédhiou,Tree cover,226706.0,4312.88,3521.94,227496.94,790.95,2020-2022 (partial)
+SN1101,Bounkiling,Sédhiou,Mangroves,83.13,53.02,15.33,120.81,37.69,2020-2022 (partial)
+SN1101,Bounkiling,Sédhiou,Shrub cover,32379.96,7054.55,3597.85,35836.65,3456.69,2020-2022 (partial)
+SN1101,Bounkiling,Sédhiou,Wet shrub/herb,223.38,175.47,95.45,303.4,80.03,2020-2022 (partial)
+SN1101,Bounkiling,Sédhiou,Barren land,0.0,0.09,0.0,0.09,0.09,2020-2022 (partial)
+SN1101,Bounkiling,Sédhiou,Inland water,3790.66,105.58,110.41,3785.83,-4.84,2020-2022 (partial)
+SN1101,Bounkiling,Sédhiou,Coastal water & intertidal,4.2,3.19,3.65,3.74,-0.46,2020-2022 (partial)
+SN1102,Goudomp,Sédhiou,Artificial surfaces,1710.46,129.03,181.49,1657.99,-52.47,2020-2022 (partial)
+SN1102,Goudomp,Sédhiou,Herbaceous crops,843.41,34.95,143.99,734.37,-109.04,2020-2022 (partial)
+SN1102,Goudomp,Sédhiou,Grassland,4297.83,212.06,265.26,4244.63,-53.2,2020-2022 (partial)
+SN1102,Goudomp,Sédhiou,Tree cover,151459.83,426.86,642.58,151244.12,-215.71,2020-2022 (partial)
+SN1102,Goudomp,Sédhiou,Mangroves,181.59,55.3,45.81,191.08,9.49,2020-2022 (partial)
+SN1102,Goudomp,Sédhiou,Shrub cover,3216.07,411.53,319.74,3307.87,91.8,2020-2022 (partial)
+SN1102,Goudomp,Sédhiou,Wet shrub/herb,268.82,391.46,84.31,575.96,307.14,2020-2022 (partial)
+SN1102,Goudomp,Sédhiou,Barren land,3.28,1.37,1.0,3.65,0.36,2020-2022 (partial)
+SN1102,Goudomp,Sédhiou,Inland water,13377.92,88.79,86.23,13380.47,2.55,2020-2022 (partial)
+SN1102,Goudomp,Sédhiou,Coastal water & intertidal,7.66,24.91,5.84,26.74,19.07,2020-2022 (partial)
+SN1103,Sédhiou,Sédhiou,Artificial surfaces,1701.15,194.36,144.17,1751.34,50.19,2020-2022 (partial)
+SN1103,Sédhiou,Sédhiou,Herbaceous crops,2694.95,113.24,687.74,2120.44,-574.5,2020-2022 (partial)
+SN1103,Sédhiou,Sédhiou,Grassland,11234.39,410.89,599.05,11046.23,-188.16,2020-2022 (partial)
+SN1103,Sédhiou,Sédhiou,Tree cover,228727.34,1070.26,1299.57,228498.03,-229.31,2020-2022 (partial)
+SN1103,Sédhiou,Sédhiou,Mangroves,107.04,40.97,31.02,116.98,9.95,2020-2022 (partial)
+SN1103,Sédhiou,Sédhiou,Shrub cover,10172.98,1640.38,1036.77,10776.59,603.61,2020-2022 (partial)
+SN1103,Sédhiou,Sédhiou,Wet shrub/herb,410.8,265.9,196.0,480.7,69.9,2020-2022 (partial)
+SN1103,Sédhiou,Sédhiou,Barren land,6.02,0.91,1.73,5.2,-0.82,2020-2022 (partial)
+SN1103,Sédhiou,Sédhiou,Inland water,18499.63,391.09,144.08,18746.64,247.01,2020-2022 (partial)
+SN1103,Sédhiou,Sédhiou,Coastal water & intertidal,18.71,28.38,16.24,30.84,12.14,2020-2022 (partial)
+SN1201,Bakel,Tambacounda,Artificial surfaces,1346.74,165.25,184.96,1327.03,-19.71,2020-2022 (partial)
+SN1201,Bakel,Tambacounda,Herbaceous crops,1980.92,243.54,375.12,1849.34,-131.58,2020-2022 (partial)
+SN1201,Bakel,Tambacounda,Grassland,113078.7,5432.96,3616.93,114894.74,1816.04,2020-2022 (partial)
+SN1201,Bakel,Tambacounda,Tree cover,14317.51,708.09,717.76,14307.83,-9.67,2020-2022 (partial)
+SN1201,Bakel,Tambacounda,Shrub cover,535257.28,3947.06,5607.16,533597.18,-1660.09,2020-2022 (partial)
+SN1201,Bakel,Tambacounda,Wet shrub/herb,2669.03,261.61,258.96,2671.68,2.65,2020-2022 (partial)
+SN1201,Bakel,Tambacounda,Sparse natural veg,301.67,28.01,101.29,228.4,-73.27,2020-2022 (partial)
+SN1201,Bakel,Tambacounda,Barren land,334.15,67.52,61.05,340.63,6.48,2020-2022 (partial)
+SN1201,Bakel,Tambacounda,Inland water,786.47,211.61,142.44,855.64,69.17,2020-2022 (partial)
+SN1202,Goudiry,Tambacounda,Artificial surfaces,1020.98,107.67,217.63,911.03,-109.95,2020-2022 (partial)
+SN1202,Goudiry,Tambacounda,Herbaceous crops,4475.12,567.84,679.99,4362.98,-112.14,2020-2022 (partial)
+SN1202,Goudiry,Tambacounda,Grassland,32575.51,2791.76,2753.89,32613.38,37.87,2020-2022 (partial)
+SN1202,Goudiry,Tambacounda,Tree cover,79602.93,6878.62,4140.15,82341.41,2738.47,2020-2022 (partial)
+SN1202,Goudiry,Tambacounda,Shrub cover,1449428.26,6614.18,9165.77,1446876.67,-2551.59,2020-2022 (partial)
+SN1202,Goudiry,Tambacounda,Wet shrub/herb,1.28,0.0,0.09,1.19,-0.09,2020-2022 (partial)
+SN1202,Goudiry,Tambacounda,Sparse natural veg,122.46,1.37,5.75,118.08,-4.38,2020-2022 (partial)
+SN1202,Goudiry,Tambacounda,Barren land,13.96,2.83,1.46,15.33,1.37,2020-2022 (partial)
+SN1202,Goudiry,Tambacounda,Inland water,0.0,0.46,0.0,0.46,0.46,2020-2022 (partial)
+SN1203,Koumpentoum,Tambacounda,Artificial surfaces,824.43,234.69,191.26,867.87,43.43,2020-2022 (partial)
+SN1203,Koumpentoum,Tambacounda,Herbaceous crops,15003.06,4588.54,3832.46,15759.15,756.09,2020-2022 (partial)
+SN1203,Koumpentoum,Tambacounda,Grassland,84034.89,16358.47,11117.32,89276.05,5241.16,2020-2022 (partial)
+SN1203,Koumpentoum,Tambacounda,Tree cover,1780.63,1190.34,495.3,2475.68,695.04,2020-2022 (partial)
+SN1203,Koumpentoum,Tambacounda,Shrub cover,585891.68,9553.13,16290.4,579154.41,-6737.27,2020-2022 (partial)
+SN1203,Koumpentoum,Tambacounda,Wet shrub/herb,2.46,0.0,0.0,2.46,0.0,2020-2022 (partial)
+SN1203,Koumpentoum,Tambacounda,Sparse natural veg,0.82,0.27,0.18,0.91,0.09,2020-2022 (partial)
+SN1203,Koumpentoum,Tambacounda,Barren land,0.18,1.55,0.09,1.64,1.46,2020-2022 (partial)
+SN1204,Tambacounda,Tambacounda,Artificial surfaces,3124.46,334.06,391.64,3066.88,-57.58,2020-2022 (partial)
+SN1204,Tambacounda,Tambacounda,Herbaceous crops,12899.59,1721.78,1902.54,12718.83,-180.76,2020-2022 (partial)
+SN1204,Tambacounda,Tambacounda,Grassland,36913.3,3979.82,6573.85,34319.28,-2594.03,2020-2022 (partial)
+SN1204,Tambacounda,Tambacounda,Tree cover,361825.15,13571.36,4712.1,370684.42,8859.27,2020-2022 (partial)
+SN1204,Tambacounda,Tambacounda,Shrub cover,918761.63,10570.64,16461.13,912871.14,-5890.48,2020-2022 (partial)
+SN1204,Tambacounda,Tambacounda,Wet shrub/herb,2624.32,85.5,302.4,2407.42,-216.9,2020-2022 (partial)
+SN1204,Tambacounda,Tambacounda,Sparse natural veg,3.56,8.76,1.46,10.86,7.3,2020-2022 (partial)
+SN1204,Tambacounda,Tambacounda,Barren land,13.6,3.28,6.3,10.58,-3.01,2020-2022 (partial)
+SN1204,Tambacounda,Tambacounda,Inland water,310.61,146.82,70.63,386.8,76.19,2020-2022 (partial)
+SN1301,Mbour,Thiès,Artificial surfaces,8182.57,783.83,802.35,8164.04,-18.52,2020-2022 (partial)
+SN1301,Mbour,Thiès,Herbaceous crops,123666.77,1779.26,6256.58,119189.46,-4477.31,2020-2022 (partial)
+SN1301,Mbour,Thiès,Grassland,20107.89,1589.01,2484.89,19212.01,-895.88,2020-2022 (partial)
+SN1301,Mbour,Thiès,Tree cover,5747.77,5023.53,384.89,10386.41,4638.64,2020-2022 (partial)
+SN1301,Mbour,Thiès,Mangroves,1098.27,19.16,16.52,1100.92,2.65,2020-2022 (partial)
+SN1301,Mbour,Thiès,Shrub cover,28543.22,4912.3,4251.47,29204.04,660.82,2020-2022 (partial)
+SN1301,Mbour,Thiès,Wet shrub/herb,360.71,144.99,124.01,381.69,20.99,2020-2022 (partial)
+SN1301,Mbour,Thiès,Sparse natural veg,88.24,30.2,13.23,105.21,16.97,2020-2022 (partial)
+SN1301,Mbour,Thiès,Barren land,722.78,63.97,76.38,710.37,-12.41,2020-2022 (partial)
+SN1301,Mbour,Thiès,Inland water,338.08,100.83,44.62,394.29,56.21,2020-2022 (partial)
+SN1301,Mbour,Thiès,Coastal water & intertidal,221.46,67.8,59.95,229.31,7.85,2020-2022 (partial)
+SN1302,Thiès,Thiès,Artificial surfaces,8443.45,626.15,1038.96,8030.64,-412.81,2020-2022 (partial)
+SN1302,Thiès,Thiès,Herbaceous crops,84290.85,2259.05,5243.16,81306.73,-2984.11,2020-2022 (partial)
+SN1302,Thiès,Thiès,Grassland,31452.78,3332.41,3492.01,31293.19,-159.59,2020-2022 (partial)
+SN1302,Thiès,Thiès,Tree cover,3682.08,2181.21,282.05,5581.24,1899.16,2020-2022 (partial)
+SN1302,Thiès,Thiès,Shrub cover,31835.75,4406.14,2769.13,33472.76,1637.01,2020-2022 (partial)
+SN1302,Thiès,Thiès,Wet shrub/herb,21.9,3.92,16.33,9.49,-12.41,2020-2022 (partial)
+SN1302,Thiès,Thiès,Sparse natural veg,218.08,47.91,23.91,242.08,24.0,2020-2022 (partial)
+SN1302,Thiès,Thiès,Barren land,345.01,49.82,48.18,346.65,1.64,2020-2022 (partial)
+SN1302,Thiès,Thiès,Inland water,29.84,10.95,7.85,32.94,3.1,2020-2022 (partial)
+SN1302,Thiès,Thiès,Coastal water & intertidal,2.55,5.11,1.09,6.57,4.01,2020-2022 (partial)
+SN1303,Tivaouane,Thiès,Artificial surfaces,6756.62,391.64,649.78,6498.48,-258.14,2020-2022 (partial)
+SN1303,Tivaouane,Thiès,Herbaceous crops,151643.88,9142.87,10113.3,150673.45,-970.43,2020-2022 (partial)
+SN1303,Tivaouane,Thiès,Grassland,116061.27,8217.42,10455.67,113823.02,-2238.25,2020-2022 (partial)
+SN1303,Tivaouane,Thiès,Tree cover,3831.73,1345.74,465.46,4712.0,880.28,2020-2022 (partial)
+SN1303,Tivaouane,Thiès,Shrub cover,24648.8,4402.67,2043.25,27008.23,2359.42,2020-2022 (partial)
+SN1303,Tivaouane,Thiès,Wet shrub/herb,558.17,100.56,100.83,557.9,-0.27,2020-2022 (partial)
+SN1303,Tivaouane,Thiès,Sparse natural veg,1900.53,500.23,232.14,2168.62,268.09,2020-2022 (partial)
+SN1303,Tivaouane,Thiès,Barren land,2596.85,144.72,196.28,2545.3,-51.56,2020-2022 (partial)
+SN1303,Tivaouane,Thiès,Inland water,354.32,96.36,28.65,422.03,67.71,2020-2022 (partial)
+SN1303,Tivaouane,Thiès,Coastal water & intertidal,85.96,10.22,67.07,29.11,-56.85,2020-2022 (partial)
+SN1401,Bignona,Ziguinchor,Artificial surfaces,2966.87,472.03,409.34,3029.56,62.69,2020-2022 (partial)
+SN1401,Bignona,Ziguinchor,Herbaceous crops,2857.1,172.28,623.87,2405.5,-451.59,2020-2022 (partial)
+SN1401,Bignona,Ziguinchor,Grassland,54470.33,3655.62,4843.95,53281.99,-1188.34,2020-2022 (partial)
+SN1401,Bignona,Ziguinchor,Tree cover,335392.16,1708.55,1510.81,335589.89,197.74,2020-2022 (partial)
+SN1401,Bignona,Ziguinchor,Mangroves,67375.12,1789.57,1098.27,68066.42,691.3,2020-2022 (partial)
+SN1401,Bignona,Ziguinchor,Shrub cover,13112.02,1339.17,1904.73,12546.46,-565.56,2020-2022 (partial)
+SN1401,Bignona,Ziguinchor,Wet shrub/herb,6579.78,3217.89,1760.37,8037.3,1457.52,2020-2022 (partial)
+SN1401,Bignona,Ziguinchor,Sparse natural veg,42.07,8.49,4.29,46.26,4.2,2020-2022 (partial)
+SN1401,Bignona,Ziguinchor,Barren land,1062.23,229.31,113.24,1178.3,116.07,2020-2022 (partial)
+SN1401,Bignona,Ziguinchor,Inland water,47742.73,3319.55,3376.3,47685.97,-56.76,2020-2022 (partial)
+SN1401,Bignona,Ziguinchor,Coastal water & intertidal,1005.93,148.01,415.27,738.66,-267.27,2020-2022 (partial)
+SN1402,Oussouye,Ziguinchor,Artificial surfaces,682.54,106.67,137.15,652.06,-30.48,2020-2022 (partial)
+SN1402,Oussouye,Ziguinchor,Herbaceous crops,533.72,23.63,121.36,435.99,-97.73,2020-2022 (partial)
+SN1402,Oussouye,Ziguinchor,Grassland,16833.24,1012.22,1089.06,16756.41,-76.83,2020-2022 (partial)
+SN1402,Oussouye,Ziguinchor,Tree cover,28238.99,395.93,674.24,27960.68,-278.31,2020-2022 (partial)
+SN1402,Oussouye,Ziguinchor,Mangroves,20675.64,645.68,302.67,21018.65,343.0,2020-2022 (partial)
+SN1402,Oussouye,Ziguinchor,Shrub cover,3013.77,475.22,361.44,3127.56,113.79,2020-2022 (partial)
+SN1402,Oussouye,Ziguinchor,Wet shrub/herb,1984.76,874.26,457.7,2401.31,416.55,2020-2022 (partial)
+SN1402,Oussouye,Ziguinchor,Sparse natural veg,6.48,2.1,1.19,7.39,0.91,2020-2022 (partial)
+SN1402,Oussouye,Ziguinchor,Barren land,175.02,18.8,15.24,178.57,3.56,2020-2022 (partial)
+SN1402,Oussouye,Ziguinchor,Inland water,14811.98,777.62,961.67,14627.94,-184.05,2020-2022 (partial)
+SN1402,Oussouye,Ziguinchor,Coastal water & intertidal,822.06,147.28,357.7,611.64,-210.42,2020-2022 (partial)
+SN1403,Ziguinchor,Ziguinchor,Artificial surfaces,2333.6,176.66,79.2,2431.05,97.45,2020-2022 (partial)
+SN1403,Ziguinchor,Ziguinchor,Herbaceous crops,111.96,19.62,18.8,112.78,0.82,2020-2022 (partial)
+SN1403,Ziguinchor,Ziguinchor,Grassland,11596.28,782.82,856.74,11522.37,-73.91,2020-2022 (partial)
+SN1403,Ziguinchor,Ziguinchor,Tree cover,73993.95,287.98,532.99,73748.95,-245.0,2020-2022 (partial)
+SN1403,Ziguinchor,Ziguinchor,Mangroves,9512.61,553.7,442.28,9624.03,111.41,2020-2022 (partial)
+SN1403,Ziguinchor,Ziguinchor,Shrub cover,3232.49,245.0,403.69,3073.81,-158.68,2020-2022 (partial)
+SN1403,Ziguinchor,Ziguinchor,Wet shrub/herb,1284.15,639.56,247.47,1676.24,392.1,2020-2022 (partial)
+SN1403,Ziguinchor,Ziguinchor,Sparse natural veg,9.4,0.82,0.27,9.95,0.55,2020-2022 (partial)
+SN1403,Ziguinchor,Ziguinchor,Barren land,160.96,12.59,13.96,159.59,-1.37,2020-2022 (partial)
+SN1403,Ziguinchor,Ziguinchor,Inland water,9639.54,489.19,543.3,9585.43,-54.11,2020-2022 (partial)
+SN1403,Ziguinchor,Ziguinchor,Coastal water & intertidal,668.85,44.44,113.7,599.6,-69.26,2020-2022 (partial)

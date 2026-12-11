@@ -1,0 +1,15 @@
+{
+  "_comment": "Common 30 m grid onto which every land-cover year is written. Taken from lulc_senegal_2022_epsg32628.tif.",
+  "crs": "EPSG:32628",
+  "transform": [
+    30.2074402672294,
+    0.0,
+    224699.8341107131,
+    0.0,
+    -30.2074402672294,
+    1849262.4387017563
+  ],
+  "width": 22268,
+  "height": 16178,
+  "pixel_area_ha": 0.09124894474982323
+}

@@ -1,0 +1,69 @@
+{
+  "grassland_in_agriculture": true,
+  "pixel_area_ha": 0.09124894474982323,
+  "periods": [
+    "2000-2005",
+    "2005-2010",
+    "2010-2015",
+    "2015-2020",
+    "2020-2022"
+  ],
+  "builtup_tiers_fcfa_ha": {
+    "Dakar": 915000000.0,
+    "Thies": 250000000.0,
+    "Thi\u00e8s": 250000000.0,
+    "Saint-Louis": 125000000.0,
+    "Louga": 125000000.0,
+    "Ziguinchor": 140000000.0
+  },
+  "builtup_tier_evidence": {
+    "Dakar": "E",
+    "Thies": "E",
+    "Thi\u00e8s": "E",
+    "Saint-Louis": "E",
+    "Louga": "E",
+    "Ziguinchor": "E"
+  },
+  "builtup_tier_default_fcfa_ha": 61000000.0,
+  "national_builtup_mean_by_year": {
+    "2000": 236486109.0,
+    "2005": 230316011.0,
+    "2010": 233646599.0,
+    "2015": 240883273.0,
+    "2020": 243931797.0,
+    "2022": 243992531.0
+  },
+  "currency_base": "FCFA (constant 2020); USD derived at a single rate",
+  "fx_fcfa_per_usd": 575.0,
+  "price_mode": "current",
+  "gdp_deflator_2020_100": {
+    "2000": 66.17,
+    "2005": 74.76,
+    "2010": 88.62,
+    "2015": 95.73,
+    "2020": 100.0,
+    "2022": 110.93
+  },
+  "revaluation_note": "Under 'constant', revaluations are zero by construction and the account is a VOLUME measure. Under 'current', revaluation is proxied by the GDP deflator; no national land price index exists for Senegal, so the real holding gain cannot be measured and the series probably understates revaluation.",
+  "sources": "see README_LAND_VALUES.md",
+  "price_base_fcfa_ha": {
+    "Agriculture": 3392500.0,
+    "Forestry": 1411625.0,
+    "Environmental functions": 255875.0,
+    "Other": 2289937.5000000005,
+    "Inland waters": 0.0,
+    "Coastal water (extension)": 0.0
+  },
+  "discount_rate": 0.04,
+  "other_discount_from_agriculture": 0.325,
+  "cwon_2020_bn_usd_real_chained_2019": {
+    "agricultural_land": 55.523,
+    "timber": 8.884,
+    "mangroves_excluded": 0.957,
+    "forest_recreation_hunting_fishing": 7.664,
+    "forest_water_services": 5.707,
+    "non_wood_forest_products": 2.663,
+    "note": "ecosystem service components EXCLUDED from Core Account 3"
+  },
+  "note": "Built-up values derive from serviced-plot listings and include infrastructure; SEEA para 90 requires land to be separated from structures. Treat as upper bounds."
+}
