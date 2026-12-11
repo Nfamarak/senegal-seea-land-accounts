@@ -1,0 +1,25 @@
+# data and outputs are not versioned: inputs are public (see README),
+# outputs are regenerated; the paper's final tables are in results/
+data/
+outputs/
+logs/
+*.tif
+*.tif.aux.xml
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.gpkg
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
